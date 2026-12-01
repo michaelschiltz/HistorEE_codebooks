@@ -33,6 +33,34 @@ All notable, dataset-level changes are recorded here. This is the human-readable
 - The `guild_box_brabant` entry (`loss_mitigation_forms` 0.2.2) says "after five forms whose `MC1` could not be set because they pool assets while moving no peril". That overstates a pattern the 2026-08-12 audit took apart (logbook 4): `MC1` was then `.NR` on four forms, for three unlike reasons. Recorded here because the history is not rewritten. Today it is `.NR` on six, four of them for no peril at issue, three of those `same-persons` (logbook 4, 2026-10-21).
 - Zenodo concept DOI in `README.md` and `CITATION.cff` corrected from 10.5281/zenodo.1462909 (the 2018 `even-keel` codebooks record, carried over from the predecessor repository) to 10.5281/zenodo.21341360.
 
+## organizational_forms — 2026-12-01
+
+**New form `compania_castilla`: the Castilian *compañía* as law states it, coded blind from Hevia Bolaños, *Labyrintho de comercio* (Lima 1617), read in the Valladolid 1629 reprint, lib. I, cap. 3, §§1–50. 33 rows and one type code. No schema or vocabulary-value change, no version bump.**
+
+- **Rows.** `OF-0984`–`OF-1016`: 21 substantive, 9 `.NR`, 3 `.NA`; no new value-instance in any column. All rest on `primary-normative` passages quoted in the transcription's spelling and checked against the page images. Coded in a blind chat; priors committed first.
+- **Type.** `compania_castilla` in `vocabularies/organizational_form_type.csv`. Scope:
+  - the singular company, as law;
+  - each cell codes the rule absent pact and custom;
+  - Hevia as compiler of Partidas 5.10 and the *ius commune*.
+- **Rulings by MS at application** (logbook 1):
+  - **Custom layer.** Where a juristic source names merchant custom between pact and law, the row codes the rule absent pact and custom. This is now the convention.
+  - **Locator, opened.** `AP3` and `LR1` stay `.NR`. Hevia limits the non-administering partners' liability to their stake (§30), but the locator looks at the administering partner, on whom he is silent. Whether the owner-shielding set should see the capital party is opened for the whole family.
+  - **Pro-indiviso, opened.** `CI1` stays several-accounts at low confidence. Whether pro-indiviso shares of one stock count as `common` goes to a family ruling.
+- **Norm against deed.** Against `compania_factoria_sevilla`, 23 of 33 cells agree. Five differ with values on both sides (`TS1`, `TS2`, `TS3`, `CI1`, `CF1`). On every one, the deeds sit inside the space the law leaves to pact. `CF2` is 0 on both sides: the law's default is doc. 9's clause, and doc. 8's quarter of loss is the pact the law admits (logbook 2).
+- **Reference.** `references/works.csv`: Hevia 1629 (`PUWHPTGJ`).
+- **Script.** `scripts/check_counts.py`: a pass whose instances are paragraphs of one normative text, registered with three per-pass options (logbook 3).
+- **Records.**
+  - The transcription.
+  - The operator brief and addendum, the withheld predictions, the prompt, the bundle README.
+  - The priors, template and filled.
+  - The coding notes, the instance and instance-characteristic files, and the rows and type row as frozen.
+  - The manifests.
+
+  All under `records/*compania-castilla*-2026-12-01*` and `records/TRANSCRIPTION-hevia-1629-cap3-2026-12-01.md`.
+- **Regenerated.** `codebook.md` and the nine organizational views (`--mechanism all`), each built twice and `cmp`-identical.
+- **Logbooks.** 1, 2, 3, 4 (scoring and two standing-table rows) and 5, 2026-12-01.
+- **Checks.** See logbook 4.
+
 ## organizational_forms — 2026-11-19
 
 **New form `compania_factoria_sevilla`, the Seville partnership with a resident factor-partner in the Indies, coded blind from three deeds of 1542–1550 printed by Martínez Gijón 1970. 33 rows and one type code; no schema or vocabulary-value change; no version bump.**
