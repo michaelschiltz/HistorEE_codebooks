@@ -1,0 +1,52 @@
+instance_id,para_no,page_printed,pdf_page,topic,company_kind,bears_on_row,reason,image_checked,notes
+HB3-sum,sum,25-29,42-46,"Sumario: table of the chapter, 50 lines",general,no,"Finding aid within the text; where a paragraph says more than its line, the paragraph governs (README). Used only to confirm §33 and the blotted §§19, 25, 26, 39.",yes,Sumario lines checked against pp. 25-29; agree with the transcription.
+HB3-§1,1,29,46,"definition: partners make a company for gain, as merchants do",general,yes,FP1.,yes,.NR
+HB3-§2,2,29-30,46-47,"formation by consent, express or tacit; presumptions from account books and common-name purchases; administrator put in common name; certain person",general,yes,"MG1, MG4, MG2, CF3; FP4 note.",yes,.NR
+HB3-§3,3,30,47,"duration by term or for life; heirs do not succeed except tax-farm, testament or sworn company",general,yes,"TS1, TS2; FP2 note.",yes,.NR
+HB3-§4,4,30,47,lawful object; company on unlawful object void,general,yes,"MG4, FP1.",yes,.NR
+HB3-§5,5,30-31,47-48,kinds: universal of all goods; singular of a thing or particular business,both,yes,Defines the scope of the row (singular) and TS2 note.,yes,.NR
+HB3-§6,6,31,48,"goods entering the universal company: present and future, castrense, inheritance, dowry",universal,no,"Universal company, out of scope; quoted in the LR4 note where it differs.",yes,"Universal company; rules quoted in notes of LP2, LP3, LR4 where they differ."
+HB3-§7,7,31-32,48-49,dominion passes between partners in the universal company; each may sue and be sued over the goods,universal,no,"Universal company, out of scope; quoted in the LP2 and LP3 notes.",yes,"Universal company; rules quoted in notes of LP2, LP3, LR4 where they differ."
+HB3-§8,8,32,49,"common expenses and debts of the universal company, including family maintenance and faultless condemnation",universal,no,"Universal company, out of scope; LR4 note.",yes,"Universal company; rules quoted in notes of LP2, LP3, LR4 where they differ."
+HB3-§9,9,32,49,equal division in the universal company regardless of who gained,universal,no,"Universal company, out of scope; LR4 note.",yes,"Universal company; rules quoted in notes of LP2, LP3, LR4 where they differ."
+HB3-§10,10,32-33,49-50,"pacts in the singular company kept, unless fraudulent or exempting a partner from obligation; pact on future inheritance",singular,yes,MG1; LR2 note (void exemption pact).,yes,.NR
+HB3-§11,11,33,50,admissible and void pacts on gain and loss; leonine company void,singular,yes,LR3; CF1 note.,yes,.NR
+HB3-§12,12,33,50,"pact that one capital be safe void; no withdrawal of capital or gains during a term, by pact or without",singular,yes,"CI2, CF2, LR6; AP2.",yes,.NR
+HB3-§13,13,33-34,50-51,loss of money and of industry not communicated absent custom or express pact,general,yes,"CF2, CF1, CI1, LR6.",yes,.NR
+HB3-§14,14,34,51,"absent pact, the company follows the custom of the region, or of merchants",general,yes,Base-case caveat for every cell (custom between pact and law); entered in the type row.,yes,Merchant custom stands between pact and statute; see type row.
+HB3-§15,15,34,51,division of gains and losses equal absent pact or custom; proportional to unequal stakes valued at contribution,general,yes,"LR3, LR2, CI1; CF2 tension.",yes,.NR
+HB3-§16,16,34,51,the expert merchant is presumed to have gained; burden of proof on him,general,yes,LR2.,yes,.NR
+HB3-§17,17,35,52,"capital presumed safe in doubt; no execution for capital or gains until liquidated, absent pact",general,yes,CF2 note (evidential); FP4 note (public instrument).,yes,.NR
+HB3-§18,18,35,52,loss by dolo or fault imputed to the partner at fault; no set-off against his gains,general,yes,LR2; CF2 note.,yes,.NR
+HB3-§19,19,35-36,52-53,gain from trading in places not permitted belongs to the partner who took the peril; owes interest,general,yes,CI5.,yes,.NR
+HB3-§20,20,36,53,ill-gotten gains: restitution by partners,general,no,Delict and restitution among partners; answers no characteristic.,yes,.NR
+HB3-§21,21,36,53,partner taking company things without others knowing: no presumption of theft; restitution,general,no,Internal restitution; answers no characteristic.,yes,.NR
+HB3-§22,22,36-37,53-54,administrator giving company goods to one partner; return to the company; negligence of the others,general,no,Internal restitution; answers no characteristic.,yes,.NR
+HB3-§23,23,37,54,company with unexpressed object; company of gains (capital not communicated); company of jurisdictions,general,yes,"CI1 (capital not communicated); FP1, FP2 notes.",yes,.NR
+HB3-§24,24,37,54,purchase in own name in the preceding company communicated unless bought with the others' knowledge,general,no,Concerns the company of gains of §23; the singular rule is §25.,yes,.NR
+HB3-§25,25,38,55,"purchase in own name in the singular company not communicated, only the company money; presumption of own money",singular,yes,CI5.,yes,Image reads «comunicarla con las demas»; transcription «con los demas». Image governs; quotations follow it.
+HB3-§26,26,38,55,partner may keep another business and its gains; pact to share them only with loss participation,singular,yes,"LR4, CI5.",yes,.NR
+HB3-§27,27,38-39,55-56,a partner put in one business cannot bind the others in another,general,yes,MG2; LR1 and AP3 notes.,yes,.NR
+HB3-§28,28,39,56,binding the other partners requires the company's name and utility; utility not presumed,general,yes,LR1 and AP3 notes.,yes,.NR
+HB3-§29,29,39,56,"a partner binds another only for his part; in solidum by pact, in different towns, or where one is put by the others",general,yes,LR1 and AP3 notes.,yes,.NR
+HB3-§30,30,39-40,56-57,redhibition in solidum; administrator bound and sued in the company's name; other partners only to their stake; excussion,general,yes,LP3; LR1 and AP3 notes; CF1.,yes,"End of §30 on p. 40 lines 1-7 is faded; read at 400 dpi, agrees with the transcription, including the bracketed letters."
+HB3-§31,31,40,57,"partners sue third parties each for his share, for the others with caución de rato, or in solidum by consent",general,yes,LP3.,yes,.NR
+HB3-§32,32,40,57,sole administration of things not administrable by parts,general,yes,MG2.,yes,.NR
+HB3-§33,33,40,57,dominion and possession of capital and gains with the contributor; execution by his creditor during the company,general,yes,"LP2, AP2, CI1; AP1 note.",yes,.NR
+HB3-§34,34,40-41,57-58,"end by natural death unless pact; civil death and cesión de bienes; not by prison, flight or quiebra",general,yes,TS1; AP2 note.,yes,p. 41 lines 1-3 faded; legible on the image; agrees.
+HB3-§35,35,41,58,"end for quarrelsome partner, royal or public service, breach of pact",general,yes,TS3 note.,yes,.NR
+HB3-§36,36,41,58,"end by loss, change or embargo of the capital",general,yes,TS3 note.,yes,.NR
+HB3-§37,37,41,58,renunciation against the others' will with damages; one-year rule; Escobar on money given to merchant or cambio,general,yes,"TS3, CI2, AP2.",yes,.NR
+HB3-§38,38,42,59,"fraudulent renunciation: gain to the others, loss to the renouncer",general,yes,TS3 note.,yes,.NR
+HB3-§39,39,42,59,no cession of the company right to an outsider against the others' will; factor may be named,general,yes,"CI3, CI4.",yes,.NR
+HB3-§40,40,42,59,end at expiry of term; capital demandable on a partner's death despite contrary pact,general,yes,CI2; TS2.,yes,.NR
+HB3-§41,41,42,59,end on completion of the business,general,yes,TS2.,yes,.NR
+HB3-§42,42,43,60,"after-effects of the company; gains after its end shared, interest not, unless in mora",general,no,Winding-up; answers no characteristic.,yes,.NR
+HB3-§43,43,43,60,"tacit end: changing the books, trading separately, changing business",general,yes,CI5 note (books).,yes,.NR
+HB3-§44,44,43-44,60-61,tacit renewal by continuation and by the book title; renewed company not executive on the first instrument,general,yes,FP4 note (public instrument); TS4 note.,yes,.NR
+HB3-§45,45,44,61,accounts owed by the administrator; each accounts for what he administered; yearly review,general,yes,"MG2, CI5; CF1.",yes,.NR
+HB3-§46,46,44-45,61-62,expenses and company debts taken from the common before division; partition with indemnity bond for future debts,singular,yes,AP1 note; CI1 (pull).,yes,.NR
+HB3-§47,47,45,62,"administrator poor at start and rich after accounts presumed enriched from the common goods, unless industrious",general,yes,CI1 (pull).,yes,.NR
+HB3-§48,48,45,62,"capital repaid in the things in the company, in money if business prospered",general,yes,CI1.,yes,.NR
+HB3-§49,49,45-46,62-63,division of indivisible things and of debts by cession of actions,general,no,Partition procedure; answers no characteristic.,yes,.NR
+HB3-§50,50,46,63,"beneficium competentiae of the administrator who cannot pay the others, in the universal and the singular company",both,yes,CF2 note.,yes,.NR

@@ -91,6 +91,22 @@ PASSES = [
         "instances": "INSTANCES-commenda-primary-2026-09-28.csv",
         "chars": "INSTANCE-CHARS-commenda-primary-2026-09-28.csv",
     },
+    {
+        # One normative text read by paragraph (Hevia 1629, lib. I, cap. 3): an
+        # instance is a paragraph, not a document, and no corpus file exists.
+        # A paragraph with no coded row is marked bears_on_row=no, not assigned to
+        # `neither` (records/NOTES-compania-castilla-operator-2026-12-01.md, S4).
+        "name": "compania-castilla",
+        "corpus": None,
+        "instances": "INSTANCES-compania-castilla-2026-12-01.csv",
+        "chars": "INSTANCE-CHARS-compania-castilla-2026-12-01.csv",
+        "no_row": ("bears_on_row", "no"),
+        # A paragraph may carry two quotations for one characteristic (same state).
+        "repeat_same_state": True,
+        # Paragraphs that bear on the row but on no characteristic, and why.
+        "no_row_except": {"HB3-§14": "custom stands between pact and statute: a caveat on every "
+                          "cell, entered in the type row, not a characteristic reading"},
+    },
 ]
 
 # Superseded record -> its successor, and the key whose set must be kept.
@@ -178,8 +194,12 @@ def check_pass(p):
     for i in sorted(set(ids) - coded):
         r = by_id[i]
         blank = [k for k, v in r.items() if not (v or "").strip()]
-        if not r.get("form_assigned", "").startswith(NO_ROW_FORM):
-            fail("C3", f"{p['name']}: instance {i} has no coded row and is not assigned to `{NO_ROW_FORM}`")
+        col, val = p.get("no_row", ("form_assigned", NO_ROW_FORM))
+        if i in p.get("no_row_except", {}):
+            no_row += 1
+            continue
+        if not r.get(col, "").startswith(val):
+            fail("C3", f"{p['name']}: instance {i} has no coded row and is not marked `{col}={val}`")
         elif blank:
             fail("C3", f"{p['name']}: instance {i} has no coded row and blank fields {blank[:4]}, "
                        f"so it cannot be shown to have been read")
@@ -196,7 +216,7 @@ def check_pass(p):
     for i in sorted(coded - set(ids)):
         fail("C3", f"{p['name']}: {p['chars']} codes {i}, which is not in {p['instances']}")
 
-    pairs = set()
+    pairs = {}
     for n, r in enumerate(chars, start=2):
         state = r["state"].strip()
         if not state:
@@ -204,9 +224,11 @@ def check_pass(p):
         elif state not in MISSING and not r.get("quote", "").strip():
             fail("C4", f"{p['chars']} line {n}: state {state} with no quote ({r['instance_id']} {r['char_id']})")
         pair = (r["instance_id"], r["char_id"])
-        if pair in pairs:
+        # A pass may allow one paragraph several quotations for one characteristic,
+        # provided they support the SAME state; two states for one pair is a fault.
+        if pair in pairs and not (p.get("repeat_same_state") and pairs[pair] == state):
             fail("C4", f"{p['chars']} line {n}: {pair} coded twice")
-        pairs.add(pair)
+        pairs.setdefault(pair, state)
     return len(inst), len(chars), no_row
 
 
