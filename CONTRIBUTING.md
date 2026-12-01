@@ -107,6 +107,8 @@ Flag candidates by script first: amounts that begin with a unit word or carry to
 
 **Never take parties or roles from an editor's regest or heading.** Headings are editorial: Madurell's reverse the roles in docs 226 and 252, and the coding followed one of them.
 
+**Settle which *in solidum* a juristic source means before it carries `LR1`.** Ruled by MS on 2026-12-01 (logbook 1). The phrase is set against three alternatives: a share of the debt (*pro virili*, *pro rata*), the stake put in, and condemnation *in id quod facere potest*, the *beneficium competentiae*, which leaves the debtor enough to live on and caps nothing. The first decides `unlimited-joint` against `unlimited-several`, the second `limited` against the unlimited values, and both only where the obligation runs to third parties; between partners they are `CF2`'s question. The third is never `LR1` evidence. A cell resting on an *in solidum* phrase says in its note which sense it reads. The rule and its sources are in `LR1`'s definition in `vocabularies/organizational_form_characteristic.csv`.
+
 ### What each class of evidence can carry
 
 Ruled by MS on 2026-11-18, before the Carrera de Indias batch (logbook 5, 2026-11-18). The classes are those of `source_class` (logbook 1, 2026-09-27), judged by the cited passage, not by the publication that contains it. These rules say which cells each class may carry.
