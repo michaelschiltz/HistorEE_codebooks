@@ -57,6 +57,21 @@ def unverified(csv_path: Path) -> tuple[int, int] | None:
     return n, art
 
 
+def n_forms(csv_path: Path) -> int | None:
+    """Distinct `type_id` values: the forms coded. None if the dataset has no type_id.
+
+    ONBOARDING.md §3.3 restated it by hand (35 and 49 against 38 and 52 by
+    2026-12-03); it is stated here so that it is regenerated with the codebook.
+    """
+    if not csv_path.exists():
+        return None
+    with csv_path.open(encoding="utf-8") as fh:
+        rd = csv.DictReader(fh)
+        if "type_id" not in (rd.fieldnames or []):
+            return None
+        return len({(row.get("type_id") or "").strip() for row in rd} - {""})
+
+
 def md_escape(text: str) -> str:
     return (text or "").replace("|", "\\|").replace("\n", " ")
 
@@ -114,6 +129,9 @@ def build(dataset_dir: Path, check: bool = False) -> Path:
     w(f"- **License**: {lic}  ")
     w(f"- **Contributors**: {contribs}  ")
     w(f"- **Rows**: {n_rows}  ")
+    nf = n_forms(csv_path)
+    if nf is not None:
+        w(f"- **Forms coded**: {nf}  ")
     unv = unverified(csv_path)
     if unv is not None:
         w(f"- **`source_ref` only `[verify]`**: {unv[0]} rows, {unv[1]} of them `articulated`  ")

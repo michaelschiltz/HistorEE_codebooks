@@ -68,7 +68,7 @@ HistorEE_codebooks/
 
 ### 3.3 The two censuses
 
-**`organizational_forms`** (v0.12.0; 899 rows; 35 coded forms; 33 characteristics) codes institutional forms on the properties that make up the business corporation when bundled — legal personality, entity and owner shielding, capital lock-in, transferable claims, perpetual succession — and on the loss-management properties that sit beside them. **`loss_mitigation_forms`** (v0.9.0; 760 rows; 49 coded forms; 26 characteristics) codes the instruments by which perils were pooled, shared, shifted or priced. Each row records one characteristic of one form:
+**`organizational_forms`** (33 characteristics) codes institutional forms on the properties that make up the business corporation when bundled — legal personality, entity and owner shielding, capital lock-in, transferable claims, perpetual succession — and on the loss-management properties that sit beside them. **`loss_mitigation_forms`** (26 characteristics) codes the instruments by which perils were pooled, shared, shifted or priced. Each dataset's version, row count and number of coded forms are in its generated `codebook.md`. Each row records one characteristic of one form:
 
 ```
 record_id, type_id, char_id, value, confidence, articulation, source_ref, source_lang,

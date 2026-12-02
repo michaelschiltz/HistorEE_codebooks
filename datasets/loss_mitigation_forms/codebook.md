@@ -7,6 +7,7 @@
 - **License**: CC-BY-4.0  
 - **Contributors**: Michael Schiltz (maintainer)  
 - **Rows**: 821  
+- **Forms coded**: 52  
 - **`source_ref` only `[verify]`**: 29 rows, 0 of them `articulated`  
 - **Generated**: deterministically from `datapackage.json` (timestamps via Git history)
 
