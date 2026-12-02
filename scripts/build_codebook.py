@@ -36,6 +36,27 @@ def coverage(csv_path: Path, fields: list[dict], missing: list[str]) -> tuple[in
     return rows, present
 
 
+def unverified(csv_path: Path) -> tuple[int, int] | None:
+    """Rows whose source_ref is nothing but `[verify]`, and how many are articulated.
+
+    A standing defect that ONBOARDING.md §9.3 used to count by hand; the figure
+    there had drifted (130 against 123) by 2026-12-03. Counted here so that it is
+    regenerated and checked with the codebook. None if the dataset has no source_ref.
+    """
+    if not csv_path.exists():
+        return None
+    with csv_path.open(encoding="utf-8") as fh:
+        rd = csv.DictReader(fh)
+        if "source_ref" not in (rd.fieldnames or []):
+            return None
+        n = art = 0
+        for row in rd:
+            if (row.get("source_ref") or "").strip() == "[verify]":
+                n += 1
+                art += (row.get("articulation") or "").strip() == "articulated"
+    return n, art
+
+
 def md_escape(text: str) -> str:
     return (text or "").replace("|", "\\|").replace("\n", " ")
 
@@ -93,6 +114,9 @@ def build(dataset_dir: Path, check: bool = False) -> Path:
     w(f"- **License**: {lic}  ")
     w(f"- **Contributors**: {contribs}  ")
     w(f"- **Rows**: {n_rows}  ")
+    unv = unverified(csv_path)
+    if unv is not None:
+        w(f"- **`source_ref` only `[verify]`**: {unv[0]} rows, {unv[1]} of them `articulated`  ")
     w("- **Generated**: deterministically from `datapackage.json` "
       "(timestamps via Git history)\n")
     w(f"\n{dp.get('description','')}\n")

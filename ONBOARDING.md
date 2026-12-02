@@ -14,7 +14,7 @@ Maintainer: Michael Schiltz · State described: 7 October 2026 · Repositories: 
 
 ## 1. The picture in one paragraph
 
-HistorEE keeps its **evidence** and its **claims** in two separate Git repositories, governed by one discipline. `HistorEE_codebooks` holds the evidence: two feature-coded censuses of historical institutional forms (cooperative organisational forms; loss-mitigation forms), their schemas, their controlled vocabularies, and a narrative record of every coding decision. `myfoamrepo` holds the claims: some 540 atomic Markdown notes, each arguing one thing, cross-linked by `[[wikilinks]]` and organised through hub notes. A **coding session** is the procedure by which the vault's sources and arguments are turned into rows in the codebooks — and, in its blind variant, the procedure by which the vault is deliberately *hidden* from the coder so that a coding can falsify an expectation rather than merely restate it. Understanding that double relation — the vault as the coder's evidence on the one hand, as the coder's contaminant on the other — is the single most important thing in this manual.
+HistorEE keeps its **evidence** and its **claims** in two separate Git repositories, governed by one discipline. `HistorEE_codebooks` holds the evidence: two feature-coded censuses of historical institutional forms (cooperative organisational forms; loss-mitigation forms), their schemas, their controlled vocabularies, and a narrative record of every coding decision. `myfoamrepo` holds the claims: several hundred atomic Markdown notes (current counts in the vault's generated `graph/stats.md`), each arguing one thing, cross-linked by `[[wikilinks]]` and organised through hub notes. A **coding session** is the procedure by which the vault's sources and arguments are turned into rows in the codebooks — and, in its blind variant, the procedure by which the vault is deliberately *hidden* from the coder so that a coding can falsify an expectation rather than merely restate it. Understanding that double relation — the vault as the coder's evidence on the one hand, as the coder's contaminant on the other — is the single most important thing in this manual.
 
 ---
 
@@ -25,7 +25,7 @@ HistorEE keeps its **evidence** and its **claims** in two separate Git repositor
 | Holds                   | Data, schemas, vocabularies, decision logs                                                                       | Arguments, distinctions, objections, source and archive notes                    |
 | Unit                    | One row = one characteristic of one form (`type_id` × `char_id`)                                                 | One note = one claim                                                             |
 | Canonical format        | UTF-8 CSV + Frictionless `datapackage.json`                                                                      | Markdown with YAML frontmatter and `[[wikilinks]]`                               |
-| Generated, never edited | `codebook.md`, `views/*`                                                                                         | `graph/graph.html`                                                               |
+| Generated, never edited | `codebook.md`, `views/*`                                                                                         | `graph/graph.html`, `graph/stats.md`                                             |
 | Enforcement             | CI (`validate.yml`) + local check scripts                                                                        | Pre-commit hook + CI (`vault.yml`) running `validate_vault.py`                   |
 | Narrative record        | Six logbooks, `CHANGELOG.md`, `records/`                                                                         | `source-session` frontmatter + `git blame`                                       |
 | Licence                 | Data and prose CC BY 4.0; code MIT                                                                               | Note prose CC BY 4.0; code MIT                                                   |
@@ -161,7 +161,7 @@ status: seed           # stub | seed | developed
 ---
 ```
 
-Of the current notes, roughly 210 are `permanent` (arguments), 300 `reference` (archives, editions, tooling) and 25 `source` (literature).
+Notes are `permanent` (arguments), `reference` (archives, editions, tooling) or `source` (literature). How many of each there are is in `graph/stats.md`, which the vault's pre-commit hook regenerates with the graph; this manual does not restate the figures, because they went stale within weeks every time it did.
 
 ### 4.2 Tags and the quarantined layers
 
@@ -169,7 +169,7 @@ Of the current notes, roughly 210 are `permanent` (arguments), 300 `reference` (
 
 ### 4.3 MOCs
 
-Maps of Content live in `mocs/` (28 at present): project hubs (`MOC - HistorEE`, `MOC - ERC Synergy Grant`), thematic hubs (`MOC - Entity-shielding and corporate forms`, `MOC - Risk-sharing vs risk-pricing`, `MOC - Islamic contract doctrine`, …), and a family of regional archive hubs (`MOC - Geniza archives`, `MOC - Japanese archives`, …) plus `MOC - Source editions`.
+Maps of Content live in `mocs/` (counted in `graph/stats.md`): project hubs (`MOC - HistorEE`, `MOC - ERC Synergy Grant`), thematic hubs (`MOC - Entity-shielding and corporate forms`, `MOC - Risk-sharing vs risk-pricing`, `MOC - Islamic contract doctrine`, …), and a family of regional archive hubs (`MOC - Geniza archives`, `MOC - Japanese archives`, …) plus `MOC - Source editions`.
 
 ### 4.4 Validation and the graph
 
@@ -180,7 +180,7 @@ git config core.hooksPath .githooks
 git config merge.ours.driver true
 ```
 
-The hook normalises headings, validates, and regenerates `graph/graph.html` (colour-coded, colourblind-safe, Dark2 palette). `scripts/new_note.py` scaffolds a schema-correct note. A failing validator aborts the commit — by design.
+The hook normalises headings, validates, and regenerates `graph/graph.html` (colour-coded, colourblind-safe, Dark2 palette) and `graph/stats.md`, the vault's counts. `scripts/new_note.py` scaffolds a schema-correct note. A failing validator aborts the commit — by design.
 
 ### 4.5 In this vault, a filename is a claim
 
@@ -203,7 +203,7 @@ The relation runs in five channels.
 
 **1. The vault is the coder's evidence.** The protocol is explicit: code from the maintainer's own sources and vault notes where they exist, not from general knowledge. Where a vault note flags a question as open, the coding inherits `low` confidence and says so. Source notes (`type: source`) and edition notes record page offsets, holdings and editorial problems that a coder needs before opening a PDF.
 
-**2. The `database:` field links claims to data.** A note naming `database: [organizational_forms]` asserts that its argument is anchored in that census; the graph draws an edge from the note to the dataset. Sixty-odd notes carry it at present.
+**2. The `database:` field links claims to data.** A note naming `database: [organizational_forms]` asserts that its argument is anchored in that census; the graph draws an edge from the note to the dataset. `graph/stats.md` counts the notes that carry it, by dataset.
 
 **3. `source-session` slugs are the quarantine handles.** Every non-MOC note records the session it came from. `make_blind_bundle.py --withhold-sessions <slug,slug>` removes every note with those slugs from a bundle and then scrubs the MOC entries, Foam link-reference definitions and inline wikilinks that pointed at them. The slug is what lets an operator withhold material without reading it.
 
@@ -359,7 +359,7 @@ GitHub holds the data and the notes. Google Drive holds the grant application, t
 
 ### 9.3 Known standing defects
 
-Do not be surprised by them, and do not repair them inside an unrelated batch: 130 cells (101 organisational, 29 loss) carry nothing in `source_ref` but `[verify]`, none of them `articulated`; a handful of live notes still cite `proposed-of/`; several characteristics are flagged in the vocabulary as borrowed from one tradition (`AP4`, `MG4`, `FP4` are *waqf*-shaped). The rule is to flag, count and leave — a defect is repaired in its own commit, not inside the batch that discovered it, unless it blocks that batch.
+Do not be surprised by them, and do not repair them inside an unrelated batch: cells that carry nothing in `source_ref` but `[verify]`, none of them `articulated` (each dataset's `codebook.md` gives the current count); a handful of live notes still cite `proposed-of/`; several characteristics are flagged in the vocabulary as borrowed from one tradition (`AP4`, `MG4`, `FP4` are *waqf*-shaped). The rule is to flag, count and leave — a defect is repaired in its own commit, not inside the batch that discovered it, unless it blocks that batch.
 
 ### 9.4 Vocabulary gaps
 
