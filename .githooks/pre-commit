@@ -1,0 +1,46 @@
+#!/bin/sh
+# pre-commit: refuse a commit when a generated file does not match its generator.
+#
+# datasets/*/codebook.md and the undated views/*.md|tex are generated (README, "Three layers";
+# CONTRIBUTING §5). A hand edit to one of them, or a data or schema change committed without
+# regenerating, is caught here before it enters history, not by CI after the push. These are
+# the checks CI runs, in --check mode: nothing is written.
+#
+# Runs only when the commit touches a generated file or an input to one, so a logbook-only
+# commit is never held up by a stale view it did not cause. The checks read the working tree,
+# not the index: stage regenerated files together with their inputs.
+#
+# Enable once per clone:   git config core.hooksPath .githooks
+# Bypass deliberately:     git commit --no-verify
+
+cd "$(git rev-parse --show-toplevel)" || exit 1
+
+git diff --cached --name-only | grep -qE '^(datasets/|vocabularies/|views/|scripts/build_)' || exit 0
+
+PY=$(command -v python3) || {
+  echo "pre-commit: python3 not found; generated-file check skipped (CI will still run it)." >&2
+  exit 0
+}
+
+fail=0
+"$PY" scripts/build_codebook.py --check >/dev/null || fail=1
+
+for f in views/*.md views/*.tex; do
+  [ -f "$f" ] || continue
+  b=$(basename "$f"); ext=${b##*.}; stem=${b%.*}
+  case "$stem" in *-20[0-9][0-9]-[0-9][0-9]-[0-9][0-9]) continue ;; esac   # dated snapshots are frozen
+  ds=${stem%%--*}; comp=${stem#*--}
+  set -- --dataset "$ds" --component "$comp" --format "$ext" --check
+  [ "$ds" = organizational_forms ] && set -- "$@" --mechanism all
+  "$PY" scripts/build_views.py "$@" >/dev/null || fail=1
+done
+
+if [ "$fail" -ne 0 ]; then
+  cat >&2 <<'MSG'
+pre-commit: a generated file does not match its generator (see above).
+  codebook.md and views/ are never edited by hand: edit datapackage.json, data.csv or the
+  vocabulary, run scripts/build_codebook.py and/or scripts/build_views.py, and stage the result.
+MSG
+  exit 1
+fi
+exit 0

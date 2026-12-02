@@ -25,3 +25,10 @@
 # artifact, not authored source. Exclude it from Linguist's language stats
 # (and collapse it in diffs).
 codebook-preview.html linguist-generated=true
+
+# The codebooks and views are generated (README, "Three layers"). Marked so GitHub
+# collapses them in diffs and leaves them out of language stats: review the schema
+# or data change that produced them instead.
+datasets/*/codebook.md linguist-generated=true
+views/*.md             linguist-generated=true
+views/*.tex            linguist-generated=true

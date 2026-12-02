@@ -1,0 +1,9 @@
+{
+  // datasets/*/codebook.md and views/ are generated (README, "Three layers"): edit the schema,
+  // data or vocabulary and regenerate. The editor opens them read-only; to override for one
+  // session, run "File: Toggle Active Editor Read-only in Session".
+  "files.readonlyInclude": {
+    "datasets/*/codebook.md": true,
+    "views/**": true
+  }
+}

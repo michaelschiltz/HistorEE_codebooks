@@ -31,6 +31,8 @@ HistorEE_codebooks/
 ├── scripts/make_blind_bundle.py    builds a working copy with withheld material physically absent
 ├── .github/workflows/validate.yml  CI: vocabularies, dependence columns, schema, codebooks, views
 ├── .github/CODEOWNERS         enforces review on schema/data/vocabulary changes to protected main
+├── .githooks/                 pre-commit: generated files current · pre-push: research-ledger (git config core.hooksPath .githooks)
+├── .vscode/settings.json      opens codebook.md and views/ read-only in VS Code
 ├── CONTRIBUTING.md            the coding manual — read before touching data
 ├── CHARACTER-CODING.md        when a new characteristic is warranted, and when it is a mistake
 ├── CLAUDE.md                  rules governing assistant sessions in this repository
