@@ -1,42 +1,132 @@
-# RULINGS — geniza-partnership-2026-12-03: scope and reading conventions for the coding of partnership in the Geniza legal documents
+# Rulings on the adjudication of pass geniza-partnership-2026-12-03
 
-Ruled by MS in chat, 2026-12-03 (about 19:50 JST), on the operator's recommendations, all adopted as recommended. Written up by `ai` (`claude-opus-5-5`) as operator. **This file goes into the blind bundle.** It is worded so as to carry no expectation about any coded value. The operator's reasons and expectations are in other files, which are withheld.
+Maintainer: MS (Michael Schiltz). Date: 2026-12-03.
+Pass: blind first coding `geniza-partnership-2026-12-03`, frozen in `proposed-of/` (priors sha256 ed0ce755…ace0c).
 
-## 1. Scope
+The agenda and recommendations came from the coding chat. **This review is not independent.** The coder proposed every item that was ruled on, and MS ruled on each one. The rows that follow from these rulings were re-derived from the frozen instance files by `SCRIPTS-geniza-partnership-2026-12-03-adjudication/split.py`. That script reads the frozen files and does not change them.
 
-| No. | Ruling                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
-|-----|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| S0  | **One new row in `organizational_forms`**: partnership as practised in the legal documents of the Cairo Geniza (Fustat and the Jewish communities of Egypt and their correspondents). Working code `geniza_partnership`. The coder settles the referent and the period from the documents, and proposes the type row's name, tradition and period.                                                                                                                                                                                                                             |
-| S1  | **Corpus**: the documents in `sources/editions/`, drawn from the Princeton Geniza Project dataset (`princetongenizalab/pgp-metadata`, commit `82678cbcd287b94ba0c15e5d237fc52c90c7d0d9`, CC BY-NC 4.0). The selection is every PGP legal document tagged `partnership`, `commenda`, `qirad`, `investment`, `muslim partners` or `non-jewish partners`, with a digital edition, dated or inferred before 1300. That gives 87 documents. **The selection is the PGP's tagging, not a reading of the documents, and is to be recorded as the row's survival and selection rule.** |
-| S2  | **Holdback**: 20 of the 87 are held back for a later independent replication. They were drawn with `random.Random(20261203).sample` over the PGPIDs sorted numerically; the list's SHA-256 is `06625680dd8c553f390ddda75c68b7cf56f4c2462ac0060e17dfdb125e09a182`. **The coder receives the other 67 and codes all of them.**                                                                                                                                                                                                                                                   |
-| S3  | **Out of scope**: tagged documents without a date or an inferred date, documents of 1300 and after, and untagged documents. None is in the bundle.                                                                                                                                                                                                                                                                                                                                                                                                                             |
-| S4  | **Assignment is by structure, not by the term a document uses.** Every document read is an instance, assigned to the row or not. **One row**, with the variant recorded per instance. A split into two rows is proposed only where each variant has at least three instances and is coherent.                                                                                                                                                                                                                                                                                  |
-| S5  | **Form-level value**: the modal state across the instances that state it, with the counts in `notes`. A tie is recorded as such and coded `P` where the characteristic allows it, otherwise reported for MS's ruling.                                                                                                                                                                                                                                                                                                                                                          |
-| S6  | **Comparison rows withheld.** The rows of other forms with which this one will be compared are not in the bundle. The comparison is made after this row is frozen.                                                                                                                                                                                                                                                                                                                                                                                                             |
-| S7  | **Also one row in `loss_mitigation_forms`**, `geniza_partnership_alloc`, coded only on the ten cells coded for the commenda family's `_alloc` rows: `MC1`, `MB3`, `RB1`–`RB4`, `PR1`, `PY0`, `VF1`, `VF2`. The census's rule applies: a characteristic lives in exactly one dataset.                                                                                                                                                                                                                                                                                           |
-| S8  | **Code from the edition**, in the original (Judaeo-Arabic, Hebrew, Aramaic, Arabic). A translation is an aid and is the translator's reading. Every quotation that carries a cell gives the original with an English rendering. Where a passage could not be read without the translation, the cell's `notes` say so.                                                                                                                                                                                                                                                          |
+## Rulings
 
-**Evidence class** (CONTRIBUTING §3, ruled 2026-11-18). A digital edition read in full is a deed read in full in an edition: `primary-transactional`, able to carry any value. **The PGP description, tags and inferred date are a finding aid and are never evidence of roles or of a clause;** they are not in the bundle. **Where a document has two editions**, a passage that carries a cell is checked in both, and any divergence is recorded. **The editors' sigla for damage and conjecture are kept in quotations.** A coded absence (`.NR`, `0`, "not stated") on a damaged document says whether the relevant part survives.
+### 1. Split (S4)
 
-## 2. Reading conventions
+**Ruling.** The single row is split into two rows in each dataset.
 
-| No. | Convention                                                                                                                                                                                                                                                                                                                                                              |
-|-----|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| C1  | **What is an instance of the form.** A document is assigned to the row if it records, creates, varies or ends an arrangement in which two or more parties share the profit of a joint commercial or productive enterprise, whatever word it uses. Agency appointments and powers of attorney with no stated share of profit are recorded as instances **not assigned**. |
-| C2  | **Variant, by structure.** Each assigned instance records `capital_from` (both / one / stated per party), `transacts` (both / one / unstated) and `labour_only` (y/n). The variant label is derived from these fields, never from the document's term for the arrangement.                                                                                              |
-| C3  | **Initiation, recorded not used.** The act by which the arrangement is said to begin (for instance a common purse, an act of acquisition, a handing over of funds, or none stated) goes in an instance field. It decides nothing about assignment or value.                                                                                                             |
-| C4  | **Scope words are not liability words.** Words or clauses describing the range of the partners' business ("unlimited", "limited", "general", "specified", everything that comes to their hands, a single shop or commodity) are recorded as `scope` at instance level. **They are never evidence for `LR1`, `AP3` or any other liability cell.**                        |
-| C5  | **Loss and profit from the document's own clause only.** A document silent on the division of loss gives `.NR` for that instance on that point. The rules of Jewish or Islamic law are never used to fill a silence in a document.                                                                                                                                      |
-| C6  | **Language ascribing property, profit or debt to the partnership as such** is quoted at instance level (original and rendering). It is coded only under the written definitions of `LP2`, `LP3`, `AP1` and `AP2`, and **every such cell is flagged for MS** whatever its value.                                                                                         |
-| C7  | **Releases.** A release that restates the terms of the partnership it ends is coded on the restated terms, as an instance of that partnership, with the release as locator. **A release's general list of possible claims is formulary and is evidence of nothing about any form.**                                                                                     |
-| C8  | **Formulary and forum, recorded not used.** References to bodies of law (for instance "Jewish law or gentile law"), the court or witnesses before whom a document was drawn, and its formulary, are recorded as instance fields (`formulary`, `forum`). They are never evidence of the law governing the partnership's terms.                                           |
-| C9  | **Court records and testimony** are coded only on what the record states the terms were, with the speaker recorded. A party's claim is not the court's finding.                                                                                                                                                                                                         |
-| C10 | **Joined fragments and drafts.** Fragments joined in the edition, or a draft paired with a fuller text, form one instance, with every locator given. A scribal draft or note is the instance only if no fuller text survives.                                                                                                                                           |
-| C11 | **Secondary prose is never evidence.** Descriptions, editors' discussions and commentary are finding aids.                                                                                                                                                                                                                                                              |
+**Placement.** Instances are placed by the instance-level CF1:
 
-## 3. The deed-level record (required)
+| Row | CF1 | Instances |
+|---|---|---|
+| `geniza_partnership_joint` | 0 | 8: 1103, 2601, 2719, 4286, 5353, 7252, 8872, 9290 |
+| `geniza_partnership_capital_labour` | 1 or P | 12: 1774, 2094, 2180 (+1421), 2513, 2717, 2734, 2981, 3168, 3524, 5335, 5351, 9252 |
 
-Per CONTRIBUTING §3 and `code-a-form` Step 3 (d):
+**Unplaced instances.** Ten assigned instances have contribution or labour clauses that are lost or one-sided: 1111, 2405, 3084, 3096, 3430, 3445, 3451, 6430, 7842 and 15739.
+- They are counted in neither row.
+- Their states are reported in each cell's notes.
+- Their placement is recorded in `INSTANCE-PLACEMENT-geniza-partnership-2026-12-03.csv`.
 
-- **`INSTANCES-geniza-partnership-<date>.csv`**: one row per document read, assigned or not. Fields: `pgpid`, `shelfmark`, `date_as_given`, `date_standard`, `languages`, `editors`, `translation_used` (y/n), `assigned` (y/n), `variant`, `capital_from`, `transacts`, `labour_only`, `initiation`, `scope`, `formulary`, `forum`, `document_kind` (founding contract / variation / release / court record / account / draft / other), `damage` (none / partial / heavy), `notes`.
-- **`INSTANCE-CHARS-geniza-partnership-<date>.csv`**: `instance_id,char_id,state,quote,locator,notes`, for every characteristic an instance answers. The quote is in the original with a rendering, and the locator is the PGPID with the edition and its line numbers.
+**Superseded rows.** The frozen rows `geniza_partnership` and `geniza_partnership_alloc` are superseded and are not entered.
+
+**Coder's reading, for MS to confirm.** The coder also split the `_alloc` row, so that each form keeps a loss-allocation row that co-occurs with it. If the `_alloc` row is kept whole, A and B differ on RB3, RB4, VF1 and VF2, and the single row would mix them.
+
+### 2. Ties
+
+**Ruling.** A tie is coded `.TI`, never `P`. CONTRIBUTING §4 governs over the tie clause of S5.
+
+**At application.** `.TI` must be added to `missingValues` in both datapackages. It is used in these cells:
+- capital-labour row: TS3, CI1 and CI2;
+- capital-labour `_alloc` row: VF1.
+
+**Effect of the split on CI5.** The 2:2 tie of the frozen coding dissolves. CI5 is segregated in A (2601) and commingled in B (2180, 3524).
+
+### 3. RB3
+
+**Ruling.** The aḥrayut clause of 15739 is formulary under C8.
+
+**Effect.**
+- RB3 is `real-estate` in the capital-labour `_alloc` row, resting on 5335 alone (low, thin).
+- RB3 is `.NR` in the joint `_alloc` row.
+- 15739 is unplaced in any case.
+
+### 4. Assignment
+
+**Ruling.** The assignment is upheld as coded: 31 documents form 30 instances. The four borderline documents (3200, 4143, 8366, 35686) stay unassigned.
+
+### 5. C6/A11
+
+**Ruling.** LP2, LP3, AP1 and AP2 stay `.NR` in both rows. Naming the arrangement or its fund is not holding property. The strongest passages (2513, 5335) stay quoted in the capital-labour row's LP2 note.
+
+### 6. Thin cells
+
+**Ruling.** A cell that rests on one to three instances keeps its modal value at confidence `low`. It is barred from any comparative claim until the 20 held-back documents are coded. Each such cell is flagged THIN in its notes:
+
+| Row | Thin cells |
+|---|---|
+| joint | TS3, CI2, CI5, LR4, FP2 |
+| joint `_alloc` | VF1 |
+| capital-labour | TS3, CI2, CI5 |
+| capital-labour `_alloc` | RB3, VF1, VF2 |
+
+### 7. Vocabulary
+
+**Recorded as candidates, no value added:**
+- RB1: a holder rule (peril on whoever holds the funds, 8872).
+- TS2: a term ending on a condition ("until our capitals are recovered", 4286).
+
+**Added now, VF1 `stipulated-trust`.** Draft definition for the loss_mitigation_forms vocabulary:
+
+> **stipulated-trust**: the contract makes a named party's own statement (of loss, of what is owed, or of his dealings) decisive by stipulation, "as two valid witnesses" or free of oath (Hebrew *neʾemanut*). Distinct from `claimant-oath`, where the statement must be sworn.
+
+**Instance recodes,** recorded in `INSTANCE-CHARS-DELTA-geniza-partnership-2026-12-03-adjudication.csv` (the frozen file is untouched):
+
+| Instance | VF1 | Note |
+|---|---|---|
+| 1774 | `.NR` → `stipulated-trust` | |
+| 2601 | `.NR` → `stipulated-trust` | Object of the trust lost; counted as general. |
+| 4286 | `.NR` → `stipulated-trust` | |
+| 2734 | stays `.NR` | The clause trusts the working party "on the profit"; VF1 asks how a loss is established. Counted, B's VF1 would read `stipulated-trust` 2:1 instead of `.TI`. **For MS.** |
+| 3445 | stays `.NR` | One party's statement (C9/A6); unplaced in any case. |
+
+### 8. Source language and scribe
+
+**`jrb`.** `jrb` (Judaeo-Arabic) is added to `source_lang` in both datapackages. Every non-`.NA` cell moves from `ar` to `jrb`.
+
+**Scribe.** A1's `scribe` is read strictly: it is filled only where the document names its writer, and signatories stay in `forum`. No instance changes, since all 67 already carry `.NR`.
+
+## The re-derived rows
+
+The full values and notes are in the PROPOSED-ROWS files.
+
+| Dataset | Row | Instances | Cells | Changed from the frozen row |
+|---|---|---|---|---|
+| organizational_forms | joint | 8 | 33 | MG2 `single-principal` low → `collective` medium (7/8); CF1 `0` → `0` high (by construction); TS2 → medium; CI5 `.TI` → `segregated` (thin); AP3 `0` → `.NR`, FP4 `P` → `.NR` (their instances are unplaced) |
+| organizational_forms | capital-labour | 12 | 33 | CF1 `0` → `P` low (7:5); **CF2 `.NA` → `P` medium (6/6)**; MG2 → `single-principal` medium (11/12); TS2 → `single-venture`; CI1 → `.TI` (6:6); TS3 and CI2 → `.TI`; CI5 → `commingled` (thin); LR4 → `.NR` |
+| loss_mitigation_forms | joint `_alloc` | 8 | 10 | RB3, RB4 and VF2 → `.NR`; VF1 → `stipulated-trust` (thin) |
+| loss_mitigation_forms | capital-labour `_alloc` | 12 | 10 | VF1 → `.TI`; RB3 `real-estate` (thin); RB4 `0` low (4 instances) |
+
+**Check.** Every cell was checked by script against S5 on its placed instances, with ties coded `.TI`. No cell departs from it.
+
+**Notes order.** Every note now begins with the source class. In the frozen rows, flagged cells put the flag first, contrary to the brief.
+
+## Open for MS (not ruled)
+
+- **a. The `_alloc` split** (the coder's reading of ruling 1, above).
+- **b. RB4 in the joint `_alloc` row.** It is coded `.NR`, because the locator labour-party has no referent where CF1 is 0. If the schema conditions RB4 on CF1, the cell is `.NA`. The blind chat could not check.
+- **c. 2734 on VF1** (ruling 7 table).
+- **d. A further split of B.** CI1's tie follows CF1:
+  - CI1 is none in all five CF1-1 instances (2180, 2734, 3524, 5351, 9252);
+  - it is common in six of the seven CF1-P instances.
+  
+  The CF1-1 group holds all three instances that call themselves qirāḍ (2180, 3524, 9252). A split on CF1 (5 and 7 instances) would meet S4's count. It was not made.
+- **e. The boundary of the capital-labour row** with the census's existing qirāḍ and ʿisqa forms. The coder saw only their `_alloc` codes (exposure declared in the NOTES), not their rows, so this boundary is for MS to settle.
+- **f. 3084.** Its formulary carries a neʾemanut clause (נאמנים כשני עדים כשרים) that was not coded. 3084 is unplaced, so this changes no cell.
+
+## Application checklist
+
+1. Enter the four rows from `PROPOSED-ROWS-…-adjudicated-*.csv` and the four type rows from `PROPOSED-TYPE-ROWS-…-adjudicated-*.csv`. Do not enter the frozen `proposed-rows` or `proposed-type-rows`.
+2. Add `.TI` to `missingValues` in both datapackages.
+3. Add `jrb` to the `source_lang` enum in both datapackages.
+4. Add VF1 `stipulated-trust` with the definition above. Log the RB1 and TS2 candidates.
+5. Add works.csv rows for each edition: Ackerman-Lieberman 2007; Goitein, unpublished; Weiss 1967, 1970; Gil 1983; Goitein and Friedman 2009; Khan 1993.
+6. Register the pass in PASSES in `check_counts.py`. Add the research-ledger entry name to the NOTES.
+7. Assign record_ids in place of `OF-XXXX-NN` and `LM-XXXX-NN`.
+
+**Coded absences.** These are unchecked against page images. Only the two A8 passages (1103 RB1, 3430 MG2) were looked at.
