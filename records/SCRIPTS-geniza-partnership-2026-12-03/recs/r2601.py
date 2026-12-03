@@ -1,0 +1,25 @@
+R=dict(pgpid='2601',shelfmark='ENA 1822a.56',scribe='.NR',
+parties='''אלשיך אלסדיד ... [מר ור פינחס ...] מר ור אלעזר הכהן בר הזקן החכם (Phineas [restored] b. Eleazar ha-Kohen): partner; מר ור משה הלוי בר ... (Moses ha-Levi b. [...]): partner''',
+date_as_given='''פי אלעשר אלאול מחדש אדר שני [year lost] (the deed) | [term] אולהא תאריך הדא אלמסטור (start of term: the date of the deed)''',
+date_standard='first ten days of Adar II, year lost; the Nagid\'s epithets (הרב המובהק הפטיש החזק נר המערבי) match those in PGPID 1111 (1218 CE), a finding aid only; coder conversion not possible',
+languages='Judaeo-Arabic; Hebrew/Aramaic formulary',editors='Ackerman-Lieberman 2007; Goitein unpublished',translation_used='n',assigned='y',
+variant='P2-C2-T2-L0',parties_n='2',capital_from='Phineas: cash, amount lost (אכרג כל ואחד מ[נהמא] ... מצ]רייה); Moses: cash, amount lost',transacts='Phineas: y; Moses: y',labour_only='none',
+initiation='''contribution: אכרג כל ואחד מ[נהמא ... מצ]רייה ואצאפו דלך "each of them put out [... Egyptian coin] and they added that together" (ll. 5-6)''',
+scope='''cloth: ופיהא אלבז (l. 5); בז (l. 19)''',term='''[period lost] אולהא תאריך הדא אלמסטור "the first of which is the date of this document" (l. 8)''',
+exit='''ואן אנעתק אחדהם פי [...] אמר אלשרכה אלמדכורה או במר[ץ] פי דלך אלמדה "and if one of them is held back in [...] the affair of the said partnership or by illness in that period" (ll. 11-13); consequence lost''',
+restrictions='''ויאכדו ויעטו חסב ארבא[ב הדא אלשגל] "and they take and give according to the masters [of this occupation]" (l. 7; restoration ed. 1): clause by reference to the practice of others (A12)''',
+formulary='qinyan (restored); בלי אונס; ביטול מודעין (restored)',forum='testimony before witnesses, Cairo, under the Nagid (epithets only survive)',
+document_kind='founding contract',damage='heavy',
+notes='''Left half of the right-hand column survives; most line ends lost. Assigned: profit in equal halves is stated (l. 9). Mutual neʾemanut: each partner trusted as two valid witnesses (l. 15). Items outside the partnership listed on a separate sheet (l. 18). Ed. 2 restores nothing; ed. 1's restorations ([מר ור פינחס], ארבא[ב הדא אלשגל], the formulary) are the editor's; ed. 2 reads מעשיו for מעכשיו (l. 21). Translation renders ארבא[ב "princip[als"; ארבאב are "masters/practitioners"; logged.''')
+L='PGPID 2601 (ENA 1822a.56), ed. Ackerman-Lieberman 2007, recto'
+P='''מן פאידה כאן בינהמא נצפין באל[סויה ...] באלסויה "of profit, it shall be between them in equal halves [...] equally" (ll. 9-10)'''
+C=[('CF1','0','''אכרג כל ואחד מ[נהמא] ... ויאכדו ויעטו (ll. 5-7)''',L+' ll. 5-7; ed. Goitein ll. 5-7','both contribute and both transact'),
+('CF3','bilateral',P,L,''),('LR3','1',P,L+' l. 9; ed. Goitein l. 9','profit halves'),
+('LR2','coupled',P,L+' l. 9',''),
+('LR6','.IL',P,L+' ll. 9-10','a second באלסויה at l. 10 may close a loss clause, but the words are lost (A9: .IL)'),
+('CI1','common','''ואצאפו דלך "and they added that together" (l. 6)''',L+' l. 6',''),
+('CI5','segregated','''כארג ען אלשרכה מכתובין פי ורקה ה[דא] "outside the partnership, written on this sheet" (l. 18)''',L+' l. 18','what is outside the partnership is listed apart. Low: context lost'),
+('MG1','contract',P,L,''),('MG2','collective','''ויאכדו ויעטו (l. 7)''',L+' l. 7',''),
+('FP1','commercial-profit','''ופיהא אלבז ... מן פאידה (ll. 5, 9)''',L,''),('MC1','allocation',P,L,''),('PR1','0',P,L,''),
+('VF1','.NR','''ואן כל ואחד [מנהמא] נאמן כשני עדים כשירים "and that each of them is trusted as two valid witnesses" (l. 15)''',L+' l. 15','mutual neʾemanut clause; object of the trust lost; no VF1 value states a party\'s word made decisive by stipulation. Reported under question 4.'),
+('LP2','.NR','''אמר אלשרכה אלמדכורה ... כארג ען אלשרכה "the affair of the said partnership ... outside the partnership" (ll. 12, 18)''',L+' ll. 12-18','C6/A11 designation. FLAG C6.')]

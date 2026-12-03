@@ -1,0 +1,17 @@
+R=dict(pgpid='3096',shelfmark='T-S 12.126',scribe='.NR',
+parties='''אלשיך יוסף הזקן הנכבד הרו[פא] (Joseph the physician): declarant, partner in the sugar factory; ובנו אלשיך אבו אלעלא [הבחו]ר הנכבד הרופא (his son Abū al-ʿAlāʾ the physician): declarant, partner; אלשיך מפצל התלמיד היקר בן ... (Mufaḍḍal the student b. [...]): admitted partner, advances 50 + 50 dinars; recipient of the deed; אלשיך אבו אל[...] (Mufaḍḍal's elder, זקנו): holder of 50 dinars on deposit, non-party; sellers of raw sugar (בעלי ... אן המוכרים לנו אלכנד): non-parties''',
+date_as_given='''בחדש אייר שנת [..]... אתקמ. לשטרות (the deed; units digit lost) | בשנת דמששטש בשיטה קדמיתא (a correction note; ed. 1 only)''',date_standard='Iyyar 154[x] Era of Documents (Seleucid) = 1229-1238 CE (April/May; units digit lost); coder conversion',
+languages='Hebrew; Arabic words (אלשיך, פי אלמטבך, אלכנד)',editors='Ackerman-Lieberman 2007 (Doc. 37); Goitein unpublished',translation_used='n',assigned='y',
+variant='P3-C?-T?-L?',parties_n='3',capital_from='Mufaḍḍal: cash, חמשים דינרים מצרים זהב (deposited with his elder) and חמשים דינרים advanced; Joseph: .NR; Abū al-ʿAlāʾ: .NR',transacts='.NR',labour_only='.NR',
+initiation='''admission and advance: [...] אותו שותף עמנו פי אלמטבך סוכר ... וקדם אלשיך מפצל כ[מו כ]ן חמשים דינרים להיות מוכנים "[we admit] him as partner with us in the sugar factory ... and Mufaḍḍal likewise advanced fifty dinars to be ready" (ll. 9, 14-15)''',
+scope='''פי אלמטבך סוכר "in the sugar factory" (l. 9); raw sugar (אלכנד) bought (l. 14)''',term='''כל ימי שותפותם באלמטבך "all the days of their partnership in the factory" (l. 16)''',exit='.NR',restrictions='.NR',
+formulary='qinyan בלשון מעכשיו; ביטול מודעין; והכל מהימן ובריר שריר וקיים',forum='testimony before witnesses, Fustat, רשות אדוננו הנגיד ... אברה]ם; signed Jehiel b. Eliakim',
+document_kind='founding contract',damage='partial',
+notes='''Admission of a third partner to a sugar factory; profit and loss in thirds. The incumbents' contribution (presumably the factory) is not stated. Editions diverge at l. 15: ed. 1 כאשר התנו "as they stipulated", ed. 2 באמתחתנו "in our bag" (the place the advanced 50 dinars are held); bears on capital_from only, not a cell. Year digits lost in both. Translation consistent with ed. 1.''')
+L='PGPID 3096 (T-S 12.126), ed. Ackerman-Lieberman 2007, recto'
+P='''וקבלנו להיות שלשתנו שוים בריוח ובהפסד אם ריוח יהיה ייחץ לשלשה ו[לכל] אחד משל[שתנו ש]ליש ואם הפסד יהיה כמו כן ייחץ לש[לשה] "and we have accepted that the three of us be equal in profit and in loss: if there is profit it shall be divided in three, a third to each of the three of us, and if there is loss it shall likewise be divided in three" (ll. 9-11)'''
+C=[('CF3','multilateral',P,L+' ll. 9-11',''),('LR3','1',P,L+' ll. 9-11; ed. Goitein ll. 9-11','thirds'),('LR2','coupled',P,L+' ll. 9-11',''),('LR6','symmetric',P,L+' ll. 9-11; ed. Goitein ll. 9-11','profit and loss alike'),
+('MG1','contract','''כאשר התנו וקבלו שלשתם להיות שותפים בריוח ובהפסד (ll. 15-16)''',L+' ll. 15-16',''),
+('FP1','commercial-profit','''פי אלמטבך סוכר (l. 9)''',L,'sugar factory'),('MC1','allocation',P,L,''),('MB3','voluntary','''כי רצינו ברצון נפשנו (ll. 8-9)''',L,'stated in the body before the admission'),
+('RB1','shared',P,L+' ll. 10-11',''),('RB2','shared',P,L+' ll. 10-11',''),('PR1','0',P,L,''),
+('LP2','.NR','''כל ימי שותפותם באלמטבך (l. 16)''',L+' l. 16','C6/A11 designation. FLAG C6.')]

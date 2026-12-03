@@ -1,0 +1,32 @@
+records: blind first coding of geniza_partnership (Geniza legal documents)
+
+Carry the coding chat's output for pass geniza-partnership-2026-12-03 into
+records/ exactly as received from the bundle's proposed-of/:
+
+- INSTANCES-geniza-partnership-2026-12-03.csv (67 documents read)
+- INSTANCE-CHARS-geniza-partnership-2026-12-03.csv (483 readings)
+- proposed rows: 33 cells of geniza_partnership, 10 of geniza_partnership_alloc
+- proposed type rows; coding notes; logbook draft
+
+31 of the 67 documents are assigned (30 instances). Every instance shares
+outcome, not a fixed return (LR2 coupled 30/30, LR3 1 in 28/30), and loss
+follows gain wherever stated (LR6 symmetric 16/16). In the capital-labour
+deeds the working party bears a defined share of capital loss (CF2 P,
+6 of 6), which the derivation then drops: the form-level CF1 is 0 by
+8 to 7, so CF2 is .NA. A split into a both-capital and a capital-labour
+row is proposed under S4, not applied.
+
+For MS:
+- C6/A11 flags on LP2, LP3, AP1, AP2.
+- A tie (CI5 .TI, token not yet in the schema).
+- The C8/RB3 question on the ahrayut clause.
+- Four borderline assignments.
+
+The priors were committed and pushed before any source was opened
+(sha256 ed0ce755...ace0c).
+
+Real record IDs are assigned at application; the rows are not yet in
+data.csv.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_017j9yTqoZUzsc8LZb4wMc3C

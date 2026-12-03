@@ -1,0 +1,10 @@
+R=dict(pgpid='2126',shelfmark='T-S 13J8.12 + T-S 8J4.7',scribe='.NR',
+parties='''מר משה בר אברהם (Moses b. Abraham): declarant, principal; מר ור עמרם הזקן בן ... יוסף החסיד (Amram the Elder b. Joseph he-Ḥasid): appointed agent (אפטרופא, וכיל), donee of four cubits in the Land of Israel; מ מחבוב בן חבאן (Maḥbūb b. Ḥibbān): counterparty (כצמי) holding Moses's goods and 6½ + 6½ dinars; חסון הלוי בר שלמה (Ḥassūn ha-Levi b. Solomon): carrier, non-party; מר ורב נסים ביר שלמה (Nissim b. Solomon): carrier, non-party''',
+date_as_given='''[ ] יומין בירח אדר דשנת אלפא ותלת מאה ותשעין וחמש שנין למנינא (the power of attorney; day blank in the edition)''',
+date_standard='Adar 1395 Era of Documents (Seleucid) = 1084 CE (February/March); coder conversion',
+languages='Judaeo-Arabic; Aramaic/Hebrew formulary',editors='Ackerman-Lieberman 2007 (Docs. 57A-B); Goitein unpublished',translation_used='n',assigned='n',
+variant='.NA',parties_n='2',capital_from='.NR',transacts='.NR',labour_only='.NR',initiation='.NR',scope='.NR',term='.NR',exit='.NR',restrictions='.NR',
+formulary='gift of four cubits of land in the Land of Israel (אגב) to found the agency; qinyan; neʾeman clause (נאמן בדיבורו כשני עדים ... פטור מכל אנפי דשבועות); אחריות; דלא כאסמכתא',
+forum='testimony before undersigned witnesses, Fustat; signatures not printed',document_kind='other',damage='partial',
+notes='''Power of attorney (וכאלה, l. 45) to recover from Maḥbūb b. Ḥibbān a scent-bag of jewellery sent via Amram and 13 dinars, with full powers to litigate, settle, release and appoint a sub-agent. No arrangement sharing profit: not assigned (C1). Translation renders צחבה חסון "a deposit with a formal friend (ṣuḥba) of Ḥassūn" (l. 14): ṣuḥbata Ḥassūn is "in the company of / carried by Ḥassūn"; logged, no cell. Ed. 2 prints struck words ([[מן חסון דנן]], [[טאילתין]], [[למר עמרם דנן]], [[מן שאן דלך מצלחה]]) without the deletion sigla, and reads יבארך for יבארי (l. 30), ירתק for יותק (l. 41), ויחרס for ויחרם (l. 25); none carries a cell.''')
+C=[]

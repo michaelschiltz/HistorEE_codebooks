@@ -1,0 +1,11 @@
+R=dict(pgpid='3509',shelfmark='T-S 18J1.21',scribe='.NR',
+parties='''מ ור צדקה הבחור היקר המשורר בר ... צמח (Ṣedaqa the poet b. Ṣemaḥ): requester of the testimony, holder of goods on qirāḍ; אלשיך אבו אלמעאלי אלדהבי מ ור שלמה הזקן בר מ ור יכין (Abū al-Maʿālī al-Dhahabī Solomon b. Yakhin): sick declarant, investor; the witnesses: speakers''',
+date_as_given='''פי יום אלסבת מן חדש כסליו מן סנתנא הדה אלתי הי שנת אתלח לשטרות (the deathbed visit) | יום אלאתנין אלכאמס ואלעשרין מן חדש טבת מן אלסנה אלמדכורה (the record)''',date_standard='a Sabbath in Kislev 1438 Era of Documents (Seleucid) = 1126 CE (November/December) | Monday 25 Tevet 1438 Sel. = 1127 CE (January); coder conversion',
+languages='Judaeo-Arabic; Aramaic/Hebrew formulary',editors='Goitein unpublished',translation_used='n',assigned='n',
+variant='.NA',parties_n='2',capital_from='Abū al-Maʿālī: kind/cash, ראם מאל מבלגה אמא תסעין דינארא או אחד ותסעין (Ṣedaqa\'s words, confirmed by Abū al-Maʿālī)',transacts='Ṣedaqa: y',labour_only='Ṣedaqa',
+initiation='.NR',scope='''משתרא ענזרות וזית וענאב ועפץ "a purchase of sarcocolla, oil, jujubes and gall-nuts" (l. 11)''',term='.NR',exit='.NR',restrictions='.NR',
+formulary='אגבנאה; לזכו ולראיה',forum='witnesses\' record of a deathbed statement, Cairo (באלקאהרה אלמעזיה); signatures not printed',
+document_kind='court record',damage='partial',
+notes='''Witnesses record that a dying investor confirmed that Ṣedaqa holds nothing of his except goods bought with capital of 90 or 91 dinars, held "in a qirāḍ in merchandise" and "on his trust" (עלי אמאנתה, l. 14). Profit division not stated: not assigned (A10). Single edition; no translation.''')
+C=[('LP2','.NR','''אן ביני ובין אלשיך אבו אלמעאלי ... קראץ פי בצאעה "between me and the elder Abū al-Maʿālī there is a qirāḍ in merchandise" (ll. 4-5)''','PGPID 3509 (T-S 18J1.21), ed. Goitein (unpubl.), ll. 4-5','C6/A11 designation; not assigned, not counted. FLAG C6.'),
+('VF1','.NR','''פקאל מא לי ענדה שי סוא הדה אלבצאעה והו מחמול פיהא עלי אמאנתה "he said: I have nothing with him but this merchandise, and he is held to it on his trust" (l. 14)''','PGPID 3509, ed. Goitein, l. 14','the working party held "on his trust" (amāna); not a loss-verification clause; not assigned, not counted')]

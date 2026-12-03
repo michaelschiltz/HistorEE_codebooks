@@ -1,0 +1,11 @@
+R=dict(pgpid='31585',shelfmark='T-S 8Ja1',scribe='.NR',
+parties='''وحيش بن سعيد بن ابرهيم اليهودي (Wuḥaysh b. Saʿīd b. Ibrāhīm the Jew): declarant, partner, receives his share; بركات بن اسمعيل (Barakāt b. Ismāʿīl): partner, pays out; فتوح بن نساج بن رجا (Futūḥ b. Nassāj b. Rajāʾ): partner, pays out''',
+date_as_given='''يوم تاريخه وهو الرابع والعشرون من شوال سنة خمسين وا[ربـ]ـعمائة (the acknowledgment)''',date_standard='24 Shawwāl 450 AH (Islamic) = 1058 CE (December); coder conversion',
+languages='Arabic',editors='Khan 1993 (Doc. 57)',translation_used='n',assigned='n',
+variant='.NA',parties_n='3',capital_from='''Wuḥaysh: cash, ثلثة وعشرون دينارا; Barakāt and Futūḥ: cash, the remainder of مائة دينار واحدة وثلثة وسبعين دينارا مصرية, half each''',transacts='.NR',labour_only='.NR',initiation='.NR',
+scope='''فى تجارة الجل بالحانوت المعروفة بشكيمة بربع سليمان بن كسا "in the trade of horse-cloths in the shop known as Shakīma in the compound of Sulaymān b. Kisā" (ll. 7-8)''',term='.NR',
+exit='''واعترف وحيش المذكور انه قبض من بركات وفتوح المذكورين المال الذى يختص به وصار بیده جمیعه "Wuḥaysh acknowledged that he received from Barakāt and Futūḥ the money assigned to him, and all of it came into his hand" (ll. 9-11)''',restrictions='.NR',
+formulary='Islamic notarial formulary: بسم الله; physical description of the declarant (حليته); حضر الى شهوده',forum='Arabic deed before Muslim notarial witnesses (شهوده); witness clauses lost',
+document_kind='release',damage='partial',
+notes='''Arabic deed: one of three partners in a horse-cloth shop (173 dinars: his 23, the others 75 each) acknowledges receipt of his share. Capital shares stated; no division of profit: not assigned (A10). Text ends at l. 11 (the rest of the deed, with any terms and the witnesses, lost). Only Wuḥaysh is called "the Jew"; the others\' community is not stated and is not inferred. Single edition (Khan 1993); translation by the editor, consistent.''')
+C=[('LP2','.NR','''وهو احد الشركا الثلثة ... فى جملة مبلغها مائة دينار واحدة وثلثة وسبعين دينارا ... يختص بوحيش منها "he is one of the three partners ... in a sum of 173 dinars ... of which 23 belong to Wuḥaysh" (ll. 6-9)''','PGPID 31585 (T-S 8Ja1), ed. Khan 1993, doc. 57, 1r ll. 6-9','C6/A11: the sum held by the three, with each partner\'s portion marked as his own; not assigned, not counted. FLAG C6.')]

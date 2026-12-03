@@ -1,0 +1,10 @@
+R=dict(pgpid='35185',shelfmark='T-S 10J26.13',scribe='.NR',
+parties='''אלשיך גליב אלבלביסי בר צדקה (Ghalīb al-Bilbaysī b. Ṣedaqa): declarant, agent (וכיל) of Sayyid al-Kull, releasor; אלשיך סיד אלכל מ משה הזקן ביר עובדיהו החזן דידיע [ב]ן אלחלא (Sayyid al-Kull Moses b. Obadiah, Ibn al-Ḥallāʾ): principal, investor, absent; אבו אלמכארם אלתאגר אללוי ... מר ור נדיב הלוי (Abū al-Makārim the merchant, Nadīv ha-Levi): payer, released; his son אבו עמראן הבחור (Abū ʿImrān): working party, received 10 dinars בתורת עיסקא, released; אבו עלי אלקרא הידוע בן אלעני (Abū ʿAlī the Karaite, Ibn al-ʿAnī): debtor in Upper Egypt, non-party''',
+date_as_given='''פי אלעשר אלאול מחדש אדר ראשון אתפג לשטרות (the release)''',date_standard='first ten days of Adar I 1483 Era of Documents (Seleucid) = 1172 CE (January/February); coder conversion',
+languages='Judaeo-Arabic; Hebrew',editors='Ackerman-Lieberman 2007 (Doc. 74)',translation_used='n',assigned='n',
+variant='.NA',parties_n='2',capital_from='Sayyid al-Kull: cash, עשרה דנא (10 dinars)',transacts='Abū ʿImrān: y',labour_only='Abū ʿImrān',initiation='.NR',scope='''collection in Upper Egypt (אלצעיד, l. 17)''',term='.NR',
+exit='''release after payment of 23¾ dinars, of which 7 dinars and 2 qīrāṭs are "the profit that accrued on the said 16⅔ dinars" (ll. 17-20)''',restrictions='.NR',
+formulary='release; qinyan',forum='before witnesses, Fustat, רשותיה דאדוננו משה הרב הגדול בישראל; agency deed presented to the court',
+document_kind='release',damage='partial',
+notes='''An agent releases a father and son after receiving 23¾ dinars, which include 10 dinars the son had received "by the law of ʿisqa" (בתורת עיסקא, l. 16) from the principal, a sum collected for the principal, and 7 dinars 2 qīrāṭs of profit. The ʿisqa's division of profit is not stated: not assigned (A10). Translation renders בתורת עיסקא "in accordance with the laws of partnership"; consistent in substance.''')
+C=[('LP2','.NR','''בתורת עיסקא "by the law of ʿisqa" (l. 16)''','PGPID 35185 (T-S 10J26.13), ed. Ackerman-Lieberman 2007, recto l. 16','C6/A11 designation; not assigned, not counted. FLAG C6.')]

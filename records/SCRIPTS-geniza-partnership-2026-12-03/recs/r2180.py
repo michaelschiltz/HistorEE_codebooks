@@ -1,0 +1,35 @@
+R=dict(pgpid='2180',shelfmark='T-S 8J6.9',scribe='.NR',
+parties='''אלשיך אבו סעד אבן אברהים אלצבאג (Abū Saʿd b. Ibrāhīm the dyer): declarant, investor; אלשיך אבו מנצור בן אלסוכ[רי] (Abū Manṣūr b. al-Sukkarī), סלימאן אבן עמראן אלצבאג (Sulaymān b. ʿImrān the dyer), פתוח בן אבי אלעז אלצבאג (Futūḥ b. Abī al-ʿIzz the dyer): co-venturers, then working parties (recipients of the qirāḍ); Sulaymān also receives 19 dinars on qirāḍ''',
+date_as_given='''פי יום אלגמעה אלתאלת מן אב יהפך לששון דשנת אתקמב לשטר[ות] (the declaration)''',
+date_standard='Friday 3 Av 1542 Era of Documents (Seleucid) = 1231 CE (July); coder conversion. File header gives 1 Av (finding aid; not followed)',
+languages='Judaeo-Arabic; Hebrew',editors='Ackerman-Lieberman 2007; Goitein unpublished',translation_used='n',assigned='y',
+variant='P4-C1-T3-L3',parties_n='4',
+capital_from='''Abū Saʿd: cash, פג דיארא אלא קיראטין (83 dinars less two qīrāṭs), invested in goods in two loads; and 19 dinars to Sulaymān; Abū Manṣūr, Sulaymān, Futūḥ: none in the qirāḍ (each put gold, דהב, into the earlier joint purchase, amounts not stated; their own goods are the rest of the loads, outside the qirāḍ)''',
+transacts='Abū Saʿd: n; Abū Manṣūr: y; Sulaymān: y; Futūḥ: y',labour_only='Abū Manṣūr; Sulaymān; Futūḥ (in the qirāḍ)',
+initiation='''designation of existing funds: אנני געלת אלפג דינ מעהם קראץ יסאפרוא בהא אלשאם "I have made the 83 dinars with them a qirāḍ, with which they travel to Syria" (ll. 11-12); handing over: וכדלך דפעת לסלימאן ... יט דינא עלי סביל אלקראץ (l. 15)''',
+scope='''goods (מתאע וגירה) bought in Egypt and cleared through the customs office (דיואן אלמכס) for sale in Syria: יסאפרוא בהא אלשאם יביעוא וישתרוא (ll. 6-12)''',
+term='''single journey to Syria: יסאפרוא בהא אלשאם (l. 12)''',exit='.NR',
+restrictions='''none; discretion: אנני מכנת להם יפעלוא פי הדא אלקראץ חסב מא יראוה מן אלמצלחה "I have empowered them to act in this qirāḍ as they see advantageous" (ll. 18-19)''',
+formulary='qinyan (ואקנו מני קנין שלם)',forum='declaration before the undersigned witnesses (אלשהוד אלואצעין כטוטנא); signatures not printed',
+document_kind='other',damage='none',
+notes='''Declaration converting a four-man joint purchase for Syria into a qirāḍ after the investor fell ill: his 83 dinars less two qīrāṭs go with the three on qirāḍ, profit to them ½ + 1/24, to him 1/3 + 1/8 (= 11/24), the extra qīrāṭ being "the wage of their work and their maintenance"; loss half on him, half on them; 19 dinars to Sulaymān on the same terms for profit (no loss clause for the 19). C10: PGPID 1421 is a note of the same arrangement and forms one instance with this; locators of both given. Struck words ([[ואקרוא בחצרתנא נחן אלשהוד]], [[ואשתראו אלאכרין]], [[אכר תם אטלקנא מן דיואן אלמכס חמלין]], [[ומרצת]], [[געלת לה איצא]]) carry no state (A7). Ed. 2 reads //יכרגו (!)// for //יכרג// (l. 6) and inserts (צ"ל: דינארא) at l. 7; no cell. No translation. The investor's 83 sit in two loads with the others' own goods (l. 9). Edition gives the text as "Verso" (the PGP's side label); kept.''')
+L='PGPID 2180 (T-S 8J6.9), ed. Ackerman-Lieberman 2007, verso'
+N=' and PGPID 1421 (T-S NS J268), ed. Ackerman-Lieberman 2007, recto ll. 1-4 (C10 note of the same arrangement)'
+P='''ומהמא סבב אללה מן אלפאידה כאן להם אלנצף וקיראט ויכון לי אלתלת ותמן לאנני פצלתהם פי אלפאידה עני בקיראט //יכון// שכר עמלם ומזונם "whatever profit God causes shall be theirs, half and a qīrāṭ, and mine a third and an eighth, for I have preferred them in the profit over me by a qīrāṭ //as// the wage of their work and their maintenance" (ll. 12-14)'''
+Ls='''ומתי חצל פיהא כסארה כאן אלנצף עלי ואלנצף עליהם "and if a loss occurs in it, half shall be on me and half on them" (ll. 14-15)'''
+C=[('CF1','1','''אנני געלת אלפג דינ מעהם קראץ יסאפרוא בהא אלשאם יביעוא וישתרוא (ll. 11-12)''',L+' ll. 11-12'+N,'capital from Abū Saʿd, labour from the three'),
+('CF2','P',Ls,L+' ll. 14-15','the working parties bear half of any loss of the investor\'s capital: a defined fraction'),
+('CF3','multilateral',P,L+' ll. 3-6','one investor, three working parties'),
+('LR3','1',P,L+' ll. 12-14'+N,'profit ½ + 1/24 to labour, 11/24 to capital'),
+('LR2','coupled',P+' / '+Ls,L+' ll. 12-15',''),
+('LR6','symmetric',P+' / '+Ls,L+' ll. 12-15','working parties share gain and half the loss'),
+('CI1','none','''געלת אלפג דינ מעהם קראץ (l. 12)''',L+' l. 12','the qirāḍ capital is a single contributor\'s (CI1 = none)'),
+('CI5','commingled','''לי פי אלחמלין אלפג אלא קיראטין ובאקי אלאחמאל להם "of the two loads, 83 less two qīrāṭs is mine and the rest of the loads is theirs" (l. 9)''',L+' l. 9','investor\'s share and the working parties\' own goods carried in the same loads. Low.'),
+('TS2','single-venture','''יסאפרוא בהא אלשאם (l. 12)''',L+' l. 12',''),
+('MG1','contract','''אתפקנא ארבעתנא ... אנני געלת ... קראץ (ll. 5-12)''',L,''),
+('MG2','single-principal','''מכנת להם יפעלוא פי הדא אלקראץ חסב מא יראוה מן אלמצלחה (ll. 18-19)''',L+' ll. 18-19'+N,'control with the working parties within the mandate (one managing side). Low.'),
+('FP1','commercial-profit',P,L,''),('MC1','allocation',P+' / '+Ls,L,''),('MB3','voluntary','''אתפקנא ארבעתנא (ll. 5-6)''',L,''),
+('RB1','shared',Ls,L+' ll. 14-15','loss of any cause halved'),('RB2','shared',Ls,L+' ll. 14-15',''),
+('RB4','0',Ls,L+' ll. 14-15','working parties remain bound for half of a loss: not discharged. Low: the clause allocates loss, it does not address total loss of the venture in terms'),
+('PR1','0','''שכר עמלם ומזונם (l. 14)''',L+' l. 14','the extra qīrāṭ is wage for work, not a price for bearing peril'),
+('LP2','.NR','''הדא אלקראץ "this qirāḍ" (l. 19)''',L+' l. 19','C6/A11 designation. FLAG C6.')]

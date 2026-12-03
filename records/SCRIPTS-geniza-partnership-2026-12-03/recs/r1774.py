@@ -1,0 +1,37 @@
+R=dict(pgpid='1774',shelfmark='T-S 20.110',scribe='.NR',
+parties='''מר ורב צדקה החבר ... בן כב מר ורב מבחר (Ṣedaqa he-Ḥaver b. Mubḥar): partner, contributes 50 dinars, does not work; מר נתנאל דמתקרי הבה אללה בר ישועה אלמקדסי (Nethanel called Hibat Allāh b. Yeshuʿa al-Maqdisī): declarant, partner, contributes 15 dinars, holds the capital and works it''',
+date_as_given='''בשבה דהוא יומין בירח אלול דשנת [אר]בעת אלפין ותמני מאה וארבעין ושית שנין לבריאת עלמא (the deed; day number not legible in the edition's text)''',
+date_standard='Elul 4846 Anno Mundi = 1086 CE (August/September); coder conversion. The translation gives "7th day of Elul 4852 [August 12, 1092]": divergence logged',
+languages='Judaeo-Arabic; Aramaic/Hebrew formulary',editors='Gil 1983, vol. 3, #541',translation_used='n',assigned='y',
+variant='P2-C2-T1-L0',parties_n='2',capital_from='Nethanel: cash, כמסה עשר דינאר; Ṣedaqa: cash, כמסין דינאר דנאניר דהבא עינא גיאדא',transacts='Nethanel: y; Ṣedaqa: n',labour_only='none',
+initiation='''handing over: ותסלמת [מן] שריכי ... כמסין דינאר "and I received from my partner ... fifty dinars" (ll. 11-12)''',
+scope='''אעמל[הא] פי צנאעה אלחיאכה ואביע עלי אלבזאזין אלתי פי אלקיאסיר באלוזן ובאלצבר "that I work it in the craft of weaving and sell to the cloth merchants in the qaysāriyyas by weight and by the bale" (ll. 13-14)''',
+term='''open: טול מא חאל שריכי ... מנצלח וראיה תתבית אלשרכה "as long as my partner ... is benefited and his view is to keep the partnership in place" (ll. 17-19)''',
+exit='''ואמא אן אכתאר אלפרקה פעלי אן אנץ לה מאלה אול פי אול ונהאית אכר דרהם מנהא אלי מדה שהרין מן אול מא אטלב דלך מנה "if he chooses separation, I must pay him his capital, first by first, to the last dirham, within two months of his first demand" (ll. 19-20)''',
+restrictions='''וקד שעבדת רוחי להדה אלשרכה טול מא חאל שריכי ... מנצלח "I have bound myself to this partnership as long as my partner is benefited" (l. 17): the working partner may not leave; ועל מנת אן אחרץ ואגתהד ואודי אלאמאנה "on condition that I take care, strive and render the trust" (l. 16)''',
+formulary='qinyan (ואקנו מנא מעכשו בכל לשון שלזכות); two copies (תרי נסחי); אסתכרנא אללה; not under compulsion',forum='testimony before undersigned witnesses, Fustat; signatures lost',
+document_kind='founding contract',damage='partial',
+notes='''Single edition (Gil). Text breaks off after l. 25; signatures and any further clauses lost. Translation (Zsom) diverges: (1) date 4852/1092 for the edition's 4846 (and "7th day" for בשבה); (2) "so that we might invest it in the industry of weaving" for על מנת אן אעמל[הא] "on condition that I work it" (l. 13): the edition makes Nethanel alone the working partner, the translation's "we" does not; bears on transacts/CF1; logged. Capital 15:50 but profit and capital loss in equal halves. Neʾemanut clause: the investor is believed "like two valid witnesses" on everything he says Nethanel owes of capital and otherwise (ll. 24-25).''')
+L='PGPID 1774 (T-S 20.110), ed. Gil 1983, #541,'
+P='''ומ[א] רזק אללה ... מן פאידה כאנת ביננא באלסויה ליס לאחדנא זאיד עלי אלאכר אפילו פרוטה אחת "whatever profit God provides shall be between us equally, neither of us having more than the other even a peruta" (ll. 14-16)'''
+Ls='''וחס ושלום כאן תם נקצאן מן ראס אלמאל כאן דלך ביננא באלסויה "and, God forbid, if there is a decrease of the capital, it shall be between us equally" (ll. 20-21)'''
+N='''וקד געלתה נאמן כשני עדים כשרים פי גמיע מא יקול אנה פי גהתי מן ראס אלמאל וגירה "I have made him trusted like two valid witnesses in all he says is due from me of the capital and otherwise" (ll. 24-25)'''
+C=[('CF1','P','''אכרגת אנא נתנאל ... כמסה עשר דינאר ותסלמת [מן] שריכי ... כמסין דינאר ... על מנת אן אעמל[הא] "I, Nethanel, put in fifteen dinars and received from my partner fifty ... on condition that I work it" (ll. 11-13)''',L+' ll. 11-13','both contribute capital, Nethanel alone works'),
+('CF2','P',Ls,L+' ll. 20-21','capital loss halved: the working partner bears half of any decrease of the 65, i.e. a defined fraction of the investor\'s 50 lost (CF2 = P, defined proportion)'),
+('CF3','bilateral',P,L,''),
+('LR3','1',P,L+' ll. 14-16','equal halves against capital 15:50'),
+('LR2','coupled',P+' / '+Ls,L+' ll. 14-21',''),
+('LR6','symmetric',P+' / '+Ls,L+' ll. 14-21','working partner shares gain and capital loss'),
+('CI1','common','''יכון גמלה ראס מאלנא כמסה וסתין דינאר "the total of our capital shall be 65 dinars" (l. 13)''',L+' l. 13',''),
+('CI2','0','''ואמא אן אכתאר אלפרקה פעלי אן אנץ לה מאלה ... אלי מדה שהרין (ll. 19-20)''',L+' ll. 19-20','the investor may withdraw at will, repaid within two months of demand; the working partner may not leave (restriction). Asymmetric; recorded 0 at the investor, the contributing party who can withdraw'),
+('TS2','open','''טול מא חאל שריכי ... מנצלח וראיה תתבית אלשרכה (ll. 17-19)''',L+' ll. 17-19','no term; continues at the investor\'s will'),
+('TS3','1','''ואמא אן אכתאר אלפרקה (l. 19)''',L+' l. 19','dissolvable at the investor\'s choice; not at the worker\'s (l. 17)'),
+('MG1','contract','''ועקד[נא ביננא] שרכה (ll. 10-11)''',L+' ll. 10-11',''),
+('MG2','single-principal','''ראס אלמאל ... הי בידי אנא נתנאל דנן וליס פי יד שריכי דנן מנהא אפילו פרוטה (ll. 21-23)''',L+' ll. 13-23','Nethanel holds and works the whole capital'),
+('FP1','commercial-profit','''פי צנאעה אלחיאכה ... מן פאידה (ll. 14-15)''',L,'weaving'),
+('MC1','allocation',P+' / '+Ls,L,''),('MB3','voluntary','''ועקד[נא ביננא] שרכה (ll. 10-11)''',L,''),
+('RB1','shared',Ls,L+' ll. 20-21','any decrease of capital, whatever the cause, halved'),
+('RB2','shared',Ls,L+' ll. 20-21',''),
+('PR1','0',P+' / '+Ls,L,''),
+('VF1','.NR',N,L+' ll. 24-25','neʾemanut clause: the investor\'s own statement of what the working partner owes is believed as two witnesses. This is the counterparty\'s word made decisive, not the claimant\'s oath, and no VF1 value states it. Reported under question 4.'),
+('LP2','.NR','''ראס מאלנא ... הדה אלשרכה ... שעבדת רוחי להדה אלשרכה "our capital ... this partnership ... I have bound myself to this partnership" (ll. 13, 17)''',L+' ll. 13, 17','C6/A11: designation; the working partner binds himself "to this partnership" (obligation running to the arrangement in words); capital is "ours". Does not meet LP2. FLAG C6.')]

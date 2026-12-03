@@ -1,0 +1,25 @@
+R=dict(pgpid='2719',shelfmark='Yevr.-Arab. I 1700.14',scribe='.NR',
+parties='''אלשיך בו אלמכארם בן בשר (Bū al-Makārim b. Bishr), called מכארם: partner, the concession-holder (צאמנהא); אבו אלחסן בן סעיד (Abū al-Ḥasan b. Saʿīd): partner''',
+date_as_given='''מדה ח שהור אולהא תמוז (start of the 8-month term; no year)''',date_standard='Tammuz, year not stated; coder conversion not possible',
+languages='Judaeo-Arabic',editors='Goitein unpublished, with emendations by Alan Elbaum 2019',translation_used='n',assigned='y',
+variant='P2-C2-T2-L0',parties_n='2',capital_from='Makārim: cash, דינארין ונצף ורבע per month of the concession fee; Abū al-Ḥasan: cash, דינארין ונצף ורבע per month',transacts='Makārim: y; Abū al-Ḥasan: y',labour_only='none',
+initiation='.NR',
+scope='''tax-farm concession (צמאן) over three localities, Būsh, Wanā and Mīdūm; Mīdūm to Abū al-Ḥasan, Būsh to Makārim, Wanā exploited by each in turn for two months at a time (ll. 2-10)''',
+term='''מדה ח שהור אולהא תמוז "a period of 8 months beginning with Tammuz" (ll. 3-4)''',exit='.NR',
+restrictions='''ואלשרט עלי כל מנהמא אן כל וקת אן תכון ונא מע אחדהמא לא ישארך פיהא אחד בל לה אן יביע פיהא ויקמט ויפעל מא אכתאר "the condition on each is that whenever Wanā is with one of them, he takes no one as partner in it, but may sell in it, bale and do what he chooses" (ll. 14-16)''',
+formulary='.NR (notebook entry: יכתב עקד שרכה)',forum='court notebook entry (Yevr.-Arab. I 1700)',
+document_kind='draft',damage='none',
+notes='''Court-notebook entry for a partnership in a tax-farm concession. Each partner exploits his own locality, yet all loss and profit are split in halves: separate outcomes pooled (LR4). Translation 1 (Ackerman-Lieberman) omits the loss clause of ll. 10-12 ("the stipulation between the two of them was for two equal halves"), dropping אי שי תאתא עליה מא מן כסארה וגעל מן אלצמאן וגירה; translation 2 (Rustow) renders it; logged, bears on LR6/RB2/LR4. Translation 1 renders צאמנהא "collected taxes"; Rustow "is the ḍāmin for a concession"; the edition supports Rustow. Single edition.''')
+L='PGPID 2719 (Yevr.-Arab. I 1700.14), ed. Goitein (unpubl.) with Elbaum 2019 emendations, recto'
+Ls='''ואלשרט בינהמא אן אי שי תאתא עליה מא מן כסארה וגעל מן אלצמאן וגירה מא כאן בינהמא נצפין באלסויה וכדלך כל פאידה תתגה //פי אלצמאן// פהי בינהמא נצפין באלסויה "and the condition between them is that whatever comes upon it, of loss and fee (juʿl) on the concession and otherwise, shall be between them in equal halves; and likewise every profit that comes //in the concession// is between them in equal halves" (ll. 10-13)'''
+C=[('CF1','0','''עלי כל מנהמא דינארין ונצף ורבע ... יסתעמלהא כל מנהמא (ll. 6-9)''',L+' ll. 6-9','both pay the concession fee and both exploit'),
+('CF3','bilateral',Ls,L,''),('LR3','1',Ls,L+' ll. 12-13','profit halves'),('LR2','coupled',Ls,L+' ll. 10-13',''),('LR6','symmetric',Ls,L+' ll. 10-13','loss and profit alike; translation 1 omits the loss clause (logged)'),
+('LR4','1','''ואלשרט בינהמא אן תכון מידום ללש בו אלחסן ובוש למכארם וונא בינהמא ... אי שי תאתא עליה מא מן כסארה ... וכדלך כל פאידה ... בינהמא נצפין באלסויה (ll. 7-13)''',L+' ll. 7-13','each partner\'s separate locality\'s outcome is pooled with the other\'s and split in halves: pooling of member-specific outcomes (LR4 definition, ruling 10 of 2026-10-12: an agreement pooling the profits of separate ventures counts)'),
+('LR5','.NR','(no statement of the localities\' correlation)',L,'LR4 = 1 at this instance; the document says nothing of how the localities\' yields move together'),
+('CI1','several-accounts','''אן תכון מידום ללש בו אלחסן ובוש למכארם וונא בינהמא (ll. 8-9)''',L+' ll. 8-9','each exploits a distinct locality; results combined. Low'),
+('TS2','fixed-term','''מדה ח שהור (l. 3)''',L+' l. 3',''),
+('MG1','contract','''יכתב עקד שרכה (l. 1)''',L+' l. 1',''),('MG2','collective','''יסתעמלהא כל מנהמא (l. 9)''',L+' l. 9','each exploits his locality; neither has control over the whole. Low'),
+('FP1','commercial-profit',Ls,L,''),
+('FP2','1','''פי אלבלאד אלדי מכארם צאמנהא מן אלצמאן "concerning the localities of which Makārim holds the concession" (ll. 2-3)''',L+' ll. 2-3','the arrangement exploits an exclusive tax-farm concession, held in Makārim\'s name, its fee paid by both. Low: the concession is a member\'s, exploited by the arrangement'),
+('MC1','allocation',Ls,L,''),('MB3','voluntary','''יכתב עקד שרכה (l. 1)''',L,''),('RB2','shared',Ls,L+' ll. 10-13',''),('RB1','shared',Ls,L+' ll. 10-13','"whatever comes upon it ... and otherwise"'),('PR1','0',Ls,L,''),
+('LP2','.NR','''עקד שרכה ... פי אלצמאן (ll. 1, 13)''',L,'C6/A11 designation. FLAG C6.')]
