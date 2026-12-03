@@ -1,6 +1,6 @@
 # Scoped view — component `loss-sharing`
 
-No mechanism filter (this dataset has no mechanism characteristic). **38 forms × 2 characteristics.** This is NOT the full characteristic set: comparative claims run on a declared component set only (`CHARACTER-CODING.md`). At this *n* the matrix is a coverage map, not evidence.
+No mechanism filter (this dataset has no mechanism characteristic). **39 forms × 2 characteristics.** This is NOT the full characteristic set: comparative claims run on a declared component set only (`CHARACTER-CODING.md`). At this *n* the matrix is a coverage map, not evidence.
 
 ## Matrix
 
@@ -23,6 +23,7 @@ No mechanism filter (this dataset has no mechanism characteristic). **38 forms �
 | `compania_factoria_sevilla`     | 0     | 1     |
 | `deed_of_settlement_company`    | .NR   | 1     |
 | `fraterna`                      | .NA   | 1     |
+| `geniza_partnership_joint`      | .NA   | 1     |
 | `hegu_shengu`                   | .NR   | 1     |
 | `hegu_yingu`                    | --    | 1     |
 | `isqa`                          | P     | 1     |
@@ -45,7 +46,7 @@ No mechanism filter (this dataset has no mechanism characteristic). **38 forms �
 | `voc_1623`                      | .NA   | 1     |
 | `waqf_khayri`                   | .NA   | 0     |
 
-**Missingness.** `--` no row entered · `.NR` not recorded in the source · `.IL` illegible · `.NA` inapplicable · `0` an observed absence. These are five different epistemic states and are never collapsed.
+**Missingness.** `--` no row entered · `.NR` not recorded in the source · `.IL` illegible · `.NA` inapplicable · `.TI` tied across instances · `0` an observed absence. These are six different epistemic states and are never collapsed.
 
 ## Character states
 
@@ -71,6 +72,7 @@ No mechanism filter (this dataset has no mechanism characteristic). **38 forms �
 - `compania_factoria_sevilla` — Compañía y factoría (Seville partnership with a resident factor-partner in the Indies) · Castilian (Seville; Carrera de Indias) · 1542-1550 (assigned deeds 1542, 1542, 1550)
 - `deed_of_settlement_company` — Deed of settlement company (English unincorporated joint-stock company) · English (common law and equity) · c.1720-1844 (Bubble Act 1720 to the Joint Stock Companies Act 1844); ALL CODED CELLS REST ON 1790-1827 EVIDENCE
 - `fraterna` — Fraterna · Venetian · 12-15c
+- `geniza_partnership_joint` — Geniza partnership, joint variant (both partners contribute and both work; Cairo Geniza legal documents) · Jewish communities of Fatimid and Ayyubid Egypt: Fustat, Cairo, Alexandria, Bilbays, Qalyūb and Minyat Ashna. Deeds drawn before Rabbanite Jewish courts and witnesses, in Judaeo-Arabic with Hebrew and Aramaic formulary · 1061-1207 (dated instances: earliest 9290, 1061; latest 1103, 1207). Undated in the surviving text: 2601, 2719, 8872
 - `hegu_shengu` — 身股 — body share (labour share, non-inheritable) · Chinese · 18c-20c
 - `hegu_yingu` — 合股 — silver share 銀股 (capital share in a Chinese partnership) · Chinese · 16c-1949
 - `isqa` — ʿIsqa · Jewish (Babylonian rabbinic) · 4c onward

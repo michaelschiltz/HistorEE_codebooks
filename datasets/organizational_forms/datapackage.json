@@ -2,7 +2,7 @@
   "name": "organizational_forms",
   "title": "Cooperative organizational forms — feature coding",
   "description": "PROVISIONAL / PARTLY ASSISTANT-CODED seed dataset. A morphological (Zwicky) coding of cooperative and risk-pooling organizational forms (waqf, ie, compagnia, joint-stock corporation, nación, natie, kabu-nakama, and forms to be added) against a granular set of structural characteristics. Stored long/tidy: one row per form × characteristic. Supports the comparative typology in Clearing and Settling the Realm / HistorEE. Codes for forms and characteristics live in vocabularies/organizational_form_type.csv and vocabularies/organizational_form_characteristic.csv. Rows with coder 'ai' are provisional seed codings pending human verification; source_ref '[verify]' marks a coded value whose citation is not yet pinned.",
-  "version": "0.13.0",
+  "version": "0.14.0",
   "licenses": [
     {
       "name": "CC-BY-4.0",
@@ -35,7 +35,8 @@
           "",
           ".NR",
           ".IL",
-          ".NA"
+          ".NA",
+          ".TI"
         ],
         "fields": [
           {
@@ -65,7 +66,7 @@
             "name": "value",
             "type": "string",
             "title": "Coded state",
-            "description": "The characteristic's state for this form. Ternary characteristics: 1 present, P partial, 0 absent. Nominal/ordinal characteristics: one of that characteristic's allowed categories (see vocabulary). Absence (0) is a datum, kept distinct from .NA (characteristic does not apply to this form) and .NR (not yet coded). Because admissible values are per-characteristic, this field is not enum-constrained."
+            "description": "The characteristic's state for this form. Ternary characteristics: 1 present, P partial, 0 absent. Nominal/ordinal characteristics: one of that characteristic's allowed categories (see vocabulary). Absence (0) is a datum, kept distinct from .NA (characteristic does not apply to this form) and .NR (not yet coded). Because admissible values are per-characteristic, this field is not enum-constrained. .TI (tied across instances, added 2026-12-03 with pass geniza-partnership-2026-12-03): for a form coded from several instances, the instances that answer the cell have no single modal state and no split resolves it; each instance's state is given in notes (CONTRIBUTING §4; records/RULINGS-tie-across-instances-2026-11-19.md)."
           },
           {
             "name": "confidence",
@@ -102,7 +103,7 @@
             "name": "source_lang",
             "type": "string",
             "title": "Source language",
-            "description": "Language of source_ref. ISO 639-1 where a two-letter code exists, otherwise ISO 639-3. 'arc' is used broadly for Aramaic; the Babylonian Talmud is strictly Jewish Babylonian Aramaic (ISO 639-3 'tmr'), and a row citing it carries 'arc' with the distinction noted rather than a separate code. 'ca' (Catalan) added 2026-10-11 for the Llibre del Consolat de Mar read in Catalan; the field records the language of the passage the coding rests on, so a cell resting on a Castilian study of a Catalan text stays 'es'. Scripts are not languages and are not recorded here.",
+            "description": "Language of source_ref. ISO 639-1 where a two-letter code exists, otherwise ISO 639-3. 'arc' is used broadly for Aramaic; the Babylonian Talmud is strictly Jewish Babylonian Aramaic (ISO 639-3 'tmr'), and a row citing it carries 'arc' with the distinction noted rather than a separate code. 'ca' (Catalan) added 2026-10-11 for the Llibre del Consolat de Mar read in Catalan; the field records the language of the passage the coding rests on, so a cell resting on a Castilian study of a Catalan text stays 'es'. Scripts are not languages and are not recorded here. 'jrb' (Judaeo-Arabic, ISO 639-3) added 2026-12-03 for the Judaeo-Arabic deeds of the Cairo Geniza (pass geniza-partnership-2026-12-03, MS ruling 8): Judaeo-Arabic is its own code, not 'ar'.",
             "constraints": {
               "enum": [
                 "ja",
@@ -120,7 +121,8 @@
                 "pl",
                 "pt",
                 "zh",
-                "ca"
+                "ca",
+                "jrb"
               ]
             }
           },
@@ -220,7 +222,8 @@
           "",
           ".NR",
           ".IL",
-          ".NA"
+          ".NA",
+          ".TI"
         ],
         "fields": [
           {
@@ -361,7 +364,7 @@
             "name": "source_lang",
             "type": "string",
             "title": "Source language",
-            "description": "Language of source_ref. ISO 639-1 where a two-letter code exists, otherwise ISO 639-3. 'arc' is used broadly for Aramaic; the Babylonian Talmud is strictly Jewish Babylonian Aramaic (ISO 639-3 'tmr'), and a row citing it carries 'arc' with the distinction noted rather than a separate code. 'ca' (Catalan) added 2026-10-11 for the Llibre del Consolat de Mar read in Catalan; the field records the language of the passage the coding rests on, so a cell resting on a Castilian study of a Catalan text stays 'es'. Scripts are not languages and are not recorded here.",
+            "description": "Language of source_ref. ISO 639-1 where a two-letter code exists, otherwise ISO 639-3. 'arc' is used broadly for Aramaic; the Babylonian Talmud is strictly Jewish Babylonian Aramaic (ISO 639-3 'tmr'), and a row citing it carries 'arc' with the distinction noted rather than a separate code. 'ca' (Catalan) added 2026-10-11 for the Llibre del Consolat de Mar read in Catalan; the field records the language of the passage the coding rests on, so a cell resting on a Castilian study of a Catalan text stays 'es'. Scripts are not languages and are not recorded here. 'jrb' (Judaeo-Arabic, ISO 639-3) added 2026-12-03 for the Judaeo-Arabic deeds of the Cairo Geniza (pass geniza-partnership-2026-12-03, MS ruling 8): Judaeo-Arabic is its own code, not 'ar'.",
             "constraints": {
               "enum": [
                 "ja",
@@ -379,7 +382,8 @@
                 "pl",
                 "pt",
                 "zh",
-                "ca"
+                "ca",
+                "jrb"
               ]
             }
           },

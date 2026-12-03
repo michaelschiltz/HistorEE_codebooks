@@ -40,7 +40,7 @@ The matrix serves three purposes with three different constraints. Do not let a 
 
 ## Missing values
 
-`.NR` not recorded · `.IL` illegible · `.NA` not applicable · `0` an observed absence. Conflating these is the fastest way to discredit the dataset.
+`.NR` not recorded · `.IL` illegible · `.NA` not applicable · `.TI` tied across a form's instances (no modal state; since 2026-12-03) · `0` an observed absence. Conflating these is the fastest way to discredit the dataset.
 
 - **A source that does not address a question yields `.NR`, never `0`.** `bazacle_mill AP1` and `asiento_averia AP1` are both `.NR` because neither source asks whether a member's private creditors could reach the fund. Coding `0` would assert an absence the evidence cannot support.
 - **Inapplicability runs backwards.** If a child characteristic is `.NA`, that is evidence about the parent's value. `waqf_khayri LR4` was corrected from `P` to `0` on exactly this reasoning.

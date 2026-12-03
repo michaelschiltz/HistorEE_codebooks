@@ -62,7 +62,7 @@ ROOT = Path(__file__).resolve().parent.parent
 REGISTRY = ROOT / "references" / "works.csv"
 REGISTRY_FIELDS = ["label", "zotero_key", "citekey", "status", "notes"]
 STATUSES = {"resolved", "not-in-library", "ambiguous"}
-MISSING = {"", ".NA", ".NR", ".IL"}
+MISSING = {"", ".NA", ".NR", ".IL", ".TI"}
 KEY_RE = re.compile(r"^[A-Z0-9]{8}$")
 INLINE_KEY_RE = re.compile(r"\bZotero ([A-Z0-9]{8})\b")
 YEAR = r"(1[0-9]{3}|20[0-3][0-9])[a-z]?"
@@ -70,7 +70,10 @@ YEAR = r"(1[0-9]{3}|20[0-3][0-9])[a-z]?"
 # then a year followed by end, space, comma, semicolon or parenthesis.
 AD_RE = re.compile(r"^(?P<auth>[^\d;()]{1,90}?)\s+(?P<year>" + YEAR + r")(?=$|[\s,;(])")
 # Name material that is really a locator or an edition statement, not an author list.
-NOT_AUTHOR_RE = re.compile(r"\b(ed|eds|no|nos|vol|p|pp|nr|nrs|c|fol|ff)\.|^(repeated|see|cf\.|also|and|against)\b", re.I)
+NOT_AUTHOR_RE = re.compile(r"\b(ed|eds|no|nos|vol|p|pp|nr|nrs|c|fol|ff)\.|^(repeated|see|cf\.|also|and|against)\b"
+                           r"|^PGPID\b", re.I)  # PGPID: a Princeton Geniza Project document id, a locator (2026-12-03)
+# A lead-in before a registered label, e.g. "editions as cited per instance: Gil 1983" (2026-12-03).
+LEAD_IN_RE = re.compile(r"^[^\d;():]{1,60}:\s+")
 
 
 def nfc(s: str) -> str:
@@ -307,6 +310,8 @@ def main() -> int:
             if not seg:
                 continue
             label = match_label(seg, labels_by_len)
+            if not label and LEAD_IN_RE.match(seg):
+                label = match_label(LEAD_IN_RE.sub("", seg, count=1), labels_by_len)
             if label:
                 anchored = True
                 used[label] += 1

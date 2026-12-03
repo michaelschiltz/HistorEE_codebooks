@@ -36,6 +36,42 @@ All notable, dataset-level changes are recorded here. This is the human-readable
 - The `guild_box_brabant` entry (`loss_mitigation_forms` 0.2.2) says "after five forms whose `MC1` could not be set because they pool assets while moving no peril". That overstates a pattern the 2026-08-12 audit took apart (logbook 4): `MC1` was then `.NR` on four forms, for three unlike reasons. Recorded here because the history is not rewritten. Today it is `.NR` on six, four of them for no peril at issue, three of those `same-persons` (logbook 4, 2026-10-21).
 - Zenodo concept DOI in `README.md` and `CITATION.cff` corrected from 10.5281/zenodo.1462909 (the 2018 `even-keel` codebooks record, carried over from the predecessor repository) to 10.5281/zenodo.21341360.
 
+## organizational_forms and loss_mitigation_forms — 2026-12-03
+
+**New form `geniza_partnership_joint`: partnership in which both parties contribute and both work, coded blind from eight Cairo Geniza deeds (1061–1207) in the Princeton Geniza Project's digital editions, and adjudicated by MS (`records/RULINGS-geniza-partnership-2026-12-03.md`). 43 rows and two type codes. Its sibling `geniza_partnership_capital_labour` is held for MS's ruling on its boundary with `qirad` and `isqa` (ruling 12). Schema widened: `.TI` and `jrb`. Versions 0.14.0 and 0.11.0.**
+
+- **Rows.**
+  - `OF-1017`–`OF-1049` (`geniza_partnership_joint`): 16 substantive, 14 `.NR`, 3 `.NA`.
+  - `LM-0822`–`LM-0831` (`geniza_partnership_joint_alloc`): 6 substantive, 3 `.NR`, 1 `.NA`.
+  - Entered byte-exact from the adjudicated proposals, ids aside. All rest on `primary-transactional` deeds; `source_lang` is `jrb`.
+  - Six cells rest on one to three instances, are flagged THIN, and are barred from comparative claims until the 20 held-back documents are coded (ruling 6).
+- **Types.** `geniza_partnership_joint` and `geniza_partnership_joint_alloc`, each declared `same-institution` with the other. The frozen single rows `geniza_partnership` and `_alloc` are superseded and were not entered.
+- **Schema** (`missingValues` and the `source_lang` enum widened, hence the bumps):
+  - `.TI` (tied across instances) enters `missingValues` in both datasets, as ruled on 2026-11-19. It is in the schema ahead of its first cell, which is in the held capital-labour row.
+  - `jrb` (Judaeo-Arabic) enters `source_lang`.
+- **Vocabulary.**
+  - `VF1` gains `stipulated-trust` (ruling 7): a party's own statement made decisive by stipulation, *neʾemanut*. Distinct from `claimant-oath`.
+  - Candidates logged, not added: an `RB1` holder rule and a `TS2` term ending on a condition (logbook 1).
+- **What the matrix learned.**
+  - **One new value-instance:** `VF1` `stipulated-trust`. Every other substantive value in the two rows is already held by at least two other forms (counted over both `data.csv` files).
+  - **No new signature is claimed:** the census holds no other Geniza or *shirka* row, so new signatures here are new by construction.
+  - **`RB4` stays `.NR` on the joint `_alloc` row.** The schema does not condition it on `CF1`. Its `labour-party` locator has no referent where `CF1` is 0, which no column can express across datasets (logbook 1).
+- **References.** Seven rows in `references/works.csv`: Ackerman-Lieberman 2007, Weiss 1967 and 1970, Gil 1983, Goitein and Friedman 2009 and Khan 1993 resolved; Goitein's unpublished editions `not-in-library`.
+- **Scripts.**
+  - `.TI` added to six scripts' token sets; conditional in `build_codebook.py`.
+  - `check_counts.py` registers the pass, keyed on `pgpid` (new `id_col` and `id_prefix` options).
+  - `check_citations.py` matches a label after a lead-in and treats `PGPID` as a locator (logbook 3).
+- **Found and not repaired** (logbook 4):
+  - **An overwritten record.** `records/RULINGS-geniza-partnership-2026-12-03.md`, the scope and conventions file (S0–S8, C1–C11), was overwritten in place by the adjudication rulings under the same name. The original is recovered to `proposed-of/`, for MS.
+  - **317 C8 failures** in `check_counts.py`, from the geniza manifests listing bundle files never tracked.
+- **Version.** 0.13.0 → 0.14.0 and 0.10.0 → 0.11.0. A widened declared constraint is a bump, on the 0.2.0 precedent. The rows and the vocabulary value alone would not have been one.
+- **Checks.** All green except the 317 pre-existing C8 failures:
+  - `frictionless` valid on both packages;
+  - `check_vocabularies.py`;
+  - `check_dependence.py` on both directories (0 problems);
+  - `check_softwrap.py`, `check_tables.py`, `check_citations.py` (0 errors), `check_quotations.py --strict` and `check_error_rates.py`;
+  - `build_codebook.py --check` and `build_views.py --check` on every view, each with its stated filter.
+
 ## organizational_forms — 2026-12-01
 
 **New form `compania_castilla`: the Castilian *compañía* as law states it, coded blind from Hevia Bolaños, *Labyrintho de comercio* (Lima 1617), read in the Valladolid 1629 reprint, lib. I, cap. 3, §§1–50. 33 rows and one type code. No schema or vocabulary-value change, no version bump.**

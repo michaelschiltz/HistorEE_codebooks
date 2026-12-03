@@ -3,11 +3,11 @@
 > **Generated file.** Do not edit by hand. Produced by `scripts/build_codebook.py` from `datapackage.json`. Edit the schema and regenerate.
 
 - **Dataset**: `organizational_forms`  
-- **Version**: 0.13.0  
+- **Version**: 0.14.0  
 - **License**: CC-BY-4.0  
 - **Contributors**: Michael Schiltz (maintainer)  
-- **Rows**: 1014  
-- **Forms coded**: 38  
+- **Rows**: 1047  
+- **Forms coded**: 39  
 - **`source_ref` only `[verify]`**: 94 rows, 0 of them `articulated`  
 - **Generated**: deterministically from `datapackage.json` (timestamps via Git history)
 
@@ -24,34 +24,35 @@ Attribution and timestamps are supplied by Git (`git blame` for line-level histo
 
 Absence is coded, never blank. These tokens are treated as missing by the schema (`missingValues`):
 
-| Token | Meaning                            |
-|-------|------------------------------------|
-| `.NR` | not recorded in the source         |
-| `.IL` | present but illegible / damaged    |
-| `.NA` | not applicable to this record type |
+| Token | Meaning                                                                        |
+|-------|--------------------------------------------------------------------------------|
+| `.NR` | not recorded in the source                                                     |
+| `.IL` | present but illegible / damaged                                                |
+| `.NA` | not applicable to this record type                                             |
+| `.TI` | tied across instances: no single modal state; each instance's state in `notes` |
 
 > `.ZERO` is **not** here: a source-recorded zero is the value `0`, a datum, not an absence (see the `missingness` field).
 
 
 ## Variables at a glance
 
-|  # | Field           | Type   | Required | Coded values                                                                                    |   Present |
-|---:|-----------------|--------|:--------:|-------------------------------------------------------------------------------------------------|----------:|
-|  1 | `record_id`     | string |    ✓     |                                                                                                 | 1014/1014 |
-|  2 | `type_id`       | string |          |                                                                                                 | 1014/1014 |
-|  3 | `char_id`       | string |          |                                                                                                 | 1014/1014 |
-|  4 | `value`         | string |          |                                                                                                 |  691/1014 |
-|  5 | `confidence`    | string |          | `high`, `medium`, `low`                                                                         |  691/1014 |
-|  6 | `articulation`  | string |          | `articulated`, `analyst-imposed`                                                                |  407/1014 |
-|  7 | `source_ref`    | string |          |                                                                                                 |  902/1014 |
-|  8 | `source_lang`   | string |          | `ja`, `nl`, `de`, `fr`, `en`, `es`, `he`, `arc`, `ar`, `la`, `it`, `tr`, `pl`, `pt`, `zh`, `ca` |  860/1014 |
-|  9 | `coder`         | string |    ✓     |                                                                                                 | 1014/1014 |
-| 10 | `source_read`   | string |          | `full`, `partial`, `none`, `unknown`                                                            |  921/1014 |
-| 11 | `reviewed_by`   | string |    ✓     |                                                                                                 | 1014/1014 |
-| 12 | `review_status` | string |          | `unreviewed`, `source-checked`, `coding-checked`, `disputed`                                    | 1014/1014 |
-| 13 | `notes`         | string |          |                                                                                                 | 1014/1014 |
-| 14 | `coder_model`   | string |          |                                                                                                 | 1014/1014 |
-| 15 | `coder_effort`  | string |          | `low`, `medium`, `high`, `xhigh`, `max`                                                         | 1014/1014 |
+|  # | Field           | Type   | Required | Coded values                                                                                           |   Present |
+|---:|-----------------|--------|:--------:|--------------------------------------------------------------------------------------------------------|----------:|
+|  1 | `record_id`     | string |    ✓     |                                                                                                        | 1047/1047 |
+|  2 | `type_id`       | string |          |                                                                                                        | 1047/1047 |
+|  3 | `char_id`       | string |          |                                                                                                        | 1047/1047 |
+|  4 | `value`         | string |          |                                                                                                        |  707/1047 |
+|  5 | `confidence`    | string |          | `high`, `medium`, `low`                                                                                |  707/1047 |
+|  6 | `articulation`  | string |          | `articulated`, `analyst-imposed`                                                                       |  423/1047 |
+|  7 | `source_ref`    | string |          |                                                                                                        |  932/1047 |
+|  8 | `source_lang`   | string |          | `ja`, `nl`, `de`, `fr`, `en`, `es`, `he`, `arc`, `ar`, `la`, `it`, `tr`, `pl`, `pt`, `zh`, `ca`, `jrb` |  890/1047 |
+|  9 | `coder`         | string |    ✓     |                                                                                                        | 1047/1047 |
+| 10 | `source_read`   | string |          | `full`, `partial`, `none`, `unknown`                                                                   |  951/1047 |
+| 11 | `reviewed_by`   | string |    ✓     |                                                                                                        | 1047/1047 |
+| 12 | `review_status` | string |          | `unreviewed`, `source-checked`, `coding-checked`, `disputed`                                           | 1047/1047 |
+| 13 | `notes`         | string |          |                                                                                                        | 1047/1047 |
+| 14 | `coder_model`   | string |          |                                                                                                        | 1047/1047 |
+| 15 | `coder_effort`  | string |          | `low`, `medium`, `high`, `xhigh`, `max`                                                                | 1047/1047 |
 
 ## Variable definitions
 
@@ -79,7 +80,7 @@ Coded structural characteristic. Controlled vocabulary: vocabularies/organizatio
 
 ### `value` — Coded state
 
-The characteristic's state for this form. Ternary characteristics: 1 present, P partial, 0 absent. Nominal/ordinal characteristics: one of that characteristic's allowed categories (see vocabulary). Absence (0) is a datum, kept distinct from .NA (characteristic does not apply to this form) and .NR (not yet coded). Because admissible values are per-characteristic, this field is not enum-constrained.
+The characteristic's state for this form. Ternary characteristics: 1 present, P partial, 0 absent. Nominal/ordinal characteristics: one of that characteristic's allowed categories (see vocabulary). Absence (0) is a datum, kept distinct from .NA (characteristic does not apply to this form) and .NR (not yet coded). Because admissible values are per-characteristic, this field is not enum-constrained. .TI (tied across instances, added 2026-12-03 with pass geniza-partnership-2026-12-03): for a form coded from several instances, the instances that answer the cell have no single modal state and no split resolves it; each instance's state is given in notes (CONTRIBUTING §4; records/RULINGS-tie-across-instances-2026-11-19.md).
 
 - **type** string
 
@@ -107,9 +108,9 @@ Short citation supporting the coding, or '[verify]' where the value is asserted 
 
 ### `source_lang` — Source language
 
-Language of source_ref. ISO 639-1 where a two-letter code exists, otherwise ISO 639-3. 'arc' is used broadly for Aramaic; the Babylonian Talmud is strictly Jewish Babylonian Aramaic (ISO 639-3 'tmr'), and a row citing it carries 'arc' with the distinction noted rather than a separate code. 'ca' (Catalan) added 2026-10-11 for the Llibre del Consolat de Mar read in Catalan; the field records the language of the passage the coding rests on, so a cell resting on a Castilian study of a Catalan text stays 'es'. Scripts are not languages and are not recorded here.
+Language of source_ref. ISO 639-1 where a two-letter code exists, otherwise ISO 639-3. 'arc' is used broadly for Aramaic; the Babylonian Talmud is strictly Jewish Babylonian Aramaic (ISO 639-3 'tmr'), and a row citing it carries 'arc' with the distinction noted rather than a separate code. 'ca' (Catalan) added 2026-10-11 for the Llibre del Consolat de Mar read in Catalan; the field records the language of the passage the coding rests on, so a cell resting on a Castilian study of a Catalan text stays 'es'. Scripts are not languages and are not recorded here. 'jrb' (Judaeo-Arabic, ISO 639-3) added 2026-12-03 for the Judaeo-Arabic deeds of the Cairo Geniza (pass geniza-partnership-2026-12-03, MS ruling 8): Judaeo-Arabic is its own code, not 'ar'.
 
-- **type** string · **values** `ja`, `nl`, `de`, `fr`, `en`, `es`, `he`, `arc`, `ar`, `la`, `it`, `tr`, `pl`, `pt`, `zh`, `ca`
+- **type** string · **values** `ja`, `nl`, `de`, `fr`, `en`, `es`, `he`, `arc`, `ar`, `la`, `it`, `tr`, `pl`, `pt`, `zh`, `ca`, `jrb`
 
 
 ### `coder` — Coder

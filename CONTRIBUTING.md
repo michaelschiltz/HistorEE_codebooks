@@ -121,15 +121,16 @@ Ruled by MS on 2026-11-18, before the Carrera de Indias batch (logbook 5, 2026-1
 
 ## 4. Coding conventions (the parts referees test)
 
-**Missingness is disaggregated.** Never leave a cell blank. Any field may carry one of three inline tokens, which the schema's `missingValues` treats as missing rather than as a value:
+**Missingness is disaggregated.** Never leave a cell blank. Any field may carry one of three inline tokens, which the schema's `missingValues` treats as missing rather than as a value. A fourth, `.TI`, is declared only in `organizational_forms` and `loss_mitigation_forms`, for the `value` of a form coded from instances (see "Variation across a form's instances" below):
 
 | Token | Meaning                            |
 |-------|------------------------------------|
 | `.NR` | not recorded in the source         |
 | `.IL` | present but illegible / damaged    |
 | `.NA` | not applicable to this record type |
+| `.TI` | tied across a form's instances     |
 
-Conflating these is the single most common way a historical dataset gets discredited. They are three different epistemic states, and a blank cell tells you none of them.
+Conflating these is the single most common way a historical dataset gets discredited. They are three different epistemic states (four where `.TI` is declared), and a blank cell tells you none of them.
 
 A fourth state — the source recording an actual zero — is **not** a fourth token. `0` is a datum, and writing a special string for it would make it indistinguishable from the other three. Where a field could plausibly be either a real zero or an unrecorded absence (typically amounts), pair the literal `0` with a companion `missingness` field (the `example_missingness` pattern in the template) coded `observed` / `not_recorded` / `illegible` / `not_applicable` / `explicit_zero`. `clearing_records` shows both mechanisms in the same two rows — inline tokens on `amount_original` and `payee`, and the field pair on a real zero:
 
@@ -139,7 +140,7 @@ CR-0004,.IL,monme,illegible,.NR,Amount illegible (water damage); counterparty no
 CR-0006,0,monme,explicit_zero,Kōnoike-ya,Source records a nil settlement (offsetting entry) — a real zero, not missing.
 ```
 
-**Variation across a form's instances.** A row codes a form, and its instances can disagree. A state found in a minority of instances does not make a cell `P`, which is half-presence within one arrangement: code the modal state, give each instance's state in `notes`, lower `confidence`, and where the minority is a coherent drafting variant propose a split (ruling 2 of 2026-10-07, `records/RULINGS-commenda-pilot-definitional-2026-10-07.md`). **A tie is answered, not silent, and is never `.NR`.** Where the instances that answer a cell have no single modal state, first test the split; failing a split, the cell takes the token `.TI` (tied across instances), which enters the schema with the first batch that needs it (ruled by MS, `records/RULINGS-tie-across-instances-2026-11-19.md`).
+**Variation across a form's instances.** A row codes a form, and its instances can disagree. A state found in a minority of instances does not make a cell `P`, which is half-presence within one arrangement: code the modal state, give each instance's state in `notes`, lower `confidence`, and where the minority is a coherent drafting variant propose a split (ruling 2 of 2026-10-07, `records/RULINGS-commenda-pilot-definitional-2026-10-07.md`). **A tie is answered, not silent, and is never `.NR`.** Where the instances that answer a cell have no single modal state, first test the split; failing a split, the cell takes the token `.TI` (tied across instances), which entered the schema on 2026-12-03 with the first batch that needed it, `geniza-partnership-2026-12-03` (ruled by MS, `records/RULINGS-tie-across-instances-2026-11-19.md`; ruling 2 of `records/RULINGS-geniza-partnership-2026-12-03.md`).
 
 **A cell review is a check of the cell against its source.** `review_status` = `source-checked` means that the reviewer, whose initials go in `reviewed_by`, read every passage `source_ref` cites in the printed source or its page image (not a text layer or a translation), confirmed the value, `confidence` and `articulation`, checked every quotation in `notes` against the page, and, for a coded absence, read the whole of each instance the cell rests on. `coding-checked` is only for a source the reviewer cannot read. A dispute marks the cell `disputed` until the maintainer rules it; a changed value is edited in place with a `[REVIEWED <date> by <initials>: …]` note. An eyeball check, a translation review, a ruling on a single clause and a review by the coder of the same cell are not reviews. The status records verification, not independence; a reviewer who also ruled on the batch says so in the logbook. Ruled by MS, `records/RULINGS-cell-review-definition-2026-11-20.md`.
 

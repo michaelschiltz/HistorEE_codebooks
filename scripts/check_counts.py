@@ -58,12 +58,15 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 REC = ROOT / "records"
-MISSING = {".NR", ".IL", ".NA"}
+MISSING = {".NR", ".IL", ".NA", ".TI"}
 ROMAN = {"I": "1", "II": "2", "III": "3", "IV": "4"}
 
 # --- Passes ---------------------------------------------------------------
 # corpus_key / instance_key name the act number in each file; vol names the
 # volume column where both files carry one (values compared through ROMAN).
+# id_col / id_prefix: where the instance file has no instance_id column, the id
+# is id_prefix + the value of id_col (geniza-partnership keys on pgpid, and its
+# INSTANCE-CHARS file writes PGPID-<n>; added 2026-12-03).
 PASSES = [
     {
         "name": "venetian-pass",
@@ -107,6 +110,21 @@ PASSES = [
         "no_row_except": {"HB3-§14": "custom stands between pact and statute: a caveat on every "
                           "cell, entered in the type row, not a characteristic reading"},
     },
+    {
+        # 67 Cairo Geniza legal documents from the Princeton Geniza Project's
+        # digital editions; one row per document, keyed by pgpid, no corpus file
+        # (the PGP export is the corpus: records/NOTES-geniza-partnership-operator-2026-12-03.md).
+        # A document read in full with no coded row is marked assigned=n (C1, A10).
+        "name": "geniza-partnership",
+        "corpus": None,
+        "instances": "INSTANCES-geniza-partnership-2026-12-03.csv",
+        "id_col": "pgpid",
+        "id_prefix": "PGPID-",
+        "chars": "INSTANCE-CHARS-geniza-partnership-2026-12-03.csv",
+        "no_row": ("assigned", "n"),
+        "no_row_except": {"PGPID-1421": "assigned, and one instance with PGPID 2180 under C10 "
+                          "(a scribal note of the same arrangement); coded there"},
+    },
 ]
 
 # Superseded record -> its successor, and the key whose set must be kept.
@@ -132,6 +150,8 @@ STANDALONE = {
     "TYPE-CENSUS-venetian-pass-2026-10-25.csv": "type census of the pass; rows are types, not instances",
     "instance-chars-2026-10-27.csv": "codings of 2026-10-27, superseded by instance-chars-2026-11-03.csv with derived rows added",
     "INSTANCES-compania-sevilla-2026-11-19.csv": "deed-level record of the compania-sevilla first coding (ten deeds, Martinez Gijon 1970); cells coded at form level in data.csv, no instance-chars file",
+    "INSTANCE-CHARS-DELTA-geniza-partnership-2026-12-03-adjudication.csv": "the five VF1 instance recodes of MS ruling 7 "
+        "(state_frozen -> state_adjudicated); the frozen INSTANCE-CHARS file of the pass is untouched and stays its record",
 }
 
 # C3: an instance may carry no coded row only if it is assigned to `neither` and
@@ -169,6 +189,9 @@ def vol(v):
 
 def check_pass(p):
     inst = read(p["instances"])
+    for r in inst:
+        if "instance_id" not in r and p.get("id_col"):
+            r["instance_id"] = p.get("id_prefix", "") + r[p["id_col"]]
     ids = [r["instance_id"] for r in inst]
     dup = {i for i in ids if ids.count(i) > 1}
     if dup:

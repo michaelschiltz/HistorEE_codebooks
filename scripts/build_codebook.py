@@ -147,14 +147,14 @@ def build(dataset_dir: Path, check: bool = False) -> Path:
     w("\n## Missing-value conventions\n")
     w("Absence is coded, never blank. These tokens are treated as missing by the "
       "schema (`missingValues`):\n")
-    for line in md_table(
-        ["Token", "Meaning"],
-        [
-            ["`.NR`", "not recorded in the source"],
-            ["`.IL`", "present but illegible / damaged"],
-            ["`.NA`", "not applicable to this record type"],
-        ],
-    ):
+    tokens = [
+        ["`.NR`", "not recorded in the source"],
+        ["`.IL`", "present but illegible / damaged"],
+        ["`.NA`", "not applicable to this record type"],
+    ]
+    if ".TI" in missing:  # declared only where forms are coded from instances (2026-12-03)
+        tokens.append(["`.TI`", "tied across instances: no single modal state; each instance's state in `notes`"])
+    for line in md_table(["Token", "Meaning"], tokens):
         w(line)
     w("\n> `.ZERO` is **not** here: a source-recorded zero is the value `0`, a datum, "
       "not an absence (see the `missingness` field).\n")
