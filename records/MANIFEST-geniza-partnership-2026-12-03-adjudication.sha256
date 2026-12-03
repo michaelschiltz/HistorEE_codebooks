@@ -1,9 +1,9 @@
-ff324f352abcbf70e8a4b95eec44aaaab3212579c9df706f5913f4110defe7ae  ./INSTANCE-CHARS-DELTA-geniza-partnership-2026-12-03-adjudication.csv
+6aaa4c019c45cf0deb6b780dcae9e65d665e2e7ee93a26f127dfb5e7faa98208  ./INSTANCE-CHARS-DELTA-geniza-partnership-2026-12-03-adjudication.csv
 c12b659cfa4c85646c1c39be1ae9630f893829f0afce94fff086f773a3a6cdc2  ./INSTANCE-PLACEMENT-geniza-partnership-2026-12-03.csv
-41859f4f2e75bf60c3088837db5317381681cdf6198844db828d28fee455cd17  ./PROPOSED-ROWS-geniza-partnership-2026-12-03-adjudicated-loss_mitigation_forms.csv
-ba2b93a41dbb69d12128f1f1221b11ed8925be651598742605cc3d0dcaf1bf58  ./PROPOSED-ROWS-geniza-partnership-2026-12-03-adjudicated-organizational_forms.csv
-31b019100c5320075726025b18c4780103e895e01a62d662c6f3a9fab54dda64  ./PROPOSED-TYPE-ROWS-geniza-partnership-2026-12-03-adjudicated-loss_mitigation_forms.csv
-2f36482b96ffc7a0e9b5e79b6ca6139d5d075b436d92c240b68396e34d91927c  ./PROPOSED-TYPE-ROWS-geniza-partnership-2026-12-03-adjudicated-organizational_forms.csv
-46a5d289fd920cd0bc09cd0100cc02219ec98cda492b71f76898fda7648bb124  ./RULINGS-geniza-partnership-2026-12-03.md
-c87ad4a83208d076eaf57b85aa593bd9bc43660a71c8fd61910d6a1fb1259bdc  ./SCRIPTS-geniza-partnership-2026-12-03-adjudication/split.py
+77a074e7a640fae70c2ab7cff8b4e401a6467cb6264abfabd90b7990392bdc39  ./PROPOSED-ROWS-geniza-partnership-2026-12-03-adjudicated-loss_mitigation_forms.csv
+e1108b4112e9817402d6ebf6016ee5c6aa8fbd309c61de9c0e19c472520d1390  ./PROPOSED-ROWS-geniza-partnership-2026-12-03-adjudicated-organizational_forms.csv
+880d05711e827fa2996c125cab8f0597fb7002e430116590c567198aed0bbbeb  ./PROPOSED-TYPE-ROWS-geniza-partnership-2026-12-03-adjudicated-loss_mitigation_forms.csv
+0cd56c13b9853015e506118dbe0720a1abda4bb9bd413d2100bb718597032024  ./PROPOSED-TYPE-ROWS-geniza-partnership-2026-12-03-adjudicated-organizational_forms.csv
+e54bcb942a218e6139e47243cf4853e929f523b887918180f9c391b644a04939  ./RULINGS-geniza-partnership-2026-12-03.md
+f295b896fc94e8080f86eae215cdf903816bf31271fd175f4c857e7bfa1b5334  ./SCRIPTS-geniza-partnership-2026-12-03-adjudication/split.py
 6b7c939a95a4753d46fd4b2b153eff34ff053dc1b2074251b97cb67cb45b1908  ./SCRIPTS-geniza-partnership-2026-12-03-adjudication/split_dist.py

@@ -25,7 +25,7 @@ The agenda and recommendations came from the coding chat. **This review is not i
 
 **Superseded rows.** The frozen rows `geniza_partnership` and `geniza_partnership_alloc` are superseded and are not entered.
 
-**Coder's reading, for MS to confirm.** The coder also split the `_alloc` row, so that each form keeps a loss-allocation row that co-occurs with it. If the `_alloc` row is kept whole, A and B differ on RB3, RB4, VF1 and VF2, and the single row would mix them.
+**The `_alloc` row** is split with the form (ruling 9).
 
 ### 2. Ties
 
@@ -82,7 +82,7 @@ The agenda and recommendations came from the coding chat. **This review is not i
 | 1774 | `.NR` → `stipulated-trust` | |
 | 2601 | `.NR` → `stipulated-trust` | Object of the trust lost; counted as general. |
 | 4286 | `.NR` → `stipulated-trust` | |
-| 2734 | stays `.NR` | The clause trusts the working party "on the profit"; VF1 asks how a loss is established. Counted, B's VF1 would read `stipulated-trust` 2:1 instead of `.TI`. **For MS.** |
+| 2734 | stays `.NR` | The clause trusts the working party "on the profit"; VF1 asks how a loss is established (ruling 10). |
 | 3445 | stays `.NR` | One party's statement (C9/A6); unplaced in any case. |
 
 ### 8. Source language and scribe
@@ -106,18 +106,35 @@ The full values and notes are in the PROPOSED-ROWS files.
 
 **Notes order.** Every note now begins with the source class. In the frozen rows, flagged cells put the flag first, contrary to the brief.
 
-## Open for MS (not ruled)
+## Rulings on the open items
 
-- **a. The `_alloc` split** (the coder's reading of ruling 1, above).
-- **b. RB4 in the joint `_alloc` row.** It is coded `.NR`, because the locator labour-party has no referent where CF1 is 0. If the schema conditions RB4 on CF1, the cell is `.NA`. The blind chat could not check.
-- **c. 2734 on VF1** (ruling 7 table).
-- **d. A further split of B.** CI1's tie follows CF1:
-  - CI1 is none in all five CF1-1 instances (2180, 2734, 3524, 5351, 9252);
-  - it is common in six of the seven CF1-P instances.
-  
-  The CF1-1 group holds all three instances that call themselves qirāḍ (2180, 3524, 9252). A split on CF1 (5 and 7 instances) would meet S4's count. It was not made.
-- **e. The boundary of the capital-labour row** with the census's existing qirāḍ and ʿisqa forms. The coder saw only their `_alloc` codes (exposure declared in the NOTES), not their rows, so this boundary is for MS to settle.
-- **f. 3084.** Its formulary carries a neʾemanut clause (נאמנים כשני עדים כשרים) that was not coded. 3084 is unplaced, so this changes no cell.
+### 9. The `_alloc` split
+
+**Ruling.** The loss-allocation row is split with the form: `geniza_partnership_joint_alloc` and `geniza_partnership_capital_labour_alloc`, each co-occurring with its own variant.
+
+### 10. PGPID 2734 on VF1
+
+**Ruling.** The clause "and he is trusted on the profit" (recto l. 9) stays `.NR`: VF1 asks how a loss is established, and the clause speaks of profit. The capital-labour `_alloc` row's VF1 stays `.TI` (1:1).
+
+### 11. No further split of the capital-labour row
+
+**Ruling.** The capital-labour row stays one row. Its CF1-1 group (2180, 2734, 3524, 5351, 9252) is recorded as a sub-variant in the CI1 note and in key_source.
+
+**Reason.** Splitting the 12 on CF1 (1 against P; 5 and 7 instances) would meet S4's count but fails its coherence test:
+- the only other characteristic that divides them is CI1, which follows from the partition (all capital from one side leaves no common fund);
+- CF2, MG2, LR6 and RB4 do not divide them.
+
+### 12. The qirāḍ and ʿisqa boundary
+
+**Ruling.** Deferred to the application chat.
+- The three self-described qirāḍ deeds (2180, 3524, 9252; 9252 also ʿisqa) all fall in the CF1-1 group.
+- The application chat reads the census's qirāḍ and ʿisqa rows and drafts a boundary note for MS.
+- The capital-labour row enters as a distinct form unless MS rules otherwise on that note.
+
+### Left to application, not ruled
+
+- **RB4 in the joint `_alloc` row.** It is coded `.NR`, because the locator labour-party has no referent where CF1 is 0. If the schema conditions RB4 on CF1, the application chat sets it to `.NA`.
+- **3084.** Its formulary carries a neʾemanut clause (נאמנים כשני עדים כשרים) that was not coded. 3084 is unplaced, so no cell changes. Recorded here only.
 
 ## Application checklist
 
@@ -128,5 +145,7 @@ The full values and notes are in the PROPOSED-ROWS files.
 5. Add works.csv rows for each edition: Ackerman-Lieberman 2007; Goitein, unpublished; Weiss 1967, 1970; Gil 1983; Goitein and Friedman 2009; Khan 1993.
 6. Register the pass in PASSES in `check_counts.py`. Add the research-ledger entry name to the NOTES.
 7. Assign record_ids in place of `OF-XXXX-NN` and `LM-XXXX-NN`.
+8. Check RB4's applicability in the schema, and set the joint `_alloc` RB4 to `.NA` if it is conditioned on CF1.
+9. Read the qirāḍ and ʿisqa rows and draft the boundary note for MS (ruling 12) before entering the capital-labour rows.
 
 **Coded absences.** These are unchecked against page images. Only the two A8 passages (1103 RB1, 3430 MG2) were looked at.

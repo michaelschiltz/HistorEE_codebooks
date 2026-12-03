@@ -23,7 +23,7 @@ RECODE = {
     ('4286', 'VF1'): ('stipulated-trust', 'the managing father is believed as two witnesses on all his dealings, free of any oath.'),
 }
 HELD = {
-    ('2734', 'VF1'): 'held at .NR: the clause trusts the working party "on the profit"; VF1 asks how a loss is established. Counted, B would read stipulated-trust 2 : claimant-oath 1 instead of a tie.',
+    ('2734', 'VF1'): 'held at .NR (MS ruling 10): the clause trusts the working party "on the profit"; VF1 asks how a loss is established.',
     ('3445', 'VF1'): 'held at .NR: Yaḥyā\'s statement alone (C9/A6); unplaced in any case.',
 }
 
@@ -153,7 +153,7 @@ OB = [
  ('TS2', 'single-venture', 'medium', 'articulated', ['2094', '2180', '2717', '5351', '9252', '2513', '3168', '1774'], 'Modal, five of eight that answer: the journey or the venture. Example: ' + q('2180', 'TS2') + '. fixed-term in 2513 and 3168; open in 1774.'),
  ('TS3', '.TI', 'low', 'articulated', ['1774', '2513'], 'TIED 1:1. 1774 lets the investor dissolve at will: ' + q('1774', 'TS3') + '; 2513 bars separation before the term: ' + q('2513', 'TS3') + '.', [TIE, THIN.format(n=2)]),
  ('TS4', '.NR', '', '', [], 'NOT RECORDED.'),
- ('CI1', '.TI', 'low', 'articulated', ['1774', '2094', '2717', '2981', '3168', '5335', '2180', '2513', '2734', '3524', '5351', '9252'], 'TIED 6:6. common: ' + q('1774', 'CI1') + '. none (a single investor\'s capital): ' + q('2180', 'CI1') + '. The tie follows CF1: none in all five instances where CF1 is 1 (2180, 2734, 3524, 5351, 9252) and in 2513; common in six of the seven where CF1 is P. A further split of B on CF1 (1 against P; five and seven instances) would meet S4\'s count. It was not made: MS ruling 1 set two rows.', [TIE]),
+ ('CI1', '.TI', 'low', 'articulated', ['1774', '2094', '2717', '2981', '3168', '5335', '2180', '2513', '2734', '3524', '5351', '9252'], 'TIED 6:6. common: ' + q('1774', 'CI1') + '. none (a single investor\'s capital): ' + q('2180', 'CI1') + '. The tie follows CF1: none in all five instances where CF1 is 1 (2180, 2734, 3524, 5351, 9252) and in 2513; common in six of the seven where CF1 is P. A further split of B on CF1 (1 against P; five and seven instances) would meet S4\'s count. Not made (MS ruling 11): beyond CI1, which follows from the partition, no characteristic divides the two groups, so S4\'s coherence test fails. The CF1-1 group is recorded as a sub-variant.', [TIE]),
  ('CI2', '.TI', 'low', 'articulated', ['1774', '2513'], 'TIED 1:1. In 1774 the investor may withdraw on demand, repaid within two months: ' + q('1774', 'CI2') + ' (0); 2513 bars separation before the term (1).', [TIE, THIN.format(n=2)]),
  ('CI3', '.NR', '', '', [], 'NOT RECORDED.'),
  ('CI4', '.NR', '', '', [], 'NOT RECORDED.'),
@@ -199,7 +199,7 @@ LB = [
  ('RB4', '0', 'low', 'analyst-imposed', ['2180', '2734', '3168', '3524'], 'Four instances: the working party stays bound for a share of a loss. ' + q('3524', 'RB4') + '. None speaks of total loss of the venture in terms.'),
  ('PR1', '0', 'high', 'analyst-imposed', ['2180', '2734', '3524'], 'No instance prices the bearing of peril. The extra qīrāṭs (2180, 2734) are stated to be the wage of work, not a premium.'),
  ('PY0', '.NA', '', '', [], 'INAPPLICABLE: a contract allocating gain and loss, not a fund with an output.'),
- ('VF1', '.TI', 'low', 'articulated', ['1774', '3524', '2734'], 'TIED 1:1. stipulated-trust (MS ruling 7): ' + q('1774', 'VF1') + '. claimant-oath: the loss taken on the agent\'s statement against the notorious wheat price, the partners\' oath reserved to the investor (3524, recto ll. 12-13, 27-28). 2734 ("he is trusted on the profit") is held at .NR because VF1 asks how a loss is established; counted, the cell would read stipulated-trust 2:1.', [TIE, THIN.format(n=2)]),
+ ('VF1', '.TI', 'low', 'articulated', ['1774', '3524', '2734'], 'TIED 1:1. stipulated-trust (MS ruling 7): ' + q('1774', 'VF1') + '. claimant-oath: the loss taken on the agent\'s statement against the notorious wheat price, the partners\' oath reserved to the investor (3524, recto ll. 12-13, 27-28). 2734 ("he is trusted on the profit") is held at .NR (MS ruling 10): VF1 asks how a loss is established, and the clause speaks of profit.', [TIE, THIN.format(n=2)]),
  ('VF2', 'mixed', 'low', 'articulated', ['3524'], 'One instance: the market loss is established by the notorious wheat price, the agent\'s dealing by the partners\' oath.', [THIN.format(n=1)]),
 ]
 
@@ -261,9 +261,11 @@ COMMON = ("SCOPE (S0, S1): partnership as practised in the legal documents of th
 KSA = ("THIS ROW: the joint variant, 8 instances (1103, 2601, 2719, 4286, 5353, 7252, 8872, 9290); all call the arrangement shirka "
        "(שרכה), 5353 also mufāwaḍa, 7252 also shutafut; 9290 is a labour-only partnership. " + COMMON)
 KSB = ("THIS ROW: the capital-labour variant, 12 instances (1774, 2094, 2180, 2513, 2717, 2734, 2981, 3168, 3524, 5335, 5351, 9252): "
-       "5 with all capital from one side (CF1 1), 7 with the working partner also contributing (CF1 P). BOUNDARY, FOR MS: three instances "
-       "call themselves qirāḍ (2180, 3524, 9252; 9252 'by the law of ʿisqa, under the rule of qirāḍ'), the rest shirka or nothing. The "
-       "census's existing qirāḍ and ʿisqa forms were not read (blind), and how this row relates to them is not decided here. " + COMMON)
+       "5 with all capital from one side (CF1 1), 7 with the working partner also contributing (CF1 P). SUB-VARIANT (MS ruling 11): the 5 instances with "
+       "CF1 1 have no common fund (CI1 none); they are not split off, because nothing else divides them from the 7. BOUNDARY (MS ruling 12, "
+       "deferred to application): three instances call themselves qirāḍ (2180, 3524, 9252; 9252 'by the law of ʿisqa, under the rule of "
+       "qirāḍ'), all in the CF1-1 group; the rest shirka or nothing. The census's qirāḍ and ʿisqa forms were not read in the blind pass; "
+       "the row enters as a distinct form unless MS rules otherwise on the application chat's boundary note. " + COMMON)
 org = [dict(code=TID[('OF', 'A')], name='Geniza partnership, joint variant (both partners contribute and both work; Cairo Geniza legal documents)',
             tradition=TRAD, period=PER['A'], key_source=KSA, cooccurs_with=TID[('LM', 'A')] + '@loss_mitigation_forms', cooccurrence_basis='same-institution'),
        dict(code=TID[('OF', 'B')], name='Geniza partnership, capital-labour variant (one side\'s capital worked by the other, with or without a smaller stake; Cairo Geniza legal documents)',
@@ -271,7 +273,7 @@ org = [dict(code=TID[('OF', 'A')], name='Geniza partnership, joint variant (both
 lm = [dict(code=TID[('LM', v)], name=f'{o["name"].split(" (")[0]} (loss-allocation aspect)', tradition=TRAD, period=PER[v],
            key_source=(f"CROSS-REFERENCE: coded as an entity question in organizational_forms '{TID[('OF', v)]}'; scope, assignment, split and "
                        "non-independence are stated there. Here only the ten cells of S7: MC1, MB3, RB1-RB4, PR1, PY0, VF1, VF2. The split "
-                       "of the _alloc row follows the split of the form (the coder's reading of MS ruling 1). Coded 2026-12-03, blind, ai "
+                       "of the _alloc row follows the split of the form (MS ruling 9). Coded 2026-12-03, blind, ai "
                        "(claude-opus-5-5); re-derived after adjudication; unreviewed."),
            cooccurs_with=TID[('OF', v)] + '@organizational_forms', cooccurrence_basis='same-institution',
            boundary_basis='documented-instance', boundary_confidence='medium') for v, o in (('A', org[0]), ('B', org[1]))]
