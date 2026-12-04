@@ -168,6 +168,8 @@ STANDALONE = {
     "INSTANCES-compania-sevilla-2026-11-19.csv": "deed-level record of the compania-sevilla first coding (ten deeds, Martinez Gijon 1970); cells coded at form level in data.csv, no instance-chars file",
     "INSTANCE-CHARS-DELTA-geniza-partnership-2026-12-03-adjudication.csv": "the five VF1 instance recodes of MS ruling 7 "
         "(state_frozen -> state_adjudicated); the frozen INSTANCE-CHARS file of the pass is untouched and stays its record",
+    "INSTANCES-shirka-shutafut-2026-12-04.csv": "unit-level record of the shirka-shutafut first coding (70 printed pages of al-Sarakhsi, Mabsut 11; 60 halakhot of Maimonides); units bear on several forms at once and carry form_addressed/bears_on_row as the pass README fixed them, not form_assigned, so C3 does not apply; cells coded at form level in the proposed rows",
+    "INSTANCE-CHARS-shirka-shutafut-2026-12-04.csv": "unit-level readings of the same pass, one row per unit, characteristic, form and quotation (type_id in notes); not unique on (unit, characteristic) by the pass README's design and in part by the coding chat's error (several quotations per unit and form); C4 not applicable until check_counts keys on type_id",
 }
 
 # C3: an instance may carry no coded row only if it is assigned to `neither` and
