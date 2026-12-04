@@ -1,0 +1,61 @@
+## organizational_forms: 1080 rows, 40 forms coded
+LP1: 1:6 P:2 0:11 | tokens {'.NR': 12} | ZERO - | ONE -
+LP2: 1:8 P:5 0:11 | tokens {'.NR': 7} | ZERO - | ONE -
+LP3: 1:2 P:7 0:7 | tokens {'.NR': 15} | ZERO - | ONE -
+AP1: 1:8 P:1 0:4 | tokens {'.NR': 18} | ZERO - | ONE ['P(bazacle_mill)']
+AP2: 1:6 P:2 0:5 | tokens {'.NR': 18} | ZERO - | ONE -
+AP3: 1:2 P:2 0:13 | tokens {'.NA': 1, '.NR': 16} | ZERO - | ONE -
+AP4: 1:3 P:0 0:0 | tokens {'.NA': 28} | ZERO ['P', '0'] | ONE -
+TS1: 1:17 P:3 0:6 | tokens {'.NR': 7} | ZERO - | ONE -
+TS2: open:18 fixed-term:9 single-venture:4 | tokens {'.NR': 5} | ZERO - | ONE -
+TS3: 1:6 P:5 0:8 | tokens {'.NR': 9, '.TI': 1} | ZERO - | ONE -
+TS4: 1:0 P:4 0:7 | tokens {'.NA': 1, '.NR': 17} | ZERO ['1'] | ONE -
+CI1: common:22 several-accounts:4 none:6 | tokens {'.NR': 2, '.TI': 1} | ZERO - | ONE -
+CI2: 1:11 P:9 0:3 | tokens {'.NR': 8, '.TI': 1} | ZERO - | ONE -
+CI3: 1:12 P:5 0:5 | tokens {'.NR': 15} | ZERO - | ONE -
+CI4: 1:4 P:9 0:7 | tokens {'.NR': 16} | ZERO - | ONE -
+CI5: segregated:4 commingled:4 | tokens {'.NR': 2} | ZERO - | ONE -
+LR1: unlimited-joint:5 unlimited-several:8 limited:4 none:0 | tokens {'.NA': 1, '.NR': 16} | ZERO ['none'] | ONE -
+LR2: coupled:28 attenuated:0 veiled:2 | tokens {'.NR': 3} | ZERO ['attenuated'] | ONE -
+LR3: 1:31 P:0 0:5 | tokens {} | ZERO ['P'] | ONE -
+LR4: 1:4 P:0 0:22 | tokens {'.NR': 7} | ZERO ['P'] | ONE -
+LR5: diversifying:3 synchronising:0 na:0 | tokens {'.NA': 22, '.NR': 8} | ZERO ['synchronising', 'na'] | ONE -
+LR6: symmetric:20 upside-only:5 downside-only:0 | tokens {'.NA': 2, '.NR': 6} | ZERO ['downside-only'] | ONE -
+MG1: membership:12 contract:20 beneficiary:2 | tokens {'.NR': 2} | ZERO - | ONE -
+MG2: collective:21 founder-fixed:1 single-principal:8 | tokens {'.NR': 2} | ZERO - | ONE ['founder-fixed(waqf_khayri)']
+MG3: 1:5 P:0 0:5 | tokens {'.NA': 20, '.NR': 3} | ZERO ['P'] | ONE -
+MG4: state-charter:11 customary:2 private-contract:14 religious:5 | tokens {'.NR': 3} | ZERO - | ONE -
+FP1: pious-charitable:1 commercial-profit:24 mutual-provision:1 mixed:10 | tokens {} | ZERO - | ONE ['pious-charitable(waqf_khayri)', 'mutual-provision(bruderschaft_salzburg)']
+FP2: 1:11 P:3 0:5 | tokens {'.NR': 15} | ZERO - | ONE -
+FP3: 1:11 P:2 0:4 | tokens {'.NR': 16} | ZERO - | ONE -
+FP4: 1:14 P:4 0:3 | tokens {'.NR': 13} | ZERO - | ONE -
+CF1: 1:11 P:10 0:15 | tokens {'.NA': 1} | ZERO - | ONE -
+CF2: 1:1 P:4 0:11 | tokens {'.NA': 14, '.NR': 4} | ZERO - | ONE ['1(ortoq_loan)']
+CF3: bilateral:11 multilateral:23 | tokens {'.NA': 1, '.NR': 2} | ZERO - | ONE -
+## loss_mitigation_forms: 841 rows, 54 forms coded
+MC1: allocation:14 spreading:4 pooling:30 | tokens {'.NR': 6} | ZERO - | ONE -
+MB1: kinship:0 locality:7 occupation:5 confession:3 contract:3 territorial-subject:5 | tokens {'.NR': 8} | ZERO ['kinship'] | ONE -
+MB2: 1:23 P:0 0:1 | tokens {'.NR': 9} | ZERO ['P'] | ONE ['0(averia_pool)']
+MB3: voluntary:29 compulsory:9 | tokens {'.NA': 2, '.NR': 6} | ZERO - | ONE -
+CN1: ex-ante-periodic:24 ex-ante-lump:3 ex-post-assessment:2 | tokens {'.NA': 3, '.NR': 3} | ZERO - | ONE -
+CN2: equal:16 proportional-to-stake:4 proportional-to-capacity:0 | tokens {'.NA': 3, '.NR': 11} | ZERO ['proportional-to-capacity'] | ONE -
+CN3: 1:15 P:2 0:0 | tokens {'.NR': 10, '.NA': 4} | ZERO ['0'] | ONE -
+HZ1: idiosyncratic:3 covariate:1 mixed:7 | tokens {'.NR': 26} | ZERO - | ONE ['covariate(averia_pool)']
+HZ2: 1:2 P:6 0:0 | tokens {'.NR': 4} | ZERO ['0'] | ONE -
+PY0: collective-good:2 individual-indemnity:12 individual-draw:17 | tokens {'.NA': 11, '.NR': 5} | ZERO - | ONE -
+PY1: realised-loss:7 life-event:5 rotation:14 need-assessed:2 | tokens {'.NA': 3, '.NR': 1} | ZERO - | ONE -
+PY2: rotation-lot:5 rotation-fixed:0 auction:2 indemnity:6 need-assessed:3 | tokens {'.NA': 3, '.NR': 14} | ZERO ['rotation-fixed'] | ONE -
+PY3: 1:12 P:3 0:2 | tokens {'.NA': 2, '.NR': 5} | ZERO - | ONE -
+LS1: pro-rata:5 equal:0 capped:1 residual-on-fund:2 | tokens {'.NA': 1, '.NR': 7} | ZERO ['equal'] | ONE ['capped(avariz_vakfi_kirkcesme)']
+LS2: 1:6 P:1 0:3 | tokens {'.NA': 4, '.NR': 12} | ZERO - | ONE ['P(ko_mochiyori_yutsu_1876)']
+LS3: 1:4 P:1 0:6 | tokens {'.NA': 1, '.NR': 20} | ZERO - | ONE ['P(guild_box_dutch)']
+VF1: communal-attestation:2 official-adjudication:9 documentary:1 claimant-oath:5 none:0 stipulated-trust:1 | tokens {'.NA': 11, '.NR': 6, '.TI': 1} | ZERO ['none'] | ONE ['documentary(guild_box_dutch)', 'stipulated-trust(geniza_partnership_joint_alloc)']
+VF2: loss-occurrence:2 claimant-need:1 claimant-fault:1 conduct-compliance:0 mixed:11 | tokens {'.NR': 9, '.NA': 11} | ZERO ['conduct-compliance'] | ONE ['claimant-need(craft_pension_edinburgh)', 'claimant-fault(confraternity_fund_it)']
+GV1: collective:11 elder-fixed:0 external-administered:5 | tokens {'.NR': 17} | ZERO ['elder-fixed'] | ONE -
+DR1: single-event:2 fixed-cycle:14 open-ended:16 | tokens {'.NA': 1, '.NR': 3} | ZERO - | ONE -
+DR2: on-completion:6 on-default:0 perpetual:0 none:0 | tokens {'.NA': 15, '.NR': 6} | ZERO ['on-default', 'perpetual', 'none'] | ONE -
+RB1: capital-provider:10 labour-provider:0 third-party:2 shared:5 all-stakeholders:2 | tokens {} | ZERO ['labour-provider'] | ONE -
+RB2: capital-provider:9 labour-provider:3 third-party:0 shared:6 all-stakeholders:0 | tokens {} | ZERO ['third-party', 'all-stakeholders'] | ONE -
+RB3: vessel:1 goods:1 freight:0 real-estate:3 surety:0 personal:0 general-estate:2 mixed:4 none:11 | tokens {'.NR': 21, '.NA': 1} | ZERO ['freight', 'surety', 'personal'] | ONE ['vessel(bottomry)', 'goods(respondentia)']
+RB4: 1:9 P:0 0:3 | tokens {'.NA': 6} | ZERO ['P'] | ONE -
+PR1: 1:6 P:5 0:39 | tokens {'.NR': 2} | ZERO - | ONE -
