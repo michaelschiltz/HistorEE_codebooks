@@ -44,10 +44,10 @@ Absence is coded, never blank. These tokens are treated as missing by the schema
 |  4 | `value`         | string |          |                                                                                                        | 547/841 |
 |  5 | `confidence`    | string |          | `high`, `medium`, `low`                                                                                | 548/841 |
 |  6 | `articulation`  | string |          | `articulated`, `analyst-imposed`                                                                       | 247/841 |
-|  7 | `source_ref`    | string |          |                                                                                                        | 759/841 |
-|  8 | `source_lang`   | string |          | `ja`, `nl`, `de`, `fr`, `en`, `es`, `he`, `arc`, `ar`, `la`, `it`, `tr`, `zh`, `pl`, `pt`, `ca`, `jrb` | 729/841 |
+|  7 | `source_ref`    | string |          |                                                                                                        | 758/841 |
+|  8 | `source_lang`   | string |          | `ja`, `nl`, `de`, `fr`, `en`, `es`, `he`, `arc`, `ar`, `la`, `it`, `tr`, `zh`, `pl`, `pt`, `ca`, `jrb` | 728/841 |
 |  9 | `coder`         | string |    ✓     |                                                                                                        | 841/841 |
-| 10 | `source_read`   | string |          | `full`, `partial`, `none`, `unknown`                                                                   | 759/841 |
+| 10 | `source_read`   | string |          | `full`, `partial`, `none`, `unknown`                                                                   | 758/841 |
 | 11 | `reviewed_by`   | string |    ✓     |                                                                                                        | 841/841 |
 | 12 | `review_status` | string |          | `unreviewed`, `source-checked`, `coding-checked`, `disputed`                                           | 841/841 |
 | 13 | `notes`         | string |          |                                                                                                        | 841/841 |

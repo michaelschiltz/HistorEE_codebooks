@@ -32,12 +32,24 @@ All notable, dataset-level changes are recorded here. This is the human-readable
 
 ### Fixed
 
-- `scripts/check_dependence.py`: a separation is strong when a substantive value co-occurs with at least two substantive values, whatever missing tokens sit beside them. Before, any missing token demoted it, and the first `.TI` cell flipped `[verification]` to "weak". `[verification]` and `[duration]` now report SEPARATED. The `TS1` definition's "strongly constrains TS2 toward 'open'" meets three counter-instances (`compagnia`, `maona_chios`, `voc_1602`), flagged for MS. Ruled by MS, 2026-12-04; logbook 3, 2026-12-04 (ii). No data change.
+- `scripts/check_dependence.py`: a separation is strong when a substantive value co-occurs with at least two substantive values, whatever missing tokens sit beside them. Before, any missing token demoted it, and the first `.TI` cell flipped `[verification]` to "weak". `[verification]` and `[duration]` now report SEPARATED. The `TS1` definition's "strongly constrains TS2 toward 'open'" meets three counter-instances (`compagnia`, `maona_chios`, `voc_1602`), flagged for MS. *(Ruled the same day: the definition now states the count; see the block of 2026-12-04 (ii).)* Ruled by MS, 2026-12-04; logbook 3, 2026-12-04 (ii). No data change.
 - Commit subject of 2026-11-19, recorded here because the history is not rewritten: commit `4744283` ("check_counts: register a form-level instance file; resolve PDF hashes") carries the whole compania-sevilla batch, not only the script fix: the coding chat's frozen record, the rulings and the manifest in `records/`, the 33 `data.csv` rows, the type row, the `works.csv` row, the regenerated codebook and views, logbooks 2–5 and the `organizational_forms — 2026-11-19` block below. The intended split into a proposal commit and an application commit was not made. The order the assistant gave would itself have failed CI: the script fix registers a records file that only the following commit added, and `check_counts.py` C6 fails on a registered file that does not exist. The priors and predictions were committed and anchored before the coding (`5d1c4f5`; logbook 4, 2026-11-19).
 - `loss_mitigation_forms/datapackage.json`: the `type_id` and `char_id` descriptions named `vocabularies/cooperative_pooling_*.csv`, files of the package superseded on its first day; they now name `loss_mitigation_type.csv` and `loss_mitigation_characteristic.csv`. The `type_id` title "Pooling form (coded)" (data and recodings schemas) becomes "Loss-mitigation form (coded)", since the census covers allocation and spreading as well as pooling. Descriptions only: no constraint changes, no version bump. Flagged 2026-09-28 (logbook 4); codebook regenerated twice, `cmp`-identical; frictionless VALID.
 - Commit subjects of 2026-10-11, recorded here because the history is not rewritten: in this repository the claimant-oath batch (`LM-R0059`, `LM-R0060`, `LM-0761`) went in under "Commenda family note: three oath instances coded" and the MG66 §C batch (`OF-R0196`) under "Barcelona creditor rule note; general hypothec confirmed", both the vault's subjects. The content of each commit is as the CHANGELOG blocks (iii) and (iv) describe.
 - The `guild_box_brabant` entry (`loss_mitigation_forms` 0.2.2) says "after five forms whose `MC1` could not be set because they pool assets while moving no peril". That overstates a pattern the 2026-08-12 audit took apart (logbook 4): `MC1` was then `.NR` on four forms, for three unlike reasons. Recorded here because the history is not rewritten. Today it is `.NR` on six, four of them for no peril at issue, three of those `same-persons` (logbook 4, 2026-10-21).
 - Zenodo concept DOI in `README.md` and `CITATION.cff` corrected from 10.5281/zenodo.1462909 (the 2018 `even-keel` codebooks record, carried over from the predecessor repository) to 10.5281/zenodo.21341360.
+
+## loss_mitigation_forms and organizational_forms — 2026-12-04 (ii)
+
+**Two definitions corrected and one cell recoded, on MS's rulings of 2026-12-04. No allowed value, schema or version change.**
+
+- **`TS1`** (`organizational_form_characteristic.csv`): "TS1=1 strongly constrains TS2 toward 'open'" becomes a dated count. Of the 16 forms with perpetual succession and a coded horizon, 13 are `open` and 3 `fixed-term` (`compagnia`, `maona_chios`, `voc_1602`).
+- **`RB4`** (`loss_mitigation_characteristic.csv`): `.NA` where the form's `CF1` is 0 in `organizational_forms`, since the locator `labour-party` then has no referent. Stated in the definition, because `applicability_on` cannot point across datasets.
+- **`LM-0827`** (`geniza_partnership_joint_alloc` `RB4`): `.NR` → `.NA`, through `LM-R0113` (replaced). It is the only row the rule reaches; the other rows linked to a `CF1`-0 form were already `.NA` or have no `RB4` row.
+- **Regenerated.** The `loss_mitigation_forms` codebook (fill counts); no view changes.
+- **Logbooks.** 1, 2026-12-04 (iii); logbooks 1, 3 and 5 annotated in place.
+- **Version.** Unchanged, at 0.14.0 and 0.11.0: definitions and a recode are not a bump.
+- **Checks.** All green; `check_counts.py` 0 failures, two `withheld` warnings.
 
 ## organizational_forms and loss_mitigation_forms — 2026-12-04
 
@@ -94,7 +106,7 @@ All notable, dataset-level changes are recorded here. This is the human-readable
 - **What the matrix learned.**
   - **One new value-instance:** `VF1` `stipulated-trust`. Every other substantive value in the two rows is already held by at least two other forms (counted over both `data.csv` files).
   - **No new signature is claimed:** the census holds no other Geniza or *shirka* row, so new signatures here are new by construction.
-  - **`RB4` stays `.NR` on the joint `_alloc` row.** The schema does not condition it on `CF1`. Its `labour-party` locator has no referent where `CF1` is 0, which no column can express across datasets (logbook 1).
+  - **`RB4` stays `.NR` on the joint `_alloc` row.** The schema does not condition it on `CF1`. Its `labour-party` locator has no referent where `CF1` is 0, which no column can express across datasets (logbook 1). *(Ruled 2026-12-04: `.NA`, stated in the `RB4` definition; `LM-0827` recoded. See the block of 2026-12-04 (ii).)*
 - **References.** Seven rows in `references/works.csv`: Ackerman-Lieberman 2007, Weiss 1967 and 1970, Gil 1983, Goitein and Friedman 2009 and Khan 1993 resolved; Goitein's unpublished editions `not-in-library`.
 - **Scripts.**
   - `.TI` added to six scripts' token sets; conditional in `build_codebook.py`.
