@@ -1,50 +1,51 @@
 # Scoped view — component `entity-shielding`
 
-No mechanism filter (this dataset has no mechanism characteristic). **39 forms × 3 characteristics.** This is NOT the full characteristic set: comparative claims run on a declared component set only (`CHARACTER-CODING.md`). At this *n* the matrix is a coverage map, not evidence.
+No mechanism filter (this dataset has no mechanism characteristic). **40 forms × 3 characteristics.** This is NOT the full characteristic set: comparative claims run on a declared component set only (`CHARACTER-CODING.md`). At this *n* the matrix is a coverage map, not evidence.
 
 ## Matrix
 
-| form                            | `AP1` | `AP2` | `AP4` |
-|---------------------------------|-------|-------|-------|
-| `asiento_averia`                | .NR   | P     | .NA   |
-| `avariz_vakfi`                  | .NR   | .NR   | 1     |
-| `bazacle_mill`                  | P     | 1     | .NA   |
-| `begijnhof`                     | .NR   | .NR   | 1     |
-| `bruderschaft_salzburg`         | .NR   | .NR   | .NA   |
-| `casa_san_giorgio`              | .NR   | 1     | .NA   |
-| `chartered_corporation_england` | .NR   | .NR   | .NA   |
-| `comanda`                       | .NR   | .NR   | .NA   |
-| `comanda_ad_societatem`         | .NR   | .NR   | .NA   |
-| `commenda`                      | 0     | .NR   | .NA   |
-| `compagnia`                     | 1     | 0     | .NA   |
-| `compagnie_antwerpen_1582`      | 1     | P     | .NA   |
-| `compagnie_antwerpen_1608`      | 1     | 0     | .NA   |
-| `compania_castilla`             | .NR   | 0     | .NA   |
-| `compania_factoria_sevilla`     | .NR   | .NR   | .NA   |
-| `deed_of_settlement_company`    | 1     | .NR   | .NA   |
-| `fraterna`                      | .NR   | 0     | .NA   |
-| `geniza_partnership_joint`      | .NR   | .NR   | .NA   |
-| `hegu_shengu`                   | --    | --    | --    |
-| `hegu_yingu`                    | --    | --    | --    |
-| `isqa`                          | .NR   | 0     | .NA   |
-| `kabu_edo_export`               | --    | --    | --    |
-| `kabu_local`                    | --    | --    | --    |
-| `maona_chios`                   | .NR   | .NR   | .NA   |
-| `maona_corsica`                 | .NR   | .NR   | .NA   |
-| `mudaraba`                      | 0     | .NR   | .NA   |
-| `nacion_cofradia`               | --    | --    | --    |
-| `nakai_fictive_household`       | .NR   | .NR   | .NA   |
-| `natie`                         | --    | --    | --    |
-| `ortoq_equity`                  | --    | --    | --    |
-| `ortoq_loan`                    | --    | --    | --    |
-| `partenrederij`                 | .NR   | .NR   | .NA   |
-| `qirad`                         | 0     | .NR   | .NA   |
-| `shenhui_gu`                    | --    | --    | --    |
-| `societas_maris`                | 0     | .NR   | .NA   |
-| `voc_1602`                      | 1     | 1     | .NA   |
-| `voc_1612`                      | 1     | 1     | .NA   |
-| `voc_1623`                      | 1     | 1     | .NA   |
-| `waqf_khayri`                   | 1     | 1     | 1     |
+| form                                | `AP1` | `AP2` | `AP4` |
+|-------------------------------------|-------|-------|-------|
+| `asiento_averia`                    | .NR   | P     | .NA   |
+| `avariz_vakfi`                      | .NR   | .NR   | 1     |
+| `bazacle_mill`                      | P     | 1     | .NA   |
+| `begijnhof`                         | .NR   | .NR   | 1     |
+| `bruderschaft_salzburg`             | .NR   | .NR   | .NA   |
+| `casa_san_giorgio`                  | .NR   | 1     | .NA   |
+| `chartered_corporation_england`     | .NR   | .NR   | .NA   |
+| `comanda`                           | .NR   | .NR   | .NA   |
+| `comanda_ad_societatem`             | .NR   | .NR   | .NA   |
+| `commenda`                          | 0     | .NR   | .NA   |
+| `compagnia`                         | 1     | 0     | .NA   |
+| `compagnie_antwerpen_1582`          | 1     | P     | .NA   |
+| `compagnie_antwerpen_1608`          | 1     | 0     | .NA   |
+| `compania_castilla`                 | .NR   | 0     | .NA   |
+| `compania_factoria_sevilla`         | .NR   | .NR   | .NA   |
+| `deed_of_settlement_company`        | 1     | .NR   | .NA   |
+| `fraterna`                          | .NR   | 0     | .NA   |
+| `geniza_partnership_capital_labour` | .NR   | .NR   | .NA   |
+| `geniza_partnership_joint`          | .NR   | .NR   | .NA   |
+| `hegu_shengu`                       | --    | --    | --    |
+| `hegu_yingu`                        | --    | --    | --    |
+| `isqa`                              | .NR   | 0     | .NA   |
+| `kabu_edo_export`                   | --    | --    | --    |
+| `kabu_local`                        | --    | --    | --    |
+| `maona_chios`                       | .NR   | .NR   | .NA   |
+| `maona_corsica`                     | .NR   | .NR   | .NA   |
+| `mudaraba`                          | 0     | .NR   | .NA   |
+| `nacion_cofradia`                   | --    | --    | --    |
+| `nakai_fictive_household`           | .NR   | .NR   | .NA   |
+| `natie`                             | --    | --    | --    |
+| `ortoq_equity`                      | --    | --    | --    |
+| `ortoq_loan`                        | --    | --    | --    |
+| `partenrederij`                     | .NR   | .NR   | .NA   |
+| `qirad`                             | 0     | .NR   | .NA   |
+| `shenhui_gu`                        | --    | --    | --    |
+| `societas_maris`                    | 0     | .NR   | .NA   |
+| `voc_1602`                          | 1     | 1     | .NA   |
+| `voc_1612`                          | 1     | 1     | .NA   |
+| `voc_1623`                          | 1     | 1     | .NA   |
+| `waqf_khayri`                       | 1     | 1     | 1     |
 
 **Missingness.** `--` no row entered · `.NR` not recorded in the source · `.IL` illegible · `.NA` inapplicable · `.TI` tied across instances · `0` an observed absence. These are six different epistemic states and are never collapsed.
 
@@ -73,6 +74,7 @@ No mechanism filter (this dataset has no mechanism characteristic). **39 forms �
 - `compania_factoria_sevilla` — Compañía y factoría (Seville partnership with a resident factor-partner in the Indies) · Castilian (Seville; Carrera de Indias) · 1542-1550 (assigned deeds 1542, 1542, 1550)
 - `deed_of_settlement_company` — Deed of settlement company (English unincorporated joint-stock company) · English (common law and equity) · c.1720-1844 (Bubble Act 1720 to the Joint Stock Companies Act 1844); ALL CODED CELLS REST ON 1790-1827 EVIDENCE
 - `fraterna` — Fraterna · Venetian · 12-15c
+- `geniza_partnership_capital_labour` — Geniza partnership, capital-labour variant (one side's capital worked by the other, with or without a smaller stake; Cairo Geniza legal documents) · Jewish communities of Fatimid and Ayyubid Egypt: Fustat, Cairo, Alexandria, Bilbays, Qalyūb and Minyat Ashna. Deeds drawn before Rabbanite Jewish courts and witnesses, in Judaeo-Arabic with Hebrew and Aramaic formulary · 1086-1239 (dated instances: earliest 1774, 1086; latest 5335, 1239). Undated in the surviving text: 2717, 2734, 3168, 5351
 - `geniza_partnership_joint` — Geniza partnership, joint variant (both partners contribute and both work; Cairo Geniza legal documents) · Jewish communities of Fatimid and Ayyubid Egypt: Fustat, Cairo, Alexandria, Bilbays, Qalyūb and Minyat Ashna. Deeds drawn before Rabbanite Jewish courts and witnesses, in Judaeo-Arabic with Hebrew and Aramaic formulary · 1061-1207 (dated instances: earliest 9290, 1061; latest 1103, 1207). Undated in the surviving text: 2601, 2719, 8872
 - `hegu_shengu` — 身股 — body share (labour share, non-inheritable) · Chinese · 18c-20c
 - `hegu_yingu` — 合股 — silver share 銀股 (capital share in a Chinese partnership) · Chinese · 16c-1949

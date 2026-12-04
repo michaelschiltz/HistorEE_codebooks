@@ -1,50 +1,51 @@
 # Scoped view — component `capital-lock-in`
 
-No mechanism filter (this dataset has no mechanism characteristic). **39 forms × 1 characteristics.** This is NOT the full characteristic set: comparative claims run on a declared component set only (`CHARACTER-CODING.md`). At this *n* the matrix is a coverage map, not evidence.
+No mechanism filter (this dataset has no mechanism characteristic). **40 forms × 1 characteristics.** This is NOT the full characteristic set: comparative claims run on a declared component set only (`CHARACTER-CODING.md`). At this *n* the matrix is a coverage map, not evidence.
 
 ## Matrix
 
-| form                            | `CI2` |
-|---------------------------------|-------|
-| `asiento_averia`                | 1     |
-| `avariz_vakfi`                  | 1     |
-| `bazacle_mill`                  | P     |
-| `begijnhof`                     | P     |
-| `bruderschaft_salzburg`         | .NR   |
-| `casa_san_giorgio`              | 1     |
-| `chartered_corporation_england` | 1     |
-| `comanda`                       | .NR   |
-| `comanda_ad_societatem`         | .NR   |
-| `commenda`                      | 1     |
-| `compagnia`                     | .NR   |
-| `compagnie_antwerpen_1582`      | P     |
-| `compagnie_antwerpen_1608`      | P     |
-| `compania_castilla`             | P     |
-| `compania_factoria_sevilla`     | P     |
-| `deed_of_settlement_company`    | 1     |
-| `fraterna`                      | 0     |
-| `geniza_partnership_joint`      | P     |
-| `hegu_shengu`                   | --    |
-| `hegu_yingu`                    | .NR   |
-| `isqa`                          | 0     |
-| `kabu_edo_export`               | --    |
-| `kabu_local`                    | --    |
-| `maona_chios`                   | .NR   |
-| `maona_corsica`                 | .NR   |
-| `mudaraba`                      | 0     |
-| `nacion_cofradia`               | --    |
-| `nakai_fictive_household`       | P     |
-| `natie`                         | --    |
-| `ortoq_equity`                  | --    |
-| `ortoq_loan`                    | --    |
-| `partenrederij`                 | .NR   |
-| `qirad`                         | 1     |
-| `shenhui_gu`                    | --    |
-| `societas_maris`                | 1     |
-| `voc_1602`                      | P     |
-| `voc_1612`                      | 1     |
-| `voc_1623`                      | 1     |
-| `waqf_khayri`                   | 1     |
+| form                                | `CI2` |
+|-------------------------------------|-------|
+| `asiento_averia`                    | 1     |
+| `avariz_vakfi`                      | 1     |
+| `bazacle_mill`                      | P     |
+| `begijnhof`                         | P     |
+| `bruderschaft_salzburg`             | .NR   |
+| `casa_san_giorgio`                  | 1     |
+| `chartered_corporation_england`     | 1     |
+| `comanda`                           | .NR   |
+| `comanda_ad_societatem`             | .NR   |
+| `commenda`                          | 1     |
+| `compagnia`                         | .NR   |
+| `compagnie_antwerpen_1582`          | P     |
+| `compagnie_antwerpen_1608`          | P     |
+| `compania_castilla`                 | P     |
+| `compania_factoria_sevilla`         | P     |
+| `deed_of_settlement_company`        | 1     |
+| `fraterna`                          | 0     |
+| `geniza_partnership_capital_labour` | .TI   |
+| `geniza_partnership_joint`          | P     |
+| `hegu_shengu`                       | --    |
+| `hegu_yingu`                        | .NR   |
+| `isqa`                              | 0     |
+| `kabu_edo_export`                   | --    |
+| `kabu_local`                        | --    |
+| `maona_chios`                       | .NR   |
+| `maona_corsica`                     | .NR   |
+| `mudaraba`                          | 0     |
+| `nacion_cofradia`                   | --    |
+| `nakai_fictive_household`           | P     |
+| `natie`                             | --    |
+| `ortoq_equity`                      | --    |
+| `ortoq_loan`                        | --    |
+| `partenrederij`                     | .NR   |
+| `qirad`                             | 1     |
+| `shenhui_gu`                        | --    |
+| `societas_maris`                    | 1     |
+| `voc_1602`                          | P     |
+| `voc_1612`                          | 1     |
+| `voc_1623`                          | 1     |
+| `waqf_khayri`                       | 1     |
 
 **Missingness.** `--` no row entered · `.NR` not recorded in the source · `.IL` illegible · `.NA` inapplicable · `.TI` tied across instances · `0` an observed absence. These are six different epistemic states and are never collapsed.
 
@@ -71,6 +72,7 @@ No mechanism filter (this dataset has no mechanism characteristic). **39 forms �
 - `compania_factoria_sevilla` — Compañía y factoría (Seville partnership with a resident factor-partner in the Indies) · Castilian (Seville; Carrera de Indias) · 1542-1550 (assigned deeds 1542, 1542, 1550)
 - `deed_of_settlement_company` — Deed of settlement company (English unincorporated joint-stock company) · English (common law and equity) · c.1720-1844 (Bubble Act 1720 to the Joint Stock Companies Act 1844); ALL CODED CELLS REST ON 1790-1827 EVIDENCE
 - `fraterna` — Fraterna · Venetian · 12-15c
+- `geniza_partnership_capital_labour` — Geniza partnership, capital-labour variant (one side's capital worked by the other, with or without a smaller stake; Cairo Geniza legal documents) · Jewish communities of Fatimid and Ayyubid Egypt: Fustat, Cairo, Alexandria, Bilbays, Qalyūb and Minyat Ashna. Deeds drawn before Rabbanite Jewish courts and witnesses, in Judaeo-Arabic with Hebrew and Aramaic formulary · 1086-1239 (dated instances: earliest 1774, 1086; latest 5335, 1239). Undated in the surviving text: 2717, 2734, 3168, 5351
 - `geniza_partnership_joint` — Geniza partnership, joint variant (both partners contribute and both work; Cairo Geniza legal documents) · Jewish communities of Fatimid and Ayyubid Egypt: Fustat, Cairo, Alexandria, Bilbays, Qalyūb and Minyat Ashna. Deeds drawn before Rabbanite Jewish courts and witnesses, in Judaeo-Arabic with Hebrew and Aramaic formulary · 1061-1207 (dated instances: earliest 9290, 1061; latest 1103, 1207). Undated in the surviving text: 2601, 2719, 8872
 - `hegu_shengu` — 身股 — body share (labour share, non-inheritable) · Chinese · 18c-20c
 - `hegu_yingu` — 合股 — silver share 銀股 (capital share in a Chinese partnership) · Chinese · 16c-1949
