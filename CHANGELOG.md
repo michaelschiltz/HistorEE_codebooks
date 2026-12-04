@@ -36,9 +36,45 @@ All notable, dataset-level changes are recorded here. This is the human-readable
 - The `guild_box_brabant` entry (`loss_mitigation_forms` 0.2.2) says "after five forms whose `MC1` could not be set because they pool assets while moving no peril". That overstates a pattern the 2026-08-12 audit took apart (logbook 4): `MC1` was then `.NR` on four forms, for three unlike reasons. Recorded here because the history is not rewritten. Today it is `.NR` on six, four of them for no peril at issue, three of those `same-persons` (logbook 4, 2026-10-21).
 - Zenodo concept DOI in `README.md` and `CITATION.cff` corrected from 10.5281/zenodo.1462909 (the 2018 `even-keel` codebooks record, carried over from the predecessor repository) to 10.5281/zenodo.21341360.
 
+## organizational_forms and loss_mitigation_forms — 2026-12-04
+
+**New form `geniza_partnership_capital_labour`: one side's capital worked by the other, with or without a smaller stake, from twelve Cairo Geniza deeds (1086–1239). Entered after MS's ruling 12 on its boundary with `qirad`, `mudaraba` and `isqa` (`records/RULINGS-geniza-partnership-ruling-12-2026-12-04.md`). 43 rows and two type codes. Two doctrinal rows gain forward pointers and one `isqa` note a dated clarification; no doctrinal cell changes. The first `.TI` cells. No schema or vocabulary-value change, no version bump.**
+
+- **Rows.**
+  - `OF-1050`–`OF-1082` (`geniza_partnership_capital_labour`): 12 substantive, 16 `.NR`, 2 `.NA`, 3 `.TI`.
+  - `LM-0832`–`LM-0841` (`geniza_partnership_capital_labour_alloc`): 8 substantive, 1 `.NA`, 1 `.TI`.
+  - Entered byte-exact from the adjudicated proposals, ids aside. All rest on `primary-transactional` deeds; `source_lang` is `jrb`.
+  - Six cells (`TS3`, `CI2`, `CI5`; `_alloc` `RB3`, `VF1`, `VF2`) are flagged THIN and barred from comparative claims until the 20 held-back documents are coded (ruling 6).
+- **Types.** `geniza_partnership_capital_labour` and `geniza_partnership_capital_labour_alloc`, each declared `same-institution` with the other and with nothing else.
+  - The organizational row's BOUNDARY paragraph is ruling 12.3's text, verbatim, replacing the "deferred to application" placeholder. The works.csv parenthetical reads as the joint row's does.
+  - The `_alloc` row carries a one-line pointer to it.
+- **Ruled (ruling 12).**
+  - **A distinct deed row**, not folded into `isqa`, `qirad` or `mudaraba` (12.1).
+  - **No `cooccurs_with` link to any of them**, in either direction (12.2). The precedent is `compania_castilla` (the law) and `compania_factoria_sevilla` (deeds of the same institution), which carry none.
+  - **What the row records.** All six legible loss clauses put on the working party more of the loss than his share of the capital, outside Islamic law and inside ʿisqa law. The clause does not follow the deed's name. The Jewish-court forum selects on that term, so the row records the courts' clauses, not merchants' preference.
+- **Considered and rejected.**
+  - **Folding the deeds into `isqa`.** `isqa` is a doctrinal row (BT Bava Metzia 104b, 68b–69a; Maimonides as read by Ackerman-Lieberman 2011). This row codes what parties agreed, and their clauses sit inside the space ʿisqa law leaves to pact. Folding would make agreement within that space an identity, and would let deeds count as evidence for a law whose loss cells already rest on the editor of three of the six legible deeds, who reads a fourth with the same figures.
+  - **A `same-institution` link to `isqa`.** It would declare an identity where the evidence shows only that six clauses sit inside the law's space. It is silent on the six deeds whose loss clause is lost, and would convert Ackerman-Lieberman's reading of the deeds as ʿisqa-shaped into a declared relation.
+- **Doctrinal rows: wording only.**
+  - `isqa_alloc` and `qirad_alloc` `key_source`: forward pointers to the new rows (12.4a). `isqa_alloc`'s dispute stays open.
+  - `OF-0066` (`isqa` `CF2`, P, medium) `notes`: a dated clarification that "about half" is the half-loan construction (12.4b). Value, confidence and `source_ref` unchanged; nothing to `recodings.csv`.
+- **`.TI`.** The first four cells: `OF-1059` `TS3`, `OF-1061` `CI1`, `OF-1062` `CI2`, `LM-0840` `VF1`. `frictionless` and `check_dependence.py` both read them as missing.
+- **Found and not repaired.**
+  - **`check_dependence.py`'s group verdict.** It demotes a separation to weak whenever any co-occurring value is a missing token, however many substantive values sit beside it. With the new `.TI`, the `[verification]` group's report goes from "SEPARATED on substantive values" to "separated only via missing tokens". The problem count is unaffected (logbook 1).
+  - **Two cells against `isqa` outside the BOUNDARY's list.** `MG4`, where `isqa`'s `religious` is marked CONTESTABLE in its own note, and `_alloc` `RB3`, which is THIN. Neither is claimed as a separation (logbook 2).
+- **Records.** `records/CORRECTIONS-geniza-partnership-instances-2026-12-04.md` (12.4c) is read with the instance files. Its four facts change no cell; the frozen instance files and the rows stay byte-exact.
+- **Regenerated.** Both `codebook.md` files, and the nine organizational views (`--mechanism all`), each built twice and `cmp`-identical. `loss_mitigation_forms--risk-pooling` (md and tex, `--mechanism pooling`) was rebuilt and is unchanged: the new `_alloc` row is allocation, not pooling.
+- **Logbooks.** 1 (2026-12-04 (ii)), 2 (2026-12-04) and 4 (standing table). The 2026-12-03 sentences that said the capital-labour rows were held are corrected in place, with forward pointers, in logbooks 1, 2 and 4 and in the 2026-12-03 block below.
+- **Version.** Unchanged at 0.14.0 and 0.11.0: rows, type codes and wording, on the 2026-11-19 and 2026-12-01 precedents.
+- **Checks.** All green except `check_counts.py`, whose 317 C8 failures pre-date this pass and are unchanged, failure for failure:
+  - `frictionless` valid on both packages;
+  - `check_dependence.py` on both directories (0 problems);
+  - `check_vocabularies.py`, `check_softwrap.py`, `check_tables.py`, `check_quotations.py --strict`, `check_citations.py` (0 errors) and `check_error_rates.py`;
+  - `build_codebook.py --check`, and `build_views.py --check` on every view with its stated filter.
+
 ## organizational_forms and loss_mitigation_forms — 2026-12-03
 
-**New form `geniza_partnership_joint`: partnership in which both parties contribute and both work, coded blind from eight Cairo Geniza deeds (1061–1207) in the Princeton Geniza Project's digital editions, and adjudicated by MS (`records/RULINGS-geniza-partnership-2026-12-03.md`). 43 rows and two type codes. Its sibling `geniza_partnership_capital_labour` is held for MS's ruling on its boundary with `qirad` and `isqa` (ruling 12). Schema widened: `.TI` and `jrb`. Versions 0.14.0 and 0.11.0.**
+**New form `geniza_partnership_joint`: partnership in which both parties contribute and both work, coded blind from eight Cairo Geniza deeds (1061–1207) in the Princeton Geniza Project's digital editions, and adjudicated by MS (`records/RULINGS-geniza-partnership-2026-12-03.md`). 43 rows and two type codes. Its sibling `geniza_partnership_capital_labour` is held for MS's ruling on its boundary with `qirad` and `isqa` (ruling 12). *(Corrected 2026-12-04: ruled and entered; see the block of 2026-12-04.)* Schema widened: `.TI` and `jrb`. Versions 0.14.0 and 0.11.0.**
 
 - **Rows.**
   - `OF-1017`–`OF-1049` (`geniza_partnership_joint`): 16 substantive, 14 `.NR`, 3 `.NA`.
@@ -47,7 +83,7 @@ All notable, dataset-level changes are recorded here. This is the human-readable
   - Six cells rest on one to three instances, are flagged THIN, and are barred from comparative claims until the 20 held-back documents are coded (ruling 6).
 - **Types.** `geniza_partnership_joint` and `geniza_partnership_joint_alloc`, each declared `same-institution` with the other. The frozen single rows `geniza_partnership` and `_alloc` are superseded and were not entered.
 - **Schema** (`missingValues` and the `source_lang` enum widened, hence the bumps):
-  - `.TI` (tied across instances) enters `missingValues` in both datasets, as ruled on 2026-11-19. It is in the schema ahead of its first cell, which is in the held capital-labour row.
+  - `.TI` (tied across instances) enters `missingValues` in both datasets, as ruled on 2026-11-19. It is in the schema ahead of its first cell, which is in the held capital-labour row. *(Corrected 2026-12-04: the row was entered that day, and the first `.TI` cells are `OF-1059`, `OF-1061`, `OF-1062` and `LM-0840`.)*
   - `jrb` (Judaeo-Arabic) enters `source_lang`.
 - **Vocabulary.**
   - `VF1` gains `stipulated-trust` (ruling 7): a party's own statement made decisive by stipulation, *neʾemanut*. Distinct from `claimant-oath`.
