@@ -98,7 +98,7 @@ All notable, dataset-level changes are recorded here. This is the human-readable
   - `check_counts.py` registers the pass, keyed on `pgpid` (new `id_col` and `id_prefix` options).
   - `check_citations.py` matches a label after a lead-in and treats `PGPID` as a locator (logbook 3).
 - **Found and not repaired** (logbook 4):
-  - **An overwritten record.** `records/RULINGS-geniza-partnership-2026-12-03.md`, the scope and conventions file (S0–S8, C1–C11), was overwritten in place by the adjudication rulings under the same name. The original is recovered to `proposed-of/`, for MS.
+  - **An overwritten record.** `records/RULINGS-geniza-partnership-2026-12-03.md`, the scope and conventions file (S0–S8, C1–C11), was overwritten in place by the adjudication rulings under the same name. The original is recovered to `proposed-of/`, for MS. *(Repaired 2026-12-04: the original is committed as `records/RULINGS-geniza-partnership-2026-12-03-scope-conventions.md`, with `records/CORRECTIONS-geniza-partnership-rulings-overwrite-2026-12-04.md`. The overwrite came from extracting the adjudication zips into `records/`, twice, and v2 also replaced seven files committed from v1. C8 316.)*
   - **317 C8 failures** in `check_counts.py`, from the geniza manifests listing bundle files never tracked.
 - **Version.** 0.13.0 → 0.14.0 and 0.10.0 → 0.11.0. A widened declared constraint is a bump, on the 0.2.0 precedent. The rows and the vocabulary value alone would not have been one.
 - **Checks.** All green except the 317 pre-existing C8 failures:
