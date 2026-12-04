@@ -1,0 +1,7 @@
+# Bundle _blind-shirka-shutafut-2026-12-04 as handed to the coding chat, built by MS with make_blind_bundle.py at base 596986a and hand-redacted by the operator chat shirka-shutafut-operator-2026-12-04 on 2026-12-04. README.md is records/BUNDLE-README-shirka-shutafut-2026-12-04.md and PRIORS-TEMPLATE.md is records/PRIORS-TEMPLATE-shirka-shutafut-2026-12-04.md, byte for byte. The redacted repository and vault copies are not listed: they are derived from the tracked trees at base and their redactions are listed in README.md.
+# uncommitted: ./sources/MABSUT-*.txt | third-party e-text (al-Maktaba al-Shamila), no licence stated; not for deposit
+# uncommitted: ./sources/HILKHOT-*.txt | third-party e-text (Torat Emet via Sefaria), CC-BY-NC, not compatible with the deposit
+09f7a55c275c661a8715cee0065d9b27499e1950ce2c604070c34e88a984f49f  ./PRIORS-TEMPLATE.md
+4aa6930709172f313e1d315be4013301dfa5e72c93a0102c40d1e8f2a089af48  ./README.md
+427775cb24a0b1bd4a6bcc50ec2442f82a31b873f51f0407f39d9fba07ac315c  ./sources/HILKHOT-SHELUHIN-torat-emet.txt
+4c802af6e6b1c17f81d9d747ae4bf75f12a0a52a0876c31654f4a8fafbbbd00f  ./sources/MABSUT-11-sharika-shamela-5423.txt
