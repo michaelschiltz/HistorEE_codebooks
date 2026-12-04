@@ -1,0 +1,14 @@
+{
+  "pgp_commit": "82678cbcd287b94ba0c15e5d237fc52c90c7d0d9",
+  "seed": 20261203,
+  "core": 87,
+  "holdback": 20,
+  "coded": 67,
+  "clerk_reading": 12,
+  "clerk_in_holdback": 4,
+  "coded_with_translation": 51,
+  "coded_with_ackerman_lieberman_edition": 49,
+  "holdback_with_ackerman_lieberman_edition": 16,
+  "holdback_list_sha256": "06625680dd8c553f390ddda75c68b7cf56f4c2462ac0060e17dfdb125e09a182",
+  "core_list_sha256": "83d39d5c94acc1a132238147fda0abb12559c7f62b2f898595d7495b23f936a5"
+}

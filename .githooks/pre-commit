@@ -1,5 +1,19 @@
 #!/bin/sh
-# pre-commit: refuse a commit when a generated file does not match its generator.
+# pre-commit: three guards, each run only when the commit touches what it guards.
+#
+#   1. records/ is append-only (records/README.md). A commit that modifies, deletes or
+#      renames a tracked file in records/ is refused. Added 2026-12-04, after two
+#      adjudication zips extracted by hand replaced eight committed records
+#      (records/CORRECTIONS-geniza-partnership-rulings-overwrite-2026-12-04.md).
+#      records/README.md is documentation and is exempt. A deliberate exception is made
+#      by naming, in the environment, the corrections file that records it, staged as a
+#      new file in the same commit:
+#          RECORDS_REWRITE_CORRECTIONS=records/CORRECTIONS-<...>.md git commit ...
+#   2. The count audit (scripts/check_counts.py) runs when records/ or the script is
+#      staged, so a manifest whose entries cannot be verified is caught before it enters
+#      history, not by CI after the push. The script reads Git's index: what is checked is
+#      what is staged.
+#   3. A generated file must match its generator (below).
 #
 # datasets/*/codebook.md and the undated views/*.md|tex are generated (README, "Three layers";
 # CONTRIBUTING §5). A hand edit to one of them, or a data or schema change committed without
@@ -15,14 +29,53 @@
 
 cd "$(git rev-parse --show-toplevel)" || exit 1
 
-git diff --cached --name-only | grep -qE '^(datasets/|vocabularies/|views/|scripts/build_)' || exit 0
+staged=$(git diff --cached --name-only)
+[ -n "$staged" ] || exit 0
+
+# --- 1. records/ is append-only -------------------------------------------------------
+rewritten=$(git diff --cached --name-status -M --diff-filter=MDR -- records/ |
+  awk -F '\t' '!($1 == "M" && $2 == "records/README.md")')
+if [ -n "$rewritten" ]; then
+  c=${RECORDS_REWRITE_CORRECTIONS:-}
+  if [ -n "$c" ] && case "$c" in records/CORRECTIONS-*) true ;; *) false ;; esac &&
+     git diff --cached --name-only --diff-filter=A -- "$c" | grep -qx "$c"; then
+    echo "pre-commit: records/ rewrite allowed, recorded in $c:" >&2
+    echo "$rewritten" | sed 's/^/  /' >&2
+  else
+    cat >&2 <<'MSG'
+pre-commit: refused. This commit modifies, deletes or renames committed records:
+MSG
+    echo "$rewritten" | sed 's/^/  /' >&2
+    cat >&2 <<'MSG'
+  records/ is append-only: a record is succeeded under a new name, never rewritten
+  (records/README.md). If a file was replaced by extracting a zip, restore it and bring
+  the new files in with scripts/import_bundle.py, which refuses to overwrite.
+  A deliberate exception: stage a new records/CORRECTIONS-*.md saying why, and commit with
+      RECORDS_REWRITE_CORRECTIONS=records/CORRECTIONS-<...>.md git commit ...
+MSG
+    exit 1
+  fi
+fi
 
 PY=$(command -v python3) || {
-  echo "pre-commit: python3 not found; generated-file check skipped (CI will still run it)." >&2
+  echo "pre-commit: python3 not found; count audit and generated-file check skipped (CI will still run them)." >&2
   exit 0
 }
 
 fail=0
+
+# --- 2. the count audit, when the batch record is touched ------------------------------
+if echo "$staged" | grep -qE '^(records/|scripts/check_counts\.py$)'; then
+  if ! out=$("$PY" scripts/check_counts.py 2>&1); then
+    echo "$out" | grep -E '^(FAIL|warning)' | head -20 >&2
+    echo "pre-commit: scripts/check_counts.py fails on what is staged (full output: run it)." >&2
+    fail=1
+  fi
+fi
+
+# --- 3. generated files ----------------------------------------------------------------
+echo "$staged" | grep -qE '^(datasets/|vocabularies/|views/|scripts/build_)' || exit $fail
+
 "$PY" scripts/build_codebook.py --check >/dev/null || fail=1
 
 for f in views/*.md views/*.tex; do
@@ -37,7 +90,7 @@ done
 
 if [ "$fail" -ne 0 ]; then
   cat >&2 <<'MSG'
-pre-commit: a generated file does not match its generator (see above).
+pre-commit: a check failed (see above). If it is a generated file:
   codebook.md and views/ are never edited by hand: edit datapackage.json, data.csv or the
   vocabulary, run scripts/build_codebook.py and/or scripts/build_views.py, and stage the result.
 MSG

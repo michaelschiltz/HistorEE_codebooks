@@ -25,6 +25,19 @@ The contradiction had only two consistent resolutions: stop citing the folder, o
 - **`proposed-retire-joint-stock-cells-…csv`** and its README — the only surviving copy of `OF-0032` and `OF-0033`, deleted from the census on 2026-09-06 under the gaps policy.
 - **`BUNDLE-EXCISIONS-…md`** — what a blind bundle removed and why, which is how a reader judges whether the blind was real.
 
+## Getting files in, and keeping them as they came
+
+**Append-only, enforced at commit (since 2026-12-04).** A committed file here is never modified, deleted or renamed: a correction is a new file (`CORRECTIONS-…`), and a revision is a successor under a new name. The pre-commit hook refuses a commit that changes a tracked file here, apart from this README. A deliberate exception names, in `RECORDS_REWRITE_CORRECTIONS`, the new corrections file staged in the same commit that records it. On 2026-12-03, two adjudication zips extracted by hand replaced eight committed records, among them the scope and conventions of the geniza pass (`CORRECTIONS-geniza-partnership-rulings-overwrite-2026-12-04.md`).
+
+**Bring a session's zip or folder in with `python scripts/import_bundle.py <zip or dir>`, not by extracting it here.** The script copies byte for byte, skips a file already present with the same bytes, and refuses the whole import, writing nothing, if any name exists here with other bytes. A chat that builds a zip gives a revision new names (`-v2`), never the old ones.
+
+**A manifest declares what it lists but the deposit will not hold.** `MANIFEST-*.sha256` files say which bytes a session worked from, and `check_counts.py` C8 checks every entry against the tracked tree. Source PDFs under `./sources/` are excepted as a class. Every other entry that is not committed is declared in the manifest's own header, with a reason, when the manifest is written:
+
+    # uncommitted: <glob> | <reason>          never committed (third-party text, images)
+    # withheld: <glob> | <reason and event>   committed later (a holdback list, at its replication)
+
+`python scripts/write_manifest.py <dir> <MANIFEST-…sha256> --uncommitted 'GLOB | reason' --withheld 'GLOB | reason'` writes the file in that form, and refuses a declaration without a reason or one that matches nothing. A declaration without a reason fails C8 and excepts nothing. `withheld` entries are reported as warnings until committed. Manifests written before 2026-12-04 carry no declarations, so theirs live in `check_counts.py` (`MANIFEST_CLASSES`), with the same reasons.
+
 ## A standing weakness, stated here rather than buried
 
 **An untracked priors file proved nothing.** A filesystem mtime is mutable and carries no commitment; a priors file written after the fact is indistinguishable from one written before. Committing these files gives them a place in the hash chain, which is far stronger — **but only if a priors file is committed *before* the coding commit that it is later scored against.** Tracking the folder does not by itself establish the ordering for anything already here; it makes the ordering establishable from now on. The batch procedure is where that has to be enforced, and this directory is not a substitute for it.

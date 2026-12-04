@@ -30,14 +30,28 @@ tracked record makes checkable, and checks nothing else.
                               in data.csv with the same form and characteristic,
                               and its blind recoding id exists in recodings.csv.
   C8  manifests               every hash in a MANIFEST-*.sha256 is the hash of a
-                              tracked file, under any name, or is excepted below
-                              with its reason. Source PDFs under ./sources/ are
-                              never committed (records/README.md) and are
-                              excepted as a class.
+                              tracked file, under any name, or is excepted with
+                              its reason. Source PDFs under ./sources/ are never
+                              committed (records/README.md) and are excepted as a
+                              class. Any other class is DECLARED, with a reason:
+                              in the manifest's own header, written when the
+                              manifest is (scripts/write_manifest.py), or, for a
+                              manifest committed before declarations existed, in
+                              MANIFEST_CLASSES below. `uncommitted` entries are
+                              excepted; `withheld` entries (to be committed at a
+                              stated event, such as a replication) are excepted
+                              and reported as warnings until then. A declaration
+                              without a reason fails.
   C9  quoted hashes           every sha256 quoted in backticks in records/*.md,
                               logbook/*.md or CHANGELOG.md is the hash of a
-                              tracked file, or of a source PDF that a
-                              MANIFEST-*.sha256 lists under ./sources/.
+                              tracked file, or of a manifest entry excepted
+                              under C8 (a source PDF or a declared class).
+
+"Tracked" means in Git's index, read from .git/index without running Git, so
+that a pre-commit run checks what is staged and a local run agrees with CI. A
+file lying in the tree but not staged does not count. Where there is no index
+(a deposit unpacked from Zenodo) or with --worktree, every file on disk outside
+proposed*/ counts, as before 2026-12-04.
   C10 sample -> instances     where the census marks its sample, every sampled act
                               has an instance and every instance's act is sampled.
 
@@ -47,12 +61,14 @@ is a decision, not a pattern. C6 is what keeps the explicit list honest.
 
 records/ is read, never written (records/README.md).
 
-Usage:  python scripts/check_counts.py
+Usage:  python scripts/check_counts.py [--worktree]
 Exit:   1 if any check fails, else 0.
 """
 import csv
+import fnmatch
 import hashlib
 import re
+import struct
 import sys
 from pathlib import Path
 
@@ -168,6 +184,34 @@ MANIFEST_EXCEPTIONS = {
     ("MANIFEST-commenda-secondary-2026-09-28.sha256", "./PRIORS-commenda-secondary-2026-09-28.md"):
         "bundle-time copy; the committed priors is records/PRIORS-commenda-secondary-2026-09-28.md",
 }
+
+# Classes of manifest entries that are not committed, for manifests written before
+# manifests declared their own (2026-12-04). Records are verbatim, so the declaration
+# lives here: {manifest: [(kind, glob, reason)]}. kind is "uncommitted" or "withheld".
+# Ruled by MS, 2026-12-04 (R2 of the geniza follow-up ruling sheet; logbook 3, 2026-12-04).
+_PGP = ("Princeton Geniza Project digital editions and metadata, CC BY-NC 4.0: outside the "
+        "deposit's CC BY 4.0 grant and outside the public-domain rule of 2026-10-25 (records/README.md)")
+_HOLD = ("withheld until the replication on the 20 held-back documents: the extract script "
+         "regenerates the holdback list from the public PGP commit and seed 20261203")
+MANIFEST_CLASSES = {
+    "MANIFEST-geniza-partnership-bundle-2026-12-03.sha256": [
+        ("uncommitted", "./sources/*",
+         "the bundle's source material: " + _PGP + "; Cambridge Digital Library page images, "
+         "third-party; and the bundle's own image fetch log, kept with the images"),
+    ],
+    "MANIFEST-geniza-partnership-sources-2026-12-03.sha256": [
+        ("uncommitted", "./editions/*", _PGP),
+        ("uncommitted", "./clerk-reading/*", _PGP),
+        ("uncommitted", "./core-coded.csv", _PGP),
+        ("withheld", "HOLDBACK-pgpids.txt", _HOLD),
+        ("withheld", "./build_geniza_extract.py", _HOLD),
+    ],
+}
+
+# A manifest's own declarations: one header line per class, before the entries.
+#   # uncommitted: <glob> | <reason>
+#   # withheld: <glob> | <reason, naming the event at which the files are committed>
+DECL_RE = re.compile(r"#\s*(uncommitted|withheld):\s*(\S+)\s*(?:\|\s*(.*?))?\s*$")
 
 failures = []
 warnings = []
@@ -299,57 +343,134 @@ def check_scope():
     return n
 
 
-def tracked_hashes():
-    out = {}
-    for f in ROOT.rglob("*"):
-        if f.is_file() and ".git" not in f.parts and not any(part.startswith("proposed") for part in f.parts):
-            out.setdefault(hashlib.sha256(f.read_bytes()).hexdigest(), []).append(f)
+def index_entries():
+    """{path: blob sha1} from Git's index, read without running Git (formats 2 and 3).
+
+    None where there is no .git/index (a deposit unpacked from Zenodo) or the index
+    uses format 4, whose compressed paths this reader does not decode."""
+    f = ROOT / ".git" / "index"
+    if not f.is_file():
+        return None
+    d = f.read_bytes()
+    if d[:4] != b"DIRC":
+        return None
+    ver, n = struct.unpack(">II", d[4:12])
+    if ver not in (2, 3):
+        return None
+    pos, out = 12, {}
+    for _ in range(n):
+        start = pos
+        sha = d[pos + 40:pos + 60].hex()
+        flags = struct.unpack(">H", d[pos + 60:pos + 62])[0]
+        pos += 62
+        if ver == 3 and flags & 0x4000:
+            pos += 2
+        end = d.index(b"\0", pos)
+        out[d[pos:end].decode("utf-8")] = sha
+        pos = end + 1
+        while (pos - start) % 8:
+            pos += 1
     return out
+
+
+def blob_sha1(data):
+    return hashlib.sha1(b"blob %d\0" % len(data) + data).hexdigest()
+
+
+def tracked_hashes(worktree=False):
+    """sha256 -> paths, over the tracked files (module docstring, "Tracked")."""
+    out = {}
+    idx = None if worktree else index_entries()
+    if idx is None:
+        for f in ROOT.rglob("*"):
+            if f.is_file() and ".git" not in f.parts and not any(part.startswith("proposed") for part in f.parts):
+                out.setdefault(hashlib.sha256(f.read_bytes()).hexdigest(), []).append(f)
+        return out, "working tree"
+    unstaged = []
+    for path, sha in idx.items():
+        f = ROOT / path
+        if not f.is_file():
+            continue
+        data = f.read_bytes()
+        # Git hashes eol=lf text with CRLF normalised (.gitattributes), so compare both.
+        if sha not in (blob_sha1(data), blob_sha1(data.replace(b"\r\n", b"\n"))):
+            unstaged.append(path)
+        out.setdefault(hashlib.sha256(data).hexdigest(), []).append(f)
+    if unstaged:
+        warnings.append(f"{len(unstaged)} tracked file(s) differ from the index and were hashed as on disk "
+                        f"(stage them, or the check reads a state you are not committing): "
+                        + ", ".join(unstaged[:5]) + (" …" if len(unstaged) > 5 else ""))
+    return out, "Git index"
+
+
+def manifest_entries(report=False):
+    """Yield (manifest name, sha256, entry name, kind, reason) for every manifest entry.
+
+    kind is "pdf", "uncommitted" or "withheld" where the entry is excepted as a class,
+    "pair" where MANIFEST_EXCEPTIONS excepts it singly, else None. A declaration without
+    a reason excepts nothing, and with report=True it fails C8."""
+    for m in sorted(REC.glob("MANIFEST-*.sha256")):
+        classes = list(MANIFEST_CLASSES.get(m.name, []))
+        for line in m.read_text(encoding="utf-8").splitlines():
+            if not line.strip():
+                continue
+            if line.startswith("#"):
+                d = DECL_RE.match(line)
+                if d:
+                    if (d.group(3) or "").strip():
+                        classes.append((d.group(1), d.group(2), d.group(3).strip()))
+                    elif report:
+                        fail("C8", f"{m.name}: declaration '{d.group(1)}: {d.group(2)}' gives no reason "
+                                   "and excepts nothing")
+                continue
+            h, name = line.split(None, 1)
+            name = name.strip()
+            kind, reason = None, ""
+            if name.startswith("./sources/") and name.lower().endswith(".pdf"):
+                kind, reason = "pdf", "source PDF"
+            elif (m.name, name) in MANIFEST_EXCEPTIONS:
+                kind, reason = "pair", MANIFEST_EXCEPTIONS[(m.name, name)]
+            else:
+                for k, g, r in classes:
+                    if fnmatch.fnmatchcase(name, g):
+                        kind, reason = k, r
+                        break
+            yield m.name, h, name, kind, reason
 
 
 def check_manifests(hashes):
-    pdfs = 0
-    for m in sorted(REC.glob("MANIFEST-*.sha256")):
-        for line in m.read_text(encoding="utf-8").splitlines():
-            if not line.strip() or line.startswith("#"):
-                continue
-            h, name = line.split(None, 1)
-            name = name.strip()
-            if h in hashes:
-                continue
-            if name.startswith("./sources/") and name.lower().endswith(".pdf"):
-                pdfs += 1
-                continue
-            if (m.name, name) in MANIFEST_EXCEPTIONS:
-                continue
-            fail("C8", f"{m.name}: {name} ({h[:12]}…) matches no tracked file and is not excepted")
-    return pdfs
+    n = {"pdf": 0, "uncommitted": 0, "withheld": 0}
+    withheld = {}
+    for mname, h, name, kind, reason in manifest_entries(report=True):
+        if h in hashes:
+            continue
+        if kind in n:
+            n[kind] += 1
+            if kind == "withheld":
+                withheld.setdefault((mname, reason), []).append(name)
+            continue
+        if kind == "pair":
+            continue
+        fail("C8", f"{mname}: {name} ({h[:12]}…) matches no tracked file and is not excepted")
+    for (mname, reason), names in sorted(withheld.items()):
+        warnings.append(f"C8 withheld, {mname}: {', '.join(names)} ({reason})")
+    return n
 
 
-def manifest_source_pdfs():
-    """Hashes of source PDFs listed in a MANIFEST-*.sha256 under ./sources/.
+def manifest_excepted_hashes():
+    """Hashes of manifest entries excepted under C8 as a class (source PDFs, declared classes).
 
-    Source PDFs are never committed (records/README.md), so C8 excepts them as a
-    class. C9 takes the same exception for a quoted hash, but only where a
-    manifest records the PDF: a coding note that quotes its source's hash is
-    then checkable against the manifest, not waved through. Added 2026-11-19,
-    when the compania-sevilla coding notes quoted the hash of their source PDF.
-    """
-    out = set()
-    for m in sorted(REC.glob("MANIFEST-*.sha256")):
-        for line in m.read_text(encoding="utf-8").splitlines():
-            if not line.strip() or line.startswith("#"):
-                continue
-            h, name = line.split(None, 1)
-            name = name.strip()
-            if name.startswith("./sources/") and name.lower().endswith(".pdf"):
-                out.add(h)
-    return out
+    C9 takes the same exception for a quoted hash, but only where a manifest records
+    the file: a note that quotes a source's hash is then checkable against the
+    manifest, not waved through. Added 2026-11-19 for source PDFs, when the
+    compania-sevilla coding notes quoted the hash of theirs; widened 2026-12-04 to
+    the declared classes."""
+    return {h for _, h, _, kind, _ in manifest_entries() if kind in ("pdf", "uncommitted", "withheld")}
 
 
 def check_quoted(hashes):
     files = sorted(REC.glob("*.md")) + sorted((ROOT / "logbook").glob("*.md")) + [ROOT / "CHANGELOG.md"]
-    pdfs = manifest_source_pdfs()
+    pdfs = manifest_excepted_hashes()
     n = 0
     for f in files:
         for m in re.finditer(r"sha256[^`\n]{0,40}`([0-9a-f]{64})`", f.read_text(encoding="utf-8")):
@@ -366,8 +487,11 @@ def main():
     check_successors()
     check_registration()
     print(f"blind scope: {check_scope()} cells")
-    hashes = tracked_hashes()
-    print(f"manifests: {check_manifests(hashes)} source PDFs excepted as a class")
+    hashes, mode = tracked_hashes(worktree="--worktree" in sys.argv[1:])
+    print(f"tracked files read from: {mode}")
+    n = check_manifests(hashes)
+    print(f"manifests: {n['pdf']} source PDFs excepted as a class; {n['uncommitted']} entries "
+          f"declared uncommitted; {n['withheld']} withheld (warnings until committed)")
     print(f"quoted hashes: {check_quoted(hashes)} checked")
     for w in warnings:
         print("warning:", w)
