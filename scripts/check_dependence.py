@@ -115,9 +115,15 @@ def report_groups(chars, grid):
         # Separation via a missing token is weaker evidence than separation
         # between two substantive values: .NA says the cell does not apply,
         # which is a fact about scope rather than about the characteristics
-        # varying independently.
-        strong = [s for s in separated
-                  if s[2] not in MISSING and not (set(s[3]) & MISSING)]
+        # varying independently. A separation is strong when a substantive
+        # value of a co-occurs with at least two substantive values of b;
+        # missing tokens beside them do not undo that. Until 2026-12-04 any
+        # missing token among them demoted the separation, so a new .TI cell
+        # flipped [verification] to "weak" with nothing substantive changed
+        # (logbook 3, 2026-12-04 (ii)).
+        def substantive(av, bvs):
+            return av not in MISSING and sum(v not in MISSING for v in bvs) >= 2
+        strong = [s for s in separated if substantive(s[2], s[3])]
         if not separated:
             print(f"    {n_forms} forms - every member determines every other: "
                   f"COLLAPSED to one degree of freedom across the coded set")
@@ -131,7 +137,7 @@ def report_groups(chars, grid):
                 if key in seen:
                     continue
                 seen.add(key)
-                weak = "" if (av not in MISSING and not (set(bvs) & MISSING)) else "   [weak: via .NA]"
+                weak = "" if substantive(av, bvs) else "   [weak: via a missing token]"
                 print(f"      {a}={av} occurs with {b} in {bvs}"
                       f" - {a} does not determine {b}{weak}")
 
