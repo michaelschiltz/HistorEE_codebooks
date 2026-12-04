@@ -6,8 +6,8 @@
 - **Version**: 0.14.0  
 - **License**: CC-BY-4.0  
 - **Contributors**: Michael Schiltz (maintainer)  
-- **Rows**: 1080  
-- **Forms coded**: 40  
+- **Rows**: 1179  
+- **Forms coded**: 43  
 - **`source_ref` only `[verify]`**: 94 rows, 0 of them `articulated`  
 - **Generated**: deterministically from `datapackage.json` (timestamps via Git history)
 
@@ -38,21 +38,21 @@ Absence is coded, never blank. These tokens are treated as missing by the schema
 
 |  # | Field           | Type   | Required | Coded values                                                                                           |   Present |
 |---:|-----------------|--------|:--------:|--------------------------------------------------------------------------------------------------------|----------:|
-|  1 | `record_id`     | string |    ✓     |                                                                                                        | 1080/1080 |
-|  2 | `type_id`       | string |          |                                                                                                        | 1080/1080 |
-|  3 | `char_id`       | string |          |                                                                                                        | 1080/1080 |
-|  4 | `value`         | string |          |                                                                                                        |  719/1080 |
-|  5 | `confidence`    | string |          | `high`, `medium`, `low`                                                                                |  722/1080 |
-|  6 | `articulation`  | string |          | `articulated`, `analyst-imposed`                                                                       |  438/1080 |
-|  7 | `source_ref`    | string |          |                                                                                                        |  963/1080 |
-|  8 | `source_lang`   | string |          | `ja`, `nl`, `de`, `fr`, `en`, `es`, `he`, `arc`, `ar`, `la`, `it`, `tr`, `pl`, `pt`, `zh`, `ca`, `jrb` |  921/1080 |
-|  9 | `coder`         | string |    ✓     |                                                                                                        | 1080/1080 |
-| 10 | `source_read`   | string |          | `full`, `partial`, `none`, `unknown`                                                                   |  982/1080 |
-| 11 | `reviewed_by`   | string |    ✓     |                                                                                                        | 1080/1080 |
-| 12 | `review_status` | string |          | `unreviewed`, `source-checked`, `coding-checked`, `disputed`                                           | 1080/1080 |
-| 13 | `notes`         | string |          |                                                                                                        | 1080/1080 |
-| 14 | `coder_model`   | string |          |                                                                                                        | 1080/1080 |
-| 15 | `coder_effort`  | string |          | `low`, `medium`, `high`, `xhigh`, `max`                                                                | 1080/1080 |
+|  1 | `record_id`     | string |    ✓     |                                                                                                        | 1179/1179 |
+|  2 | `type_id`       | string |          |                                                                                                        | 1179/1179 |
+|  3 | `char_id`       | string |          |                                                                                                        | 1179/1179 |
+|  4 | `value`         | string |          |                                                                                                        |  780/1179 |
+|  5 | `confidence`    | string |          | `high`, `medium`, `low`                                                                                |  783/1179 |
+|  6 | `articulation`  | string |          | `articulated`, `analyst-imposed`                                                                       |  499/1179 |
+|  7 | `source_ref`    | string |          |                                                                                                        | 1050/1179 |
+|  8 | `source_lang`   | string |          | `ja`, `nl`, `de`, `fr`, `en`, `es`, `he`, `arc`, `ar`, `la`, `it`, `tr`, `pl`, `pt`, `zh`, `ca`, `jrb` | 1008/1179 |
+|  9 | `coder`         | string |    ✓     |                                                                                                        | 1179/1179 |
+| 10 | `source_read`   | string |          | `full`, `partial`, `none`, `unknown`                                                                   | 1069/1179 |
+| 11 | `reviewed_by`   | string |    ✓     |                                                                                                        | 1179/1179 |
+| 12 | `review_status` | string |          | `unreviewed`, `source-checked`, `coding-checked`, `disputed`                                           | 1179/1179 |
+| 13 | `notes`         | string |          |                                                                                                        | 1179/1179 |
+| 14 | `coder_model`   | string |          |                                                                                                        | 1179/1179 |
+| 15 | `coder_effort`  | string |          | `low`, `medium`, `high`, `xhigh`, `max`                                                                | 1179/1179 |
 
 ## Variable definitions
 

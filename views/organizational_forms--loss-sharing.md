@@ -1,6 +1,6 @@
 # Scoped view — component `loss-sharing`
 
-No mechanism filter (this dataset has no mechanism characteristic). **40 forms × 2 characteristics.** This is NOT the full characteristic set: comparative claims run on a declared component set only (`CHARACTER-CODING.md`). At this *n* the matrix is a coverage map, not evidence.
+No mechanism filter (this dataset has no mechanism characteristic). **43 forms × 2 characteristics.** This is NOT the full characteristic set: comparative claims run on a declared component set only (`CHARACTER-CODING.md`). At this *n* the matrix is a coverage map, not evidence.
 
 ## Matrix
 
@@ -41,6 +41,9 @@ No mechanism filter (this dataset has no mechanism characteristic). **40 forms �
 | `partenrederij`                     | 0     | 1     |
 | `qirad`                             | 0     | 1     |
 | `shenhui_gu`                        | --    | 1     |
+| `shirka_inan`                       | .NA   | 1     |
+| `shirka_mufawada`                   | .NA   | 1     |
+| `shutafut`                          | .NA   | 1     |
 | `societas_maris`                    | 0     | 1     |
 | `voc_1602`                          | 0     | 1     |
 | `voc_1612`                          | 0     | 1     |
@@ -91,6 +94,9 @@ No mechanism filter (this dataset has no mechanism characteristic). **40 forms �
 - `partenrederij` — Partenrederij / Partenreederei (fractional ship co-ownership) · Low Countries (Holland); the term reder migrated into German · 15c onward; coded on Hollandic law c.1619-1625
 - `qirad` — Qirad · Islamic (Maliki) · 8c-9c (Malik, Sahnun)
 - `shenhui_gu` — 神會股 — share in a corporate deity association · Chinese / Shanyin, Shanxi · mid-19c
+- `shirka_inan` — Shirkat al-ʿinān (شَرِكَةُ الْعَنَانِ): Ḥanafī partnership in property with capital and profit equal or unequal, each partner the other's agent (wakīl) but not his surety · Islamic (Ḥanafī law, as stated by al-Sarakhsī) · as stated in al-Sarakhsī (d. 483/1090), al-Mabsūṭ 11, Kitāb al-sharika, restating the rulings of al-Shaybānī with the views of Abū Ḥanīfa and Abū Yūsuf. The text shows no date of practice and none is claimed
+- `shirka_mufawada` — Shirkat al-mufāwaḍa (شَرِكَةِ الْمُفَاوَضَةِ): Ḥanafī partnership of full equality in capital, profit, disposition and status, each partner agent (wakīl) and surety (kafīl) of the other · Islamic (Ḥanafī law, as stated by al-Sarakhsī) · as stated in al-Sarakhsī (d. 483/1090), al-Mabsūṭ 11, Kitāb al-sharika, restating the rulings of al-Shaybānī with the views of Abū Ḥanīfa and Abū Yūsuf. The text shows no date of practice and none is claimed
+- `shutafut` — Shutafut (הַשֻּׁתָּפוּת): partnership in money or goods formed by acquisition (one purse, lifted together), as Maimonides states it · Jewish (rabbinic law, as codified by Maimonides) · as stated in Maimonides (d. 1204), Mishneh Torah, Hilkhot sheluḥin ve-shutafin. The text shows no date of practice and none is claimed
 - `societas_maris` — Societas maris (the bilateral commenda; Venetian collegantia) · Venetian / Genoese · c.1073-early 13c (Venice); 1154-13c (Genoa)
 - `voc_1602` — VOC (first charter form) · Dutch · 1602-1611
 - `voc_1612` — VOC (permanent capital) · Dutch · 1612-1622
