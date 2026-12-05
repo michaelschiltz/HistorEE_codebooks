@@ -5,5 +5,9 @@
   "files.readonlyInclude": {
     "datasets/*/codebook.md": true,
     "views/**": true
-  }
+  },
+  // Marp for VS Code: the onboarding decks in onboarding/ use this theme ("theme: historee").
+  // The overflow diagnostic flags a slide whose content runs past its padding.
+  "markdown.marp.themes": ["./onboarding/marp/historee.css"],
+  "markdown.marp.diagnostics.slideContentOverflow": true
 }
