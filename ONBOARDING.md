@@ -52,6 +52,7 @@ HistorEE_codebooks/
 ├── views/                        reader-facing matrices, one per declared component — GENERATED
 ├── logbook/                      six running decision logs
 ├── records/                      tracked, verbatim evidence of completed batches
+├── onboarding/                   dated, self-guided walk-throughs of finished batches — never in a bundle
 ├── scripts/                      validators, generators, the blind-bundle builder
 ├── CONTRIBUTING.md               the coding manual
 ├── CHARACTER-CODING.md           when a new characteristic is warranted, and when it is a mistake
@@ -383,7 +384,8 @@ The codebooks' DOI is cited in footnotes of Part 1 and Part 2 of the ERC Synergy
 4. Open three views in `views/` and one completed batch end to end: its `records/NOTES-…` files, its logbook 4 entry and its CHANGELOG block. The 2026-10-07 comanda batch is recent and open; the 2026-09-05 `shielding-witness` batch is the clearest blind one.
 5. Read the vault note *Blind re-coding workflow - operator, coder, application* and logbook 4's standing table of spent-blind slugs.
 6. **Before step 5, decide with the maintainer whether you will be asked to code blind on any material soon.** If so, skip what that material would spend and ask which slugs to avoid. Reading the vault is irreversible.
-7. Code one form from one source in a scratch copy, as a proposal, and have it reviewed.
+7. Work through one of the self-guided walk-throughs in `onboarding/`, unless step 6 rules it out: each states its batch's findings and so spends the blind on the forms it names, which its first lines list. `make_blind_bundle.py` never copies the folder.
+8. Code one form from one source in a scratch copy, as a proposal, and have it reviewed.
 
 ---
 

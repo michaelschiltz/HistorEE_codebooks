@@ -63,6 +63,11 @@ def _floored(rel: Path) -> bool:
         return False
     if parts[0] == ".git" or fnmatch.fnmatch(parts[0], "proposed*"):
         return True
+    # onboarding/ holds self-guided walk-throughs of finished batches. They state
+    # coded values and batch findings by design, so no bundle may carry them;
+    # excluded here rather than left to each operator's --withhold lists.
+    if parts[0] == "onboarding":
+        return True
     if "__pycache__" in parts:
         return True
     return rel.name.endswith(".tar")
@@ -129,7 +134,7 @@ def copy_repo(src: Path, dst: Path):
             review.append(rel.as_posix())
     if floored:
         note(f"  {floored} file(s) excluded by the standing floor "
-             f"(.git, __pycache__, proposed*, *.tar)")
+             f"(.git, __pycache__, proposed*, onboarding/, *.tar)")
     if review:
         note(f"  {len(review)} UNTRACKED file(s) in {src.name} were NOT copied "
              f"-- read this list before handing over the bundle:")
