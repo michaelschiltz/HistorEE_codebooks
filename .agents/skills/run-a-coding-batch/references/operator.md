@@ -56,7 +56,7 @@ Say so early, name the slug that spent it, and re-plan in the open rather than s
 
 ### A holdback is protected by the bundle, not by secrecy
 
-Withholding documents for a replication protects them only from a coder who is not given the means to derive them. The geniza holdback of 2026-12-03 (20 of 87) can be derived without the withheld list. The selection rule, stated in the bundle README, gives the 87 from the PGP's public data, and the committed `INSTANCES-` file names the 67 that were coded. **So a replication bundle carries neither the first pass's instance files nor its bundle README, and the coding chat is not granted `records/`.** Withhold, beside the list itself, any seeded script that regenerates it: that is why `build_geniza_extract.py` is `withheld` in C8. Record in the replication's standing-table row what the coder could have derived, and from what.
+Withholding documents for a replication protects them only from a coder who is not given the means to derive them. A holdback drawn from a public corpus can be derived without the withheld list, as the one drawn on 2026-12-03 can: a selection rule stated in the bundle README regenerates the corpus from the public data, and the committed `INSTANCES-` file names the documents that were coded, so the difference is the holdback. **So a replication bundle carries neither the first pass's instance files nor its bundle README, and the coding chat is not granted `records/`.** Withhold, beside the list itself, any seeded script that regenerates it: that is why the 2026-12-03 pass's extract script is `withheld` in C8. Record in the replication's standing-table row what the coder could have derived, and from what.
 
 ### A structural limit of `--withhold-types`
 

@@ -2,7 +2,7 @@
 name: "run-a-coding-batch"
 description: "Run a HistorEE_codebooks coding batch end to end: set up the blind bundle and the separate coding chat, then apply an approved proposal to the live repo — schema, vocabulary, data, generated files, logbooks, CHANGELOG and commit messages. Use when planning a batch, building a blind bundle, or when the maintainer says to write a proposal into the live tree."
 metadata:
-  version: "2026-12-05.2"
+  version: "2026-12-05.3"
   canonical: "HistorEE_codebooks/.agents/skills/run-a-coding-batch"
 ---
 

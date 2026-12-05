@@ -2,7 +2,7 @@
 name: "code-a-form"
 description: "Code a new institutional form into the HistorEE_codebooks matrix from uploaded literature. Use when adding a form to loss_mitigation_forms or organizational_forms, extracting codings from sources, proposing data.csv rows, or when the user uploads literature about a specific institution (tontine, kō/mujin, confraternity fund, waqf, commenda, etc.) and asks for codings."
 metadata:
-  version: "2026-12-05.2"
+  version: "2026-12-05.3"
   canonical: "HistorEE_codebooks/.agents/skills/code-a-form"
 ---
 
@@ -93,11 +93,11 @@ Code only from the uploaded literature and the vault. If you find yourself writi
 **A term of art from a source in another script is written in that script beside its transliteration, wherever it carries weight.** That means four places:
 
 - **The clause carrying a value**, in `INSTANCE-CHARS-` and in the cell's `notes`, as the edition prints it, with a rendering.
-- **The type row.** The term by which the documents name the arrangement goes in the type row's `name` or `key_source` (*shirka* שרכה, *qirāḍ* קראץ, *shutafut* שותפות).
-- **A proposed vocabulary value.** Any value named after a source term gets the formula as the source writes it, with a locator: `stipulated-trust`, נאמן כשני עדים כשרים, "trusted as two valid witnesses" (PGPID 1774, 2601, 4286).
+- **The type row.** The term by which the documents name the arrangement goes in the type row's `name` or `key_source` (身股 *shengu*, 乾股 *gangu*, 頼母子 *tanomoshi*).
+- **A proposed vocabulary value.** Any value named after a source term gets the formula as the source writes it, with a rendering and a locator (edition and page, or document number), never the transliteration alone.
 - **Answers 3–6.** Any term you raise there.
 
-A transliteration alone cannot be checked against the source, and a definition named after a term the reader cannot find in the documents has nothing to anchor it. **Missed on 2026-12-03:** the geniza pass quoted every clause in Hebrew script at deed level. Yet the new `VF1` value and the type row reached the vocabulary in transliteration only, and two further terms (*mufāwaḍa*, *shutafut*) entered without script.
+A transliteration alone cannot be checked against the source, and a definition named after a term the reader cannot find in the documents has nothing to anchor it. **Missed on 2026-12-03:** a pass quoted every clause in its original script at deed level, yet the new vocabulary value it proposed and its type row reached the vocabulary in transliteration only, and two further terms entered without script.
 
 ### Characteristics with two limbs
 

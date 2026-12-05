@@ -37,6 +37,7 @@ All notable, dataset-level changes are recorded here. This is the human-readable
 
 ### Changed
 
+- The skills `code-a-form` and `run-a-coding-batch` (version `2026-12-05.3`) no longer state values or document lists from the geniza-partnership batch, which they did as worked examples: the `VF1` value with its Hebrew formula and PGPIDs, the deeds' own terms for the arrangement, and the size and derivation of the 2026-12-03 holdback. Every bundle now ships the skills, so the holdback replication's coder would have been given them. The type-row example now uses Chinese and Japanese terms already in the type vocabulary (身股, 乾股, 頼母子); the vocabulary-value and holdback rules are stated without a geniza instance. The rules themselves are unchanged. Ruled by MS on 2026-12-05.
 - Zenodo is the repository of record from 2026-11-16; releases are no longer deposited at FigShare. `README.md`, `ONBOARDING.md`, `CITATION.cff` and the provenance paragraph of every `codebook.md` (through `scripts/build_codebook.py`) now name Zenodo alone. Cite the concept DOI `10.5281/zenodo.21341360`. The FigShare deposit of the releases up to v0.2.0 (`10.6084/m9.figshare.32947250`) remains valid and is named in `README.md`, but is no longer updated.
 
 ### Fixed
