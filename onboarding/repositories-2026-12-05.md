@@ -20,6 +20,8 @@ Work through it alone first (60–75 minutes), then bring your answers to the se
 
 > **Notes.** This deck follows `ONBOARDING.md`, the canonical manual. Where the deck and the repositories' own files disagree, the files win: `CLAUDE.md`, `CONTRIBUTING.md` and `CHARACTER-CODING.md` in the codebooks; `CLAUDE.md` and `tags.md` in the vault. Each "Try it" slide is followed by its answer; the notes under each slide give the manual's section and what the seminar will ask. The Claude Slides deck and the Google Slides copy in the project Drive folder are presentations of the same content.
 
+<!-- Notes. This deck follows ONBOARDING.md, the canonical manual. Where the deck and the repositories' own files disagree, the files win: CLAUDE.md, CONTRIBUTING.md and CHARACTER-CODING.md in the codebooks; CLAUDE.md and tags.md in the vault. Each "Try it" slide is followed by its answer; the notes under each slide give the manual's section and what the seminar will ask. The Claude Slides deck and the Google Slides copy in the project Drive folder are presentations of the same content. -->
+
 ---
 
 <!-- _class: cards3 -->
@@ -36,6 +38,8 @@ Work through it alone first (60–75 minutes), then bring your answers to the se
 
 > **Notes.** The three exercises are slides 8, 13 and 23; the self-check is slide 28. In the seminar, collect everyone's answers before discussing them, so the group can see where readers diverged. One caution before opening the vault: if a newcomer may be asked to code blind soon, settle what to avoid with the maintainer first (`ONBOARDING.md` §10, step 6). Reading the vault cannot be undone.
 
+<!-- Notes. The three exercises are slides 8, 13 and 23; the self-check is slide 28. In the seminar, collect everyone's answers before discussing them, so the group can see where readers diverged. One caution before opening the vault: if a newcomer may be asked to code blind soon, settle what to avoid with the maintainer first (ONBOARDING.md §10, step 6). Reading the vault cannot be undone. -->
+
 ---
 
 <!-- _class: cards2 -->
@@ -50,6 +54,8 @@ Work through it alone first (60–75 minutes), then bring your answers to the se
 #### A coding session turns the vault's sources and arguments into rows. In its blind variant, it hides the vault from the coder, so the coding can contradict an expectation instead of restating it.
 
 > **Notes.** `ONBOARDING.md` §1. The manual calls this double relation, the vault as the coder's evidence and as the coder's contaminant, "the single most important thing" in it. Seminar question: why can't one repository hold both? (Because the blind protocol has to be able to withhold the claims without touching the evidence.) Current note counts live in the vault's generated `graph/stats.md`, not in any manual.
+
+<!-- Notes. ONBOARDING.md §1. The manual calls this double relation, the vault as the coder's evidence and as the coder's contaminant, "the single most important thing" in it. Seminar question: why can't one repository hold both? (Because the blind protocol has to be able to withhold the claims without touching the evidence.) Current note counts live in the vault's generated graph/stats.md, not in any manual. -->
 
 ---
 
@@ -70,6 +76,8 @@ Work through it alone first (60–75 minutes), then bring your answers to the se
 
 > **Notes.** `ONBOARDING.md` §2. Both are citable through Zenodo: the codebooks' concept DOI is 10.5281/zenodo.21341360; the vault's DOI is cited in Part 2 of the application and marked [verify] in the manual. Every push of either repository is anchored in the public research-ledger by a tracked pre-push hook, so the order of priors, codings and adjudications rests on an independent timestamp. Code in both is MIT-licensed.
 
+<!-- Notes. ONBOARDING.md §2. Both are citable through Zenodo: the codebooks' concept DOI is 10.5281/zenodo.21341360; the vault's DOI is cited in Part 2 of the application and marked [verify] in the manual. Every push of either repository is anchored in the public research-ledger by a tracked pre-push hook, so the order of priors, codings and adjudications rests on an independent timestamp. Code in both is MIT-licensed. -->
+
 ---
 
 <!-- _class: cards3 -->
@@ -85,6 +93,8 @@ Work through it alone first (60–75 minutes), then bring your answers to the se
 #### Around them: `vocabularies/`, `views/` (generated), `logbook/`, `records/`, `onboarding/` and `scripts/`.
 
 > **Notes.** `ONBOARDING.md` §3.1–3.2. `EDITING-CSV.md` gives three safe ways to edit `data.csv` in VS Code: plain text, Rainbow CSV, Edit CSV. `.gitignore` refuses `*.xlsx` for the reason on the slide. The views and the codebooks publish counts, so they are checked in CI and by the pre-commit hook. Seminar question: why is the generated file the one that goes stale, not the one you edit?
+
+<!-- Notes. ONBOARDING.md §3.1–3.2. EDITING-CSV.md gives three safe ways to edit data.csv in VS Code: plain text, Rainbow CSV, Edit CSV. .gitignore refuses *.xlsx for the reason on the slide. The views and the codebooks publish counts, so they are checked in CI and by the pre-commit hook. Seminar question: why is the generated file the one that goes stale, not the one you edit? -->
 
 ---
 
@@ -104,6 +114,8 @@ With enough characteristics, any two forms separate. So the sets a comparison ma
 
 > **Notes.** `ONBOARDING.md` §3.4; `CLAUDE.md`, "Claims, not columns". The problem is Watanabe's ugly duckling theorem: discriminating power is free, so "it lets us tell X from Y" never justifies a new characteristic. The sets live in the vocabulary's `component` and `work_package` columns. Each component has its own generated view; read the second line of a view, which states its filter, before trusting it. The counts here are for `organizational_forms`.
 
+<!-- Notes. ONBOARDING.md §3.4; CLAUDE.md, "Claims, not columns". The problem is Watanabe's ugly duckling theorem: discriminating power is free, so "it lets us tell X from Y" never justifies a new characteristic. The sets live in the vocabulary's component and work_package columns. Each component has its own generated view; read the second line of a view, which states its filter, before trusting it. The counts here are for organizational_forms. -->
+
 ---
 
 <!-- _class: cards2 -->
@@ -118,6 +130,8 @@ With enough characteristics, any two forms separate. So the sets a comparison ma
 - **Disagreement is coded, not resolved**<br>A value of "mixed" can hold a scholarly dispute open on purpose.
 
 > **Notes.** `ONBOARDING.md` §3.5 and `CLAUDE.md`, "Missing values". Also in §3.5: two-limb characteristics (one limb present and one structurally absent is `P`; one answered and one unevidenced is `.NR`), and dependence, where `applicability_on` records whether a cell exists and `dependence_group` whether it adds evidence; the two are never merged. `.TI`, a tie across a form's instances, entered the schema on 2026-12-03 and is newer than the manual's §3.5. The next slide tests these four.
+
+<!-- Notes. ONBOARDING.md §3.5 and CLAUDE.md, "Missing values". Also in §3.5: two-limb characteristics (one limb present and one structurally absent is P; one answered and one unevidenced is .NR), and dependence, where applicability_on records whether a cell exists and dependence_group whether it adds evidence; the two are never merged. .TI, a tie across a form's instances, entered the schema on 2026-12-03 and is newer than the manual's §3.5. The next slide tests these four. -->
 
 ---
 
@@ -134,6 +148,8 @@ With enough characteristics, any two forms separate. So the sets a comparison ma
 
 > **Notes.** Give readers five minutes. Each case is a real error from the repository's history, named in `CLAUDE.md` or `ONBOARDING.md` §3.5. Ask them to write the value and one sentence of reason for each.
 
+<!-- Notes. Give readers five minutes. Each case is a real error from the repository's history, named in CLAUDE.md or ONBOARDING.md §3.5. Ask them to write the value and one sentence of reason for each. -->
+
 ---
 
 <!-- _class: ans cards2 -->
@@ -148,6 +164,8 @@ With enough characteristics, any two forms separate. So the sets a comparison ma
 - **D · no: analyst-imposed**<br>Articulated needs the tradition's own idiom. CI forbids it beside a `[verify]` citation.
 
 > **Notes.** The cases behind the answers: A, `bazacle_mill` `AP1` and `asiento_averia` `AP1`, both `.NR` because neither source asks whether a member's private creditors could reach the fund (`CLAUDE.md`). B, `waqf_khayri` `LR4`, corrected from `P` to `0` on exactly this reasoning. C, `CLAUDE.md`, "P means half-present". D, `ONBOARDING.md` §3.5. Seminar question: which of the four would a validator catch, and which only a reader? (Only D is caught by CI, and only when a `[verify]` sits beside it.)
+
+<!-- Notes. The cases behind the answers: A, bazacle_mill AP1 and asiento_averia AP1, both .NR because neither source asks whether a member's private creditors could reach the fund (CLAUDE.md). B, waqf_khayri LR4, corrected from P to 0 on exactly this reasoning. C, CLAUDE.md, "P means half-present". D, ONBOARDING.md §3.5. Seminar question: which of the four would a validator catch, and which only a reader? (Only D is caught by CI, and only when a [verify] sits beside it.) -->
 
 ---
 
@@ -166,6 +184,8 @@ With enough characteristics, any two forms separate. So the sets a comparison ma
 
 > **Notes.** `ONBOARDING.md` §3.7; `records/README.md`. The append-only rule is enforced by `.githooks/pre-commit`: it refuses to modify, delete or rename a tracked file in `records/` unless a `CORRECTIONS` file staged in the same commit is named. It came after adjudication zips, unpacked by hand on 3 December, overwrote eight committed records (CHANGELOG, Unreleased). Logbooks: six running logs, newest entry at the top, corrected by adding a dated entry, never by erasing (§3.8).
 
+<!-- Notes. ONBOARDING.md §3.7; records/README.md. The append-only rule is enforced by .githooks/pre-commit: it refuses to modify, delete or rename a tracked file in records/ unless a CORRECTIONS file staged in the same commit is named. It came after adjudication zips, unpacked by hand on 3 December, overwrote eight committed records (CHANGELOG, Unreleased). Logbooks: six running logs, newest entry at the top, corrected by adding a dated entry, never by erasing (§3.8). -->
+
 ---
 
 <!-- _class: cards2 -->
@@ -181,6 +201,8 @@ With enough characteristics, any two forms separate. So the sets a comparison ma
 
 > **Notes.** `ONBOARDING.md` §4.1–4.4; the vault's `tags.md` is the controlled vocabulary. Hubs are Maps of Content in `mocs/`: project hubs (`MOC - HistorEE`), thematic hubs and regional archive hubs. `scripts/validate_vault.py` checks frontmatter, headings, links and tags; the pre-commit hook (`git config core.hooksPath .githooks`) validates and regenerates `graph/graph.html` and `graph/stats.md`; `scripts/new_note.py` scaffolds a correct note. Boundary test for tags: a claim that digitisation funding conditions what survives into view is an argument, tagged `provenance`, `selection` or `legibility`.
 
+<!-- Notes. ONBOARDING.md §4.1–4.4; the vault's tags.md is the controlled vocabulary. Hubs are Maps of Content in mocs/: project hubs (MOC - HistorEE), thematic hubs and regional archive hubs. scripts/validate_vault.py checks frontmatter, headings, links and tags; the pre-commit hook (git config core.hooksPath .githooks) validates and regenerates graph/graph.html and graph/stats.md; scripts/new_note.py scaffolds a correct note. Boundary test for tags: a claim that digitisation funding conditions what survives into view is an argument, tagged provenance, selection or legibility. -->
+
 ---
 
 <!-- _class: dark center -->
@@ -192,6 +214,8 @@ With enough characteristics, any two forms separate. So the sets a comparison ma
 #### Because titles are theses, a directory listing discloses arguments. It can spend a blind as thoroughly as reading the notes.
 
 > **Notes.** `ONBOARDING.md` §4.5; logbook 4, 2026-08-16. The header of `scripts/make_blind_bundle.py` lists the early leaks this caused: on 2026-08-18, matching `source-session` frontmatter to find quarantined notes returned twelve filenames, and the filenames were the claims. Hence the bundle builder removes material instead of telling the coder what not to read: to avoid a file, the coder has to identify it, and identifying it discloses it.
+
+<!-- Notes. ONBOARDING.md §4.5; logbook 4, 2026-08-16. The header of scripts/make_blind_bundle.py lists the early leaks this caused: on 2026-08-18, matching source-session frontmatter to find quarantined notes returned twelve filenames, and the filenames were the claims. Hence the bundle builder removes material instead of telling the coder what not to read: to avoid a file, the coder has to identify it, and identifying it discloses it. -->
 
 ---
 
@@ -209,6 +233,8 @@ With enough characteristics, any two forms separate. So the sets a comparison ma
 #### Cheapest first. Which one looks cheap and isn't?
 
 > **Notes.** Readers should rank all four before advancing. The previous slide holds the key to the trap.
+
+<!-- Notes. Readers should rank all four before advancing. The previous slide holds the key to the trap. -->
 
 ---
 
@@ -231,6 +257,8 @@ With enough characteristics, any two forms separate. So the sets a comparison ma
 
 > **Notes.** `ONBOARDING.md` §6.4, "The blind economy". Draft the standing-table row in logbook 4 before reconnaissance, as a budget, and reconcile it after; a row that ends higher than budgeted must say what forced it. Record spend per topic, not as a yes or no. A spent blind never un-spends, and deleting a bundle does not un-spend it either. When the blind is already spent, run an open pass with the spend disclosed: that is worth more than bundle theatre.
 
+<!-- Notes. ONBOARDING.md §6.4, "The blind economy". Draft the standing-table row in logbook 4 before reconnaissance, as a budget, and reconcile it after; a row that ends higher than budgeted must say what forced it. Record spend per topic, not as a yes or no. A spent blind never un-spends, and deleting a bundle does not un-spend it either. When the blind is already spent, run an open pass with the spend disclosed: that is worth more than bundle theatre. -->
+
 ---
 
 ###### How they talk
@@ -245,6 +273,8 @@ With enough characteristics, any two forms separate. So the sets a comparison ma
 
 > **Notes.** `ONBOARDING.md` §5. Channel 3 in detail: `make_blind_bundle.py --withhold-sessions` removes every note with those slugs, then scrubs the MOC entries, Foam link-reference definitions and inline wikilinks that pointed at them. The slug is what lets an operator withhold material without reading it. Channel 4, an example: the 2026-10-07 comanda batch added eleven vault notes, edited three MOCs and added 84 rows across both censuses. Channel 5: the reserved terms (genetic, convergence, hazard against risk), the soft-wrap rule and the no-git rule are identical in both repositories.
 
+<!-- Notes. ONBOARDING.md §5. Channel 3 in detail: make_blind_bundle.py ‑‑withhold-sessions removes every note with those slugs, then scrubs the MOC entries, Foam link-reference definitions and inline wikilinks that pointed at them. The slug is what lets an operator withhold material without reading it. Channel 4, an example: the 2026-10-07 comanda batch added eleven vault notes, edited three MOCs and added 84 rows across both censuses. Channel 5: the reserved terms (genetic, convergence, hazard against risk), the soft-wrap rule and the no-git rule are identical in both repositories. -->
+
 ---
 
 <!-- _class: dark center -->
@@ -256,6 +286,8 @@ With enough characteristics, any two forms separate. So the sets a comparison ma
 #### A session that has read the vault cannot un-read it. That is why a blind coding needs a bundle, and why the bundle needs slugs.
 
 > **Notes.** `ONBOARDING.md` §5, last paragraph: the tension sits inside channels 1 and 3. Seminar question: if the vault is the coder's best evidence, what is lost by hiding it? (The coder works from the sources alone, so the coding tests whether the vault's claims survive contact with them. That is the point of a blind batch, and why open batches remain the default.)
+
+<!-- Notes. ONBOARDING.md §5, last paragraph: the tension sits inside channels 1 and 3. Seminar question: if the vault is the coder's best evidence, what is lost by hiding it? (The coder works from the sources alone, so the coding tests whether the vault's claims survive contact with them. That is the point of a blind batch, and why open batches remain the default.) -->
 
 ---
 
@@ -274,6 +306,8 @@ With enough characteristics, any two forms separate. So the sets a comparison ma
 
 > **Notes.** `ONBOARDING.md` §6.1. The maintainer judged the blind re-code of 26 September only moderately informative: it tested the model's interpretation, not the quality of the evidence. The emphasis has since moved toward open sessions on new material and primary-versus-secondary contrasts. Material the project has already discussed is rarely a genuine blind.
 
+<!-- Notes. ONBOARDING.md §6.1. The maintainer judged the blind re-code of 26 September only moderately informative: it tested the model's interpretation, not the quality of the evidence. The emphasis has since moved toward open sessions on new material and primary-versus-secondary contrasts. Material the project has already discussed is rarely a genuine blind. -->
+
 ---
 
 <!-- _class: flow -->
@@ -291,6 +325,8 @@ With enough characteristics, any two forms separate. So the sets a comparison ma
 
 > **Notes.** `ONBOARDING.md` §6.2. The coder treats every hole in the bundle's vault as a hole the scrubber made, never as evidence, and fixes every cell before computing anything about the matrix. The same read-back applies to loaded skills: on 2026-09-07 a worked example in the coding skill was found to contain the answer to a cell under blind coding. Every pass hands back proposed rows with placeholder ids, a coding record, the priors, the prompt, a logbook draft, a commit message and six plain answers (§6.3).
 
+<!-- Notes. ONBOARDING.md §6.2. The coder treats every hole in the bundle's vault as a hole the scrubber made, never as evidence, and fixes every cell before computing anything about the matrix. The same read-back applies to loaded skills: on 2026-09-07 a worked example in the coding skill was found to contain the answer to a cell under blind coding. Every pass hands back proposed rows with placeholder ids, a coding record, the priors, the prompt, a logbook draft, a commit message and six plain answers (§6.3). -->
+
 ---
 
 <!-- _class: cards2 -->
@@ -306,6 +342,8 @@ With enough characteristics, any two forms separate. So the sets a comparison ma
 
 > **Notes.** `ONBOARDING.md` §6.2, "The hinge"; CHANGELOG, Unreleased (`CONTRIBUTING.md` §3, ruling 4 of the shirka-shutafut adjudication, after a priors file was committed late). The maintainer copies the coder's priors to `records/PRIORS-<slug>-<date>.md` and commits it before the coder opens a source. Research-ledger anchoring dates from 23 October 2026. Seminar question: why is a report that the priors were pushed not evidence?
 
+<!-- Notes. ONBOARDING.md §6.2, "The hinge"; CHANGELOG, Unreleased (CONTRIBUTING.md §3, ruling 4 of the shirka-shutafut adjudication, after a priors file was committed late). The maintainer copies the coder's priors to records/PRIORS-‹slug›-‹date›.md and commits it before the coder opens a source. Research-ledger anchoring dates from 23 October 2026. Seminar question: why is a report that the priors were pushed not evidence? -->
+
 ---
 
 ###### Coding sessions
@@ -320,6 +358,8 @@ With enough characteristics, any two forms separate. So the sets a comparison ma
 6. Logbooks, CHANGELOG, commit messages wrapped at 72 characters. Re-run every check.
 
 > **Notes.** `ONBOARDING.md` §6.5. CSVs are written with LF line endings, since Python defaults to CRLF and CI rejects it. Since 4 December, `scripts/import_bundle.py` brings a session's output into `records/` and refuses to overwrite. A re-coding edits nothing in `data.csv`: it goes to `recodings.csv` with adjudication pending, and `data.csv` changes only when the maintainer adjudicates `replaced` (§3.6).
+
+<!-- Notes. ONBOARDING.md §6.5. CSVs are written with LF line endings, since Python defaults to CRLF and CI rejects it. Since 4 December, scripts/import_bundle.py brings a session's output into records/ and refuses to overwrite. A re-coding edits nothing in data.csv: it goes to recodings.csv with adjudication pending, and data.csv changes only when the maintainer adjudicates replaced (§3.6). -->
 
 ---
 
@@ -337,6 +377,8 @@ With enough characteristics, any two forms separate. So the sets a comparison ma
 
 > **Notes.** `ONBOARDING.md` §6.6 and §3.9. An uncoded row with a reasoned refusal is a result too (`confraternita`, `joint_stock`). Some checks pass on the wrong question: `check_dependence.py` pointed at `data.csv` instead of its directory prints a message and exits 0 having checked nothing, and `frictionless` cannot see `allowed_values`, so values are swept against the vocabulary by hand when rows are added.
 
+<!-- Notes. ONBOARDING.md §6.6 and §3.9. An uncoded row with a reasoned refusal is a result too (confraternita, joint_stock). Some checks pass on the wrong question: check_dependence.py pointed at data.csv instead of its directory prints a message and exits 0 having checked nothing, and frictionless cannot see allowed_values, so values are swept against the vocabulary by hand when rows are added. -->
+
 ---
 
 <!-- _class: cards3 -->
@@ -350,6 +392,8 @@ With enough characteristics, any two forms separate. So the sets a comparison ma
 - **A collaborating researcher**<br>Coder, reviewer, operator or source provider. Know which one a session puts you in.
 
 > **Notes.** `ONBOARDING.md` §7. Why no git for assistants: the sandbox leaves `index.lock` files that block the maintainer's client. The four researcher roles: a coder enters codings under their own initials; a reviewer fills `reviewed_by` and `review_status` and proposes adjudications; an operator designs a batch and thereby spends the blind on it; a source provider finds, acquires and makes readable the material, often the most consequential of the four. New contributors work on a branch, open a pull request, and merge after review; schema, data and vocabulary changes need CODEOWNERS approval.
+
+<!-- Notes. ONBOARDING.md §7. Why no git for assistants: the sandbox leaves index.lock files that block the maintainer's client. The four researcher roles: a coder enters codings under their own initials; a reviewer fills reviewed_by and review_status and proposes adjudications; an operator designs a batch and thereby spends the blind on it; a source provider finds, acquires and makes readable the material, often the most consequential of the four. New contributors work on a branch, open a pull request, and merge after review; schema, data and vocabulary changes need CODEOWNERS approval. -->
 
 ---
 
@@ -368,6 +412,8 @@ With enough characteristics, any two forms separate. So the sets a comparison ma
 
 > **Notes.** For each, name the role: maintainer, operator, coder or assistant session, or nobody. One of the six has no right answer except "nobody".
 
+<!-- Notes. For each, name the role: maintainer, operator, coder or assistant session, or nobody. One of the six has no right answer except "nobody". -->
+
 ---
 
 <!-- _class: ans cards3 -->
@@ -385,6 +431,8 @@ With enough characteristics, any two forms separate. So the sets a comparison ma
 
 > **Notes.** `ONBOARDING.md` §6.2, §3.4, §7 and §3.6. D: the maintainer runs git by hand in VS Code, never inside a bundle, and an assistant never runs it at all, not even `git status`; the sandbox leaves `index.lock` files that block the maintainer's client. E: the record is a `claude/<slug>-<date>.md` document in the claude.ai project, which is what gives continuity between assistant sessions.
 
+<!-- Notes. ONBOARDING.md §6.2, §3.4, §7 and §3.6. D: the maintainer runs git by hand in VS Code, never inside a bundle, and an assistant never runs it at all, not even git status; the sandbox leaves index.lock files that block the maintainer's client. E: the record is a claude/‹slug›-‹date›.md document in the claude.ai project, which is what gives continuity between assistant sessions. -->
+
 ---
 
 <!-- _class: cards2 -->
@@ -399,6 +447,8 @@ With enough characteristics, any two forms separate. So the sets a comparison ma
 #### Unpublished or non-commercial material is not committed until its licence is resolved.
 
 > **Notes.** `ONBOARDING.md` §9.1–9.2. A dataset folder may carry its own overriding `LICENSE`, and a vault note may narrow its terms with a `license:` field. Never write a personal cloud-storage path into `source_ref`: it resolves for nobody else. Where things live: GitHub holds the data and the notes; Google Drive the grant application, decision log, bibliography and deliverables register; Zotero the sources (a source must be there to be cited properly); the claude.ai project the session records.
+
+<!-- Notes. ONBOARDING.md §9.1–9.2. A dataset folder may carry its own overriding LICENSE, and a vault note may narrow its terms with a license: field. Never write a personal cloud-storage path into source_ref: it resolves for nobody else. Where things live: GitHub holds the data and the notes; Google Drive the grant application, decision log, bibliography and deliverables register; Zotero the sources (a source must be there to be cited properly); the claude.ai project the session records. -->
 
 ---
 
@@ -416,6 +466,8 @@ With enough characteristics, any two forms separate. So the sets a comparison ma
 8. Code one form from one source in a scratch copy, and have it reviewed.
 
 > **Notes.** `ONBOARDING.md` §10. Hooks: `git config core.hooksPath .githooks` in each repository (the vault also needs `git config merge.ours.driver true`). Step 4: the 2026-10-07 comanda batch is recent and open; the 2026-09-05 `shielding-witness` batch is the clearest blind one. Step 5's vault note is *Blind re-coding workflow - operator, coder, application*. Step 6 is placed before step 5 for a reason: reading the vault is irreversible. Step 7 is new since 5 December; the first walk-through covers the Geniza batch.
+
+<!-- Notes. ONBOARDING.md §10. Hooks: git config core.hooksPath .githooks in each repository (the vault also needs git config merge.ours.driver true). Step 4: the 2026-10-07 comanda batch is recent and open; the 2026-09-05 shielding-witness batch is the clearest blind one. Step 5's vault note is Blind re-coding workflow - operator, coder, application. Step 6 is placed before step 5 for a reason: reading the vault is irreversible. Step 7 is new since 5 December; the first walk-through covers the Geniza batch. -->
 
 ---
 
@@ -439,6 +491,8 @@ With enough characteristics, any two forms separate. So the sets a comparison ma
 
 > **Notes.** `ONBOARDING.md` §11. Reserved terms, shared by both repositories (§4.6): "genetic" only for biological heredity; "convergence" only for strict cladistic convergence, otherwise "parallelism"; "hazard" and "risk" are not interchangeable; institutions are instruments, not populations.
 
+<!-- Notes. ONBOARDING.md §11. Reserved terms, shared by both repositories (§4.6): "genetic" only for biological heredity; "convergence" only for strict cladistic convergence, otherwise "parallelism"; "hazard" and "risk" are not interchangeable; institutions are instruments, not populations. -->
+
 ---
 
 <!-- _class: paper -->
@@ -455,6 +509,8 @@ With enough characteristics, any two forms separate. So the sets a comparison ma
 
 > **Notes, with short answers.** 1: In this vault titles are theses, so a listing discloses arguments (slide 12). 2: A commit that precedes the coding is evidence; a modification time is not (slide 19). 3: It lets an operator withhold notes, and scrub links to them, without reading them (slide 15). 4: With enough characteristics any two forms separate; only a set declared in advance licenses a comparison (slide 6). 5: When the source does not address the question; `0` asserts an observed absence (slides 7–9).
 
+<!-- Notes, with short answers. 1: In this vault titles are theses, so a listing discloses arguments (slide 12). 2: A commit that precedes the coding is evidence; a modification time is not (slide 19). 3: It lets an operator withhold notes, and scrub links to them, without reading them (slide 15). 4: With enough characteristics any two forms separate; only a set declared in advance licenses a comparison (slide 6). 5: When the source does not address the question; 0 asserts an observed absence (slides 7–9). -->
+
 ---
 
 <!-- _class: dark -->
@@ -466,3 +522,5 @@ With enough characteristics, any two forms separate. So the sets a comparison ma
 ##### Source: `ONBOARDING.md` in HistorEE_codebooks, the canonical manual, with `CLAUDE.md`, `CONTRIBUTING.md`, `records/README.md` and `CHANGELOG.md` in the codebooks, and `CLAUDE.md` and `tags.md` in the vault. Where this deck and those files disagree, the files win.
 
 > **Notes.** Open the seminar by collecting the leak suggestions: they are the most useful thing a newcomer can give the project, because they have not yet learned what not to see. The companion walk-through, `onboarding/geniza-batch-2026-12-05.md`, shows the whole procedure run once, end to end.
+
+<!-- Notes. Open the seminar by collecting the leak suggestions: they are the most useful thing a newcomer can give the project, because they have not yet learned what not to see. The companion walk-through, onboarding/geniza-batch-2026-12-05.md, shows the whole procedure run once, end to end. -->
