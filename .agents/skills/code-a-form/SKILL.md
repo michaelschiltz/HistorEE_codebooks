@@ -2,7 +2,7 @@
 name: "code-a-form"
 description: "Code a new institutional form into the HistorEE_codebooks matrix from uploaded literature. Use when adding a form to loss_mitigation_forms or organizational_forms, extracting codings from sources, proposing data.csv rows, or when the user uploads literature about a specific institution (tontine, kō/mujin, confraternity fund, waqf, commenda, etc.) and asks for codings."
 metadata:
-  version: "2026-12-05"
+  version: "2026-12-05.2"
   canonical: "HistorEE_codebooks/.agents/skills/code-a-form"
 ---
 
@@ -68,80 +68,9 @@ A form whose own terms appear twice will not yield twenty cells however long the
 
 **Measure the page offset yourself and record it, even when you were handed one.** Write it as `printed = pdf ± n`. Verify it against pages whose printed numbers are visible (running heads on both rectos and versos), plus structural checks against the table of contents, so that `source_ref` cites the printed page and a reviewer can find it. Taking an offset on trust cannot catch a transcription error in the record you were handed. **Check the edition too.** A copyright page saying "first published in printed format" plus a later © year is an electronic reissue of the original typesetting, and its pagination is the one the literature cites; a reset paperback is not. For a chapter in an edited volume the container is the trap: the book is one PDF, the chapter has its own authorship and pagination, and neither is recoverable from the file.
 
-### A printed primary edition: the layer, the image, and absence
+**A printed primary edition** (a notarial register, a statute book, a collection of deeds in an edition) has its own procedure: the text layer, the page image, and why the layer is never evidence of an absence. Read `references/printed-editions.md` in full before Step 2.
 
-`CONTRIBUTING.md` §3 holds the doctrine; this section is the practice. The evidence comes from two records:
-
-- The comanda pass coded Madurell Marimón & García Sanz 1973 from the text layer on 2026-10-27. A full reading of the page images on 2026-11-03 corrected it in 1,103 fields and 63 form assignments (`records/CORRECTIONS-madurell-translation-2026-11-03.md`).
-- An OCR test the same day (`records/OCR-TEST-madurell-venetian-2026-11-03.md`) measured the layers against image transcriptions.
-
-**The text layer is evidence that a clause is present, never that it is absent.** A clause the layer shows is there. A clause the layer does not show may have been:
-
-- dropped with a line tail;
-- lost in a whole block (on one Madurell page the layer drops 40 words, which are doc 110's risk clause);
-- split off with a table;
-- scrambled into garbage;
-- cut by the scribe's own abbreviation.
-
-Every coded absence resting on the edition is therefore checked against the page image before the deliverable is frozen. That covers every `.NR`, every "not stated", and every assignment to a neither row for want of a clause.
-
-**Know what made the layer, and do not mistake a correlated check for an independent one.** Run `pdfinfo` first. The layers in this repository's editions were made by OCRmyPDF with Tesseract. `pdftotext` and Zotero's rendering read the same layer, so comparing them checks layout only. A fresh Tesseract run is a second opinion from the same school: on a Venetian page the layer and a best-model re-run shared 23 wrong words of 362. Use disagreement between two runs to send a line to the image. Never use agreement to clear one.
-
-**Measure the layer before you code**, unless the operator's brief already has. Read about ten pages against their images, or against an existing image-based transcription, and count errors by class:
-
-- numerals;
-- characters;
-- structure (dropped blocks, line tails, table splits, scrambled prose);
-- headings.
-
-On Madurell the layer scored 92–97 % word recall on three test pages, with every number word present, and 81.6 % on the page with the dropped block. On the 150 ppi Venetian scan it scored 89 %.
-
-**Before blaming the OCR for a wrong field, check the text the field was filled from.** On 2026-10-27, 56 of 115 comanda amounts were recorded wrong (doc 204 read 1 lb for 851 lb). The full amount stood in the coder's own source text in 54 of them: a field extraction had kept only the number word next to the unit. A verbatim field filled by script (amount, date, party, destination) is as likely an extraction error as a recognition error. Check every script-filled field against its source text by script before the deliverable is frozen, and say in the notes how many were checked.
-
-**Code from the layer, then read the image for exactly these:**
-
-- every quotation that carries a cell value;
-- every coded absence;
-- every numeral, date and name field the record keeps verbatim;
-- every page the layer shows as garbled.
-
-Say in the coding notes which of them were checked, and on which pages.
-
-**Narrow the image work by script.** Flag:
-
-- amounts that begin with a unit word or carry too few number words;
-- line-end hyphens;
-- years outside the edition's range;
-- known OCR forms (*ete*, *hee*, *huie*, *hine*, *hoe*, *el* for *et*, *l* for *t*), never trusting an `ocr_flag` of "none".
-
-Where a re-OCR is worth running, use the `Latin` script model from `tessdata_best` (the maintainer keeps the best models in `~/tessdata_best`; Homebrew's `tesseract-lang` is the fast set) on a 300–400 dpi rendering, with `--oem 1 --psm 6`. It read both editions best: 96.7–98.4 % on Madurell, and 94.8 % against the layer's 89 % on the Venetian page. From Madurell's counts the targeted image checks come to roughly a fifth to a third of the pages, as an estimate, not a timing. They read the coder's own source and spend no blind.
-
-**Settle the reading conventions before the first row, on a full series.** How an abbreviated clause ("Et ad risicum etc."), an incorporating "simile" entry, a salvage clause or an errand is assigned decides more than any OCR or extraction error. In Madurell the corrected convention decided 60 of the 202 comanda acts, and the OCR and extraction errors decided none.
-
-Read at least one notary's (or one scribe's, one register's) series in full first. Check whether the written-out clauses agree, and put the convention to the maintainer as a ruling before coding. A convention settled while coding is a reading of the scribe's pen, not of the contract.
-
-**Never take parties or roles from an editor's regest or heading.** Headings are editorial. Madurell's reverse investor and agent in docs 226 and 252, and the 2026-10-27 coding followed one of them. Take roles from the operative words of the act (who confesses receipt, whose risk, whose comanda).
-
-### When the file is not in Zotero
-
-Digital copies, **books especially**, are often kept loose in a cloud folder rather than attached to an item. That is workable but it is the weaker arrangement, and not merely for convenience:
-
-- `source_ref` has to carry journal, volume, printed pages and a resolvable identifier, and a filename carries none of them. This repo requires citations to be verified before entry.
-- Author-and-term search is how a source gets found at all. A loose file is findable only if someone remembers it exists.
-- Edited volumes cannot record a chapter's own authorship or page range without an item for the chapter.
-- The container warning and the measured page offset have nowhere to live.
-
-**Preferred, and it is cheap:** create the Zotero item for its *metadata*, then attach the file as a **linked file** (Attach → *Attach Link to File…*) rather than a stored copy, so nothing is duplicated or synced. If even that is a nuisance, create the item and put the cloud path in `Extra`. For an edited volume, create the chapter as a `bookSection` with its own page range, and put the container warning and offset in `Extra`.
-
-**If instead you are simply told where the file is**, that works, but say back what you need and record the weaker provenance:
-
-1. author, year, and the exact filename;
-2. the printed page range being cited;
-3. read the folder only after the maintainer has granted it, and do not go looking.
-
-Then log in `logbook/5` that the source was located outside Zotero, and treat its citation as **unverified** until the metadata is confirmed, exactly as with a `[verify]` reference. Never write a cloud path into `source_ref`: it will not resolve for anyone but the maintainer, and the dataset is published CC-BY.
-
-**Before counting two sources as agreeing, check whether the later cites the earlier.** Different authors, provinces and archives can still be one claim and its copy. Check the shared upstream too: two rows resting on the same borrowed category are not two witnesses to it. Check the author as well: **one scholar's two works are one witness**, however far apart their titles look. Measure it rather than assuming. A name-count across the full text settles it, and so does reading the two contexts where a surname turns out to be a different person.
+**A file that is not in Zotero**, such as a loose PDF in a cloud folder, is the weaker arrangement and has rules of its own. Read `references/sources-outside-zotero.md` before you use one.
 
 ## Step 2 — Read the sources, then code
 
@@ -241,12 +170,7 @@ Flag in particular:
 
 ### (d) The deed-level record, when you read documents
 
-If the batch reads primary documents in full (an edition, an appendix of deeds, a register), the rows are not the whole deliverable. Write two more files, and code the cells from them, not the other way round:
-
-- `INSTANCES-<slug>-<date>.csv`: one row per document read, **assigned to the form or not**, with its locator (edition number, printed page, archival reference), date, notary or scribe, the editor's rubric, parties and roles, the assignment and the reason for it. A rejected document is a result: it shows where the scope line runs.
-- `INSTANCE-CHARS-<slug>-<date>.csv`, columns `instance_id,char_id,state,quote,locator,notes`: one row per instance and characteristic the document answers. `state` is a value from the characteristic's `allowed_values`; `quote` is the clause that carries it, checked against the page image; `locator` is document and page. A characteristic the document is silent on needs no row.
-
-**Then derive each form-level cell from the instance files and say how.** Give the count in `notes` ("2 of 3: docs 3, 9 = 0; doc 8 = P"), take the modal state under ruling 2 of 2026-10-07, and where the instances tie, test the split before coding `.TI` (`CONTRIBUTING.md` §4). Report under answer 4 or 5 anything visible only at deed level, such as two characteristics that do not move together across the documents: `check_dependence.py` cannot see it. Why: what goes beyond a study that reads the deeds for the type lives at this level, and a row compresses it (`CONTRIBUTING.md` §3, adopted by MS on 2026-11-19 after the Seville batch, whose instance file carried clause fields but no per-characteristic states).
+When you read primary documents in full, read `references/deed-level-record.md` and deliver the record it describes.
 
 ## Step 4 — Verify without touching the repo
 

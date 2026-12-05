@@ -388,7 +388,7 @@ With enough characteristics, any two forms separate. So the sets a comparison ma
 ## Who does what
 
 - **The maintainer, always**<br>Every git operation; granting folders; lifting the `data.csv` prohibition; theory calls; adjudicating re-codings.
-- **Assistant sessions**<br>Read granted folders, run scripts, draft rows, notes, logbooks and commit messages. Never git. End with a session record in the claude.ai project.
+- **Assistant sessions**<br>Read granted folders, run scripts, draft rows, notes, logbooks and commit messages. Never git. End with a session record in the vault.
 - **A collaborating researcher**<br>Coder, reviewer, operator or source provider. Know which one a session puts you in.
 
 > **Notes.** `ONBOARDING.md` §7. Why no git for assistants: the sandbox leaves `index.lock` files that block the maintainer's client. The four researcher roles: a coder enters codings under their own initials; a reviewer fills `reviewed_by` and `review_status` and proposes adjudications; an operator designs a batch and thereby spends the blind on it; a source provider finds, acquires and makes readable the material, often the most consequential of the four. New contributors work on a branch, open a pull request, and merge after review; schema, data and vocabulary changes need CODEOWNERS approval.
@@ -407,7 +407,7 @@ With enough characteristics, any two forms separate. So the sets a comparison ma
 - **B**<br>Write the blind coder's prompt.
 - **C**<br>Move a characteristic from `none` into WP1.
 - **D**<br>Run `git status` inside a bundle to check its state.
-- **E**<br>Write the session record into the claude.ai project.
+- **E**<br>Write the session record into the vault.
 - **F**<br>Decide that a re-coding replaces the value in `data.csv`.
 
 > **Notes.** For each, name the role: maintainer, operator, coder or assistant session, or nobody. One of the six has no right answer except "nobody".
@@ -429,9 +429,9 @@ With enough characteristics, any two forms separate. So the sets a comparison ma
 - **E · assistant**<br>At the end of every session; the next one reads it.
 - **F · maintainer**<br>Adjudicating the re-coding as `replaced`.
 
-> **Notes.** `ONBOARDING.md` §6.2, §3.4, §7 and §3.6. D: the maintainer runs git by hand in VS Code, never inside a bundle, and an assistant never runs it at all, not even `git status`; the sandbox leaves `index.lock` files that block the maintainer's client. E: the record is a `claude/<slug>-<date>.md` document in the claude.ai project, which is what gives continuity between assistant sessions.
+> **Notes.** `ONBOARDING.md` §6.2, §3.4, §7 and §3.6. D: the maintainer runs git by hand in VS Code, never inside a bundle, and an assistant never runs it at all, not even `git status`; the sandbox leaves `index.lock` files that block the maintainer's client. E: the record is a report note in the vault, in every environment; the maintainer's claude.ai sessions also write it to the claude.ai project as `claude/<slug>-<date>.md`, which is what gives his next session continuity.
 
-<!-- Notes. ONBOARDING.md §6.2, §3.4, §7 and §3.6. D: the maintainer runs git by hand in VS Code, never inside a bundle, and an assistant never runs it at all, not even git status; the sandbox leaves index.lock files that block the maintainer's client. E: the record is a claude/‹slug›-‹date›.md document in the claude.ai project, which is what gives continuity between assistant sessions. -->
+<!-- Notes. ONBOARDING.md §6.2, §3.4, §7 and §3.6. D: the maintainer runs git by hand in VS Code, never inside a bundle, and an assistant never runs it at all, not even git status; the sandbox leaves index.lock files that block the maintainer's client. E: the record is a report note in the vault, in every environment; the maintainer's claude.ai sessions also write it to the claude.ai project as claude/‹slug›-‹date›.md, which is what gives his next session continuity. -->
 
 ---
 
@@ -446,9 +446,9 @@ With enough characteristics, any two forms separate. So the sets a comparison ma
 
 #### Unpublished or non-commercial material is not committed until its licence is resolved.
 
-> **Notes.** `ONBOARDING.md` §9.1–9.2. A dataset folder may carry its own overriding `LICENSE`, and a vault note may narrow its terms with a `license:` field. Never write a personal cloud-storage path into `source_ref`: it resolves for nobody else. Where things live: GitHub holds the data and the notes; Google Drive the grant application, decision log, bibliography and deliverables register; Zotero the sources (a source must be there to be cited properly); the claude.ai project the session records.
+> **Notes.** `ONBOARDING.md` §9.1–9.2. A dataset folder may carry its own overriding `LICENSE`, and a vault note may narrow its terms with a `license:` field. Never write a personal cloud-storage path into `source_ref`: it resolves for nobody else. Where things live: GitHub holds the data and the notes; Google Drive the grant application, decision log, bibliography and deliverables register; Zotero the sources (a source must be there to be cited properly); the vault's report notes the session records (and the claude.ai project, for the maintainer's own Claude sessions).
 
-<!-- Notes. ONBOARDING.md §9.1–9.2. A dataset folder may carry its own overriding LICENSE, and a vault note may narrow its terms with a license: field. Never write a personal cloud-storage path into source_ref: it resolves for nobody else. Where things live: GitHub holds the data and the notes; Google Drive the grant application, decision log, bibliography and deliverables register; Zotero the sources (a source must be there to be cited properly); the claude.ai project the session records. -->
+<!-- Notes. ONBOARDING.md §9.1–9.2. A dataset folder may carry its own overriding LICENSE, and a vault note may narrow its terms with a license: field. Never write a personal cloud-storage path into source_ref: it resolves for nobody else. Where things live: GitHub holds the data and the notes; Google Drive the grant application, decision log, bibliography and deliverables register; Zotero the sources (a source must be there to be cited properly); the vault's report notes the session records (and the claude.ai project, for the maintainer's own Claude sessions). -->
 
 ---
 
@@ -457,7 +457,7 @@ With enough characteristics, any two forms separate. So the sets a comparison ma
 ## Eight steps, in this order
 
 1. Clone both repositories into `~/GitHub/`, enable the tracked hooks, install `frictionless`, and run every check green.
-2. Read the codebooks' README, CONTRIBUTING, CHARACTER-CODING, CLAUDE, EDITING-CSV and `records/README`; the vault's readme, CLAUDE, tags and glossary.
+2. Read the codebooks' README, CONTRIBUTING, CHARACTER-CODING, AGENTS, EDITING-CSV and `records/README`; the vault's readme, AGENTS, tags and glossary.
 3. Read both characteristic vocabularies in full, definitions included.
 4. Open three views and one finished batch end to end.
 5. Read the vault note on the blind workflow and logbook 4's standing table.
@@ -465,9 +465,9 @@ With enough characteristics, any two forms separate. So the sets a comparison ma
 7. Work through a walk-through in `onboarding/`, unless step 6 rules it out.
 8. Code one form from one source in a scratch copy, and have it reviewed.
 
-> **Notes.** `ONBOARDING.md` §10. Hooks: `git config core.hooksPath .githooks` in each repository (the vault also needs `git config merge.ours.driver true`). Step 4: the 2026-10-07 comanda batch is recent and open; the 2026-09-05 `shielding-witness` batch is the clearest blind one. Step 5's vault note is *Blind re-coding workflow - operator, coder, application*. Step 6 is placed before step 5 for a reason: reading the vault is irreversible. Step 7 is new since 5 December; the first walk-through covers the Geniza batch.
+> **Notes.** `ONBOARDING.md` §10. Hooks: `git config core.hooksPath .githooks` in each repository (the vault also needs `git config merge.ours.driver true`). Step 2: then the three skills in `.agents/skills/` (`ONBOARDING.md` §8.3). Step 4: the 2026-10-07 comanda batch is recent and open; the 2026-09-05 `shielding-witness` batch is the clearest blind one. Step 5's vault note is *Blind re-coding workflow - operator, coder, application*. Step 6 is placed before step 5 for a reason: reading the vault is irreversible. Step 7 is new since 5 December; the first walk-through covers the Geniza batch.
 
-<!-- Notes. ONBOARDING.md §10. Hooks: git config core.hooksPath .githooks in each repository (the vault also needs git config merge.ours.driver true). Step 4: the 2026-10-07 comanda batch is recent and open; the 2026-09-05 shielding-witness batch is the clearest blind one. Step 5's vault note is Blind re-coding workflow - operator, coder, application. Step 6 is placed before step 5 for a reason: reading the vault is irreversible. Step 7 is new since 5 December; the first walk-through covers the Geniza batch. -->
+<!-- Notes. ONBOARDING.md §10. Hooks: git config core.hooksPath .githooks in each repository (the vault also needs git config merge.ours.driver true). Step 2: then the three skills in .agents/skills/ (ONBOARDING.md §8.3). Step 4: the 2026-10-07 comanda batch is recent and open; the 2026-09-05 shielding-witness batch is the clearest blind one. Step 5's vault note is Blind re-coding workflow - operator, coder, application. Step 6 is placed before step 5 for a reason: reading the vault is irreversible. Step 7 is new since 5 December; the first walk-through covers the Geniza batch. -->
 
 ---
 
