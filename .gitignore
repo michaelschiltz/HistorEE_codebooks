@@ -42,3 +42,8 @@ _transfer*.tar
 *.out
 *.fls
 *.fdb_latexmk
+
+# Images shown in the onboarding decks under a concession rather than an open licence:
+# kept on the presenter's machine, never published. ASGe (Archivio di Stato di Genova),
+# su concessione del Ministero della Cultura.
+onboarding/marp/img/ee2027/genoa-scriba-c60v.jpg

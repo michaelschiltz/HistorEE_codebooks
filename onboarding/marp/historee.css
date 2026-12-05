@@ -13,7 +13,7 @@
  *   ##### source line       small grey text
  *   > **Notes.** ...        facilitator notes: shown on GitHub, hidden on the slide
  *   - **Card title**<br>text    a list becomes cards on a slide with class cards2, cards3 or flow
- * Slide classes (<!-- _class: ... -->): dark, paper, ans, center, cards2, cards3, cards4, flow, nums, ghost2.
+ * Slide classes (<!-- _class: ... -->): dark, paper, ans, center, cards2, cards3, cards4, flow, nums, ghost2, split, thanks.
  */
 
 section {
@@ -128,3 +128,20 @@ section.cards4 li > strong:first-child + br { display: none; }
 a { color: #9A4A2A; text-decoration: underline; }
 h1 a, h2 a { color: inherit; }
 section.dark a { color: #E0A07F; }
+
+/* Image slides: text column on the left, picture on the right (![bg right:52% contain](...)) */
+section.split h2 {
+  font-size: 30px;
+  line-height: 1.2;
+  padding-bottom: 22px;
+  margin-bottom: 22px;
+  background: linear-gradient(#9A4A2A, #9A4A2A) left bottom / 180px 3px no-repeat;
+}
+section.split p { font-size: 17px; line-height: 1.45; }
+section.split h5 { font-size: 15px; margin-top: 10px; }
+
+/* Closing slide: a short rule above the title */
+section.thanks h2 {
+  padding-top: 26px;
+  background: linear-gradient(#E0A07F, #E0A07F) left top / 90px 3px no-repeat;
+}
