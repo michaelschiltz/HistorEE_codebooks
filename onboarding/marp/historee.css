@@ -13,7 +13,7 @@
  *   ##### source line       small grey text
  *   > **Notes.** ...        facilitator notes: shown on GitHub, hidden on the slide
  *   - **Card title**<br>text    a list becomes cards on a slide with class cards2, cards3 or flow
- * Slide classes (<!-- _class: ... -->): dark, paper, ans, center, cards2, cards3, flow, nums, ghost2.
+ * Slide classes (<!-- _class: ... -->): dark, paper, ans, center, cards2, cards3, cards4, flow, nums, ghost2.
  */
 
 section {
@@ -117,3 +117,14 @@ section.flow li:not(:last-child)::after {
 /* Page numbers */
 section::after { font-size: 14px; color: #5E6266; font-family: Georgia, serif; right: 36px; bottom: 28px; padding: 0; }
 section.dark::after { color: #AEB6BD; }
+
+/* Four cards in a row, no arrows */
+section.cards4 ul { display: grid; grid-template-columns: 1fr 1fr 1fr 1fr; list-style: none; padding: 0; gap: 24px; align-items: stretch; }
+section.cards4 li { margin: 0; background: #ECE4D3; border-top: 4px solid #9A4A2A; padding: 22px 24px; color: #4A4F55; font-size: 20px; }
+section.cards4 li > strong:first-child { display: block; margin-bottom: 8px; }
+section.cards4 li > strong:first-child + br { display: none; }
+
+/* Links */
+a { color: #9A4A2A; text-decoration: underline; }
+h1 a, h2 a { color: inherit; }
+section.dark a { color: #E0A07F; }
