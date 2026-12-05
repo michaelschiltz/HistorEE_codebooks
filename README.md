@@ -29,19 +29,27 @@ HistorEE_codebooks/
 ├── scripts/check_vocabularies.py   allowed_values, cross-references, ragged rows, enum agreement
 ├── scripts/check_dependence.py     applicability_on and dependence_group — constraints a Table Schema cannot express
 ├── scripts/make_blind_bundle.py    builds a working copy with withheld material physically absent
+├── scripts/package_skills.sh  packages each skill in .agents/skills/ as a .skill archive for installing elsewhere
+├── .agents/skills/<name>/     the procedures as agent skills (open Agent Skills format) — see AGENTS.md
+├── .claude/skills/            symlinks into .agents/skills/, so that Claude Code finds the same files
 ├── .github/workflows/validate.yml  CI: vocabularies, dependence columns, schema, codebooks, views
 ├── .github/CODEOWNERS         enforces review on schema/data/vocabulary changes to protected main
 ├── .githooks/                 pre-commit: generated files current · pre-push: research-ledger (git config core.hooksPath .githooks)
 ├── .vscode/settings.json      opens codebook.md and views/ read-only in VS Code
 ├── CONTRIBUTING.md            the coding manual — read before touching data
 ├── CHARACTER-CODING.md        when a new characteristic is warranted, and when it is a mistake
-├── CLAUDE.md                  rules governing assistant sessions in this repository
+├── AGENTS.md                  rules governing any agent working in this repository, and the list of skills
+├── CLAUDE.md                  one-line pointer to AGENTS.md, for Claude Code
 ├── EDITING-CSV.md             how to hand-edit data.csv in VS Code without breaking it
 ├── ONBOARDING.md              manual for researchers joining the project: both repos, coding sessions, skills
 ├── CITATION.cff               makes the repo citable ("Cite this repository")
 ├── CHANGELOG.md               human-readable record of dataset-level changes
 └── LICENSE / LICENSE-DATA.md  dual licence: code vs. data (see below)
 ```
+
+## Working with AI agents
+
+The rules for any agent working here, of whatever make, are in [`AGENTS.md`](AGENTS.md), the cross-tool convention most coding agents read on their own; `CLAUDE.md` is a pointer to it for Claude Code. The longer procedures (coding a form, running a batch) are **skills** in [`.agents/skills/`](.agents/skills), one `SKILL.md` per procedure, written once for every agent: a second model is a second rater only if it followed the same text. Each skill's `references/env-<environment>.md` maps its steps onto one environment's tools (claude.ai and Claude Code so far). `ONBOARDING.md` §8.3 explains how to use them from other agents.
 
 ## Three layers, one source of truth
 
@@ -63,7 +71,7 @@ This repository uses a **dual licence**, because code and data are different thi
 
 - **Code** (`scripts/`, workflows) — MIT. See [`LICENSE`](LICENSE).
 - **Data, codebooks and generated views** (`datasets/`, `vocabularies/`, `logbook/`, `views/`) — **Creative Commons Attribution 4.0 (CC-BY-4.0)**. See [`LICENSE-DATA.md`](LICENSE-DATA.md). `views/` is generated from `datasets/` and carries the same licence as its source.
-- **Documentation at the repository root** (`README.md`, `CONTRIBUTING.md`, `CHARACTER-CODING.md`, `CLAUDE.md`, `EDITING-CSV.md`, `ONBOARDING.md`, `CHANGELOG.md`) — **CC-BY-4.0**, with the data. It is prose about method, not software, and the MIT clause above is deliberately confined to `scripts/` and the workflows.
+- **Documentation at the repository root** (`README.md`, `CONTRIBUTING.md`, `CHARACTER-CODING.md`, `AGENTS.md`, `CLAUDE.md`, `EDITING-CSV.md`, `ONBOARDING.md`, `CHANGELOG.md`) and the skills in `.agents/skills/` — **CC-BY-4.0**, with the data. It is prose about method, not software, and the MIT clause above is deliberately confined to `scripts/` and the workflows.
 
 If a source archive imposes non-commercial or redistribution restrictions on transcribed material, that dataset's folder carries its own `LICENSE` overriding this default, and the restriction is noted in its codebook. Resolve licence questions **before** publishing a dataset, never after.
 

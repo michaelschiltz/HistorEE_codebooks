@@ -53,9 +53,9 @@ Work through it alone first (60–75 minutes), then bring your answers to the li
 
 #### Until December the matrix could not test this. Its `qirad`, `mudaraba` and `isqa` rows came from lawbooks; no deed stood behind any cell.
 
-> **Notes.** Udovitch did not argue for Islamic influence on Jewish practice. He argued for a correspondence: law and practice match because both reflect an unwritten merchants' law. In repo notes write "correspondence", never "convergence", when citing him; "convergence" is reserved (`CLAUDE.md`). Sources: Udovitch, "Theory and Practice" (1970), 290–291, 303; Goitein, *Med. Soc.* I, 170–171; Ackerman-Lieberman 2011, 646, 664; 2014, 94.
+> **Notes.** Udovitch did not argue for Islamic influence on Jewish practice. He argued for a correspondence: law and practice match because both reflect an unwritten merchants' law. In repo notes write "correspondence", never "convergence", when citing him; "convergence" is reserved (`AGENTS.md`). Sources: Udovitch, "Theory and Practice" (1970), 290–291, 303; Goitein, *Med. Soc.* I, 170–171; Ackerman-Lieberman 2011, 646, 664; 2014, 94.
 
-<!-- Notes. Udovitch did not argue for Islamic influence on Jewish practice. He argued for a correspondence: law and practice match because both reflect an unwritten merchants' law. In repo notes write "correspondence", never "convergence", when citing him; "convergence" is reserved (CLAUDE.md). Sources: Udovitch, "Theory and Practice" (1970), 290–291, 303; Goitein, Med. Soc. I, 170–171; Ackerman-Lieberman 2011, 646, 664; 2014, 94. -->
+<!-- Notes. Udovitch did not argue for Islamic influence on Jewish practice. He argued for a correspondence: law and practice match because both reflect an unwritten merchants' law. In repo notes write "correspondence", never "convergence", when citing him; "convergence" is reserved (AGENTS.md). Sources: Udovitch, "Theory and Practice" (1970), 290–291, 303; Goitein, Med. Soc. I, 170–171; Ackerman-Lieberman 2011, 646, 664; 2014, 94. -->
 
 ---
 
@@ -386,9 +386,9 @@ Deed A is PGPID [2180](https://geniza.princeton.edu/en/documents/2180/), a *qir�
 | *qīrāṭ*        | One twenty-fourth of a whole.                                                      |
 | Correspondence | Udovitch's match of law and practice. Never write "convergence" for it.            |
 
-> **Notes.** Written definitions of every cell (`CF1`, `CF2`, `LR6`, the `RB` cells and the rest) are in the vocabularies and each `codebook.md`; this sheet covers only the words used here. Missing-value tokens: `CLAUDE.md`, "Missing values".
+> **Notes.** Written definitions of every cell (`CF1`, `CF2`, `LR6`, the `RB` cells and the rest) are in the vocabularies and each `codebook.md`; this sheet covers only the words used here. Missing-value tokens: `AGENTS.md`, "Missing values".
 
-<!-- Notes. Written definitions of every cell (CF1, CF2, LR6, the RB cells and the rest) are in the vocabularies and each codebook.md; this sheet covers only the words used here. Missing-value tokens: CLAUDE.md, "Missing values". -->
+<!-- Notes. Written definitions of every cell (CF1, CF2, LR6, the RB cells and the rest) are in the vocabularies and each codebook.md; this sheet covers only the words used here. Missing-value tokens: AGENTS.md, "Missing values". -->
 
 ---
 

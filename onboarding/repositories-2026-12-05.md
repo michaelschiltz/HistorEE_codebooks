@@ -18,9 +18,9 @@ Work through it alone first (60–75 minutes), then bring your answers to the se
 
 ##### State described: 5 December 2026. A slide deck in Markdown: present it with Marp for VS Code (theme `onboarding/marp/historee.css`), or read it here. Facilitator notes appear on GitHub and are hidden on the slides.
 
-> **Notes.** This deck follows `ONBOARDING.md`, the canonical manual. Where the deck and the repositories' own files disagree, the files win: `CLAUDE.md`, `CONTRIBUTING.md` and `CHARACTER-CODING.md` in the codebooks; `CLAUDE.md` and `tags.md` in the vault. Each "Try it" slide is followed by its answer; the notes under each slide give the manual's section and what the seminar will ask. The Claude Slides deck and the Google Slides copy in the project Drive folder are presentations of the same content.
+> **Notes.** This deck follows `ONBOARDING.md`, the canonical manual. Where the deck and the repositories' own files disagree, the files win: `AGENTS.md`, `CONTRIBUTING.md` and `CHARACTER-CODING.md` in the codebooks; `AGENTS.md` and `tags.md` in the vault. Each "Try it" slide is followed by its answer; the notes under each slide give the manual's section and what the seminar will ask. The Claude Slides deck and the Google Slides copy in the project Drive folder are presentations of the same content.
 
-<!-- Notes. This deck follows ONBOARDING.md, the canonical manual. Where the deck and the repositories' own files disagree, the files win: CLAUDE.md, CONTRIBUTING.md and CHARACTER-CODING.md in the codebooks; CLAUDE.md and tags.md in the vault. Each "Try it" slide is followed by its answer; the notes under each slide give the manual's section and what the seminar will ask. The Claude Slides deck and the Google Slides copy in the project Drive folder are presentations of the same content. -->
+<!-- Notes. This deck follows ONBOARDING.md, the canonical manual. Where the deck and the repositories' own files disagree, the files win: AGENTS.md, CONTRIBUTING.md and CHARACTER-CODING.md in the codebooks; AGENTS.md and tags.md in the vault. Each "Try it" slide is followed by its answer; the notes under each slide give the manual's section and what the seminar will ask. The Claude Slides deck and the Google Slides copy in the project Drive folder are presentations of the same content. -->
 
 ---
 
@@ -112,9 +112,9 @@ With enough characteristics, any two forms separate. So the sets a comparison ma
 
 ##### No claim runs on all 33 characteristics. The set is fixed before the coding it is tested on. Promoting a characteristic into a set is a theoretical claim, not housekeeping.
 
-> **Notes.** `ONBOARDING.md` §3.4; `CLAUDE.md`, "Claims, not columns". The problem is Watanabe's ugly duckling theorem: discriminating power is free, so "it lets us tell X from Y" never justifies a new characteristic. The sets live in the vocabulary's `component` and `work_package` columns. Each component has its own generated view; read the second line of a view, which states its filter, before trusting it. The counts here are for `organizational_forms`.
+> **Notes.** `ONBOARDING.md` §3.4; `AGENTS.md`, "Claims, not columns". The problem is Watanabe's ugly duckling theorem: discriminating power is free, so "it lets us tell X from Y" never justifies a new characteristic. The sets live in the vocabulary's `component` and `work_package` columns. Each component has its own generated view; read the second line of a view, which states its filter, before trusting it. The counts here are for `organizational_forms`.
 
-<!-- Notes. ONBOARDING.md §3.4; CLAUDE.md, "Claims, not columns". The problem is Watanabe's ugly duckling theorem: discriminating power is free, so "it lets us tell X from Y" never justifies a new characteristic. The sets live in the vocabulary's component and work_package columns. Each component has its own generated view; read the second line of a view, which states its filter, before trusting it. The counts here are for organizational_forms. -->
+<!-- Notes. ONBOARDING.md §3.4; AGENTS.md, "Claims, not columns". The problem is Watanabe's ugly duckling theorem: discriminating power is free, so "it lets us tell X from Y" never justifies a new characteristic. The sets live in the vocabulary's component and work_package columns. Each component has its own generated view; read the second line of a view, which states its filter, before trusting it. The counts here are for organizational_forms. -->
 
 ---
 
@@ -129,9 +129,9 @@ With enough characteristics, any two forms separate. So the sets a comparison ma
 - **Articulated means the tradition said it**<br>In its own idiom, in a primary text. A modern scholar's functional gloss is analyst-imposed.
 - **Disagreement is coded, not resolved**<br>A value of "mixed" can hold a scholarly dispute open on purpose.
 
-> **Notes.** `ONBOARDING.md` §3.5 and `CLAUDE.md`, "Missing values". Also in §3.5: two-limb characteristics (one limb present and one structurally absent is `P`; one answered and one unevidenced is `.NR`), and dependence, where `applicability_on` records whether a cell exists and `dependence_group` whether it adds evidence; the two are never merged. `.TI`, a tie across a form's instances, entered the schema on 2026-12-03 and is newer than the manual's §3.5. The next slide tests these four.
+> **Notes.** `ONBOARDING.md` §3.5 and `AGENTS.md`, "Missing values". Also in §3.5: two-limb characteristics (one limb present and one structurally absent is `P`; one answered and one unevidenced is `.NR`), and dependence, where `applicability_on` records whether a cell exists and `dependence_group` whether it adds evidence; the two are never merged. `.TI`, a tie across a form's instances, entered the schema on 2026-12-03 and is newer than the manual's §3.5. The next slide tests these four.
 
-<!-- Notes. ONBOARDING.md §3.5 and CLAUDE.md, "Missing values". Also in §3.5: two-limb characteristics (one limb present and one structurally absent is P; one answered and one unevidenced is .NR), and dependence, where applicability_on records whether a cell exists and dependence_group whether it adds evidence; the two are never merged. .TI, a tie across a form's instances, entered the schema on 2026-12-03 and is newer than the manual's §3.5. The next slide tests these four. -->
+<!-- Notes. ONBOARDING.md §3.5 and AGENTS.md, "Missing values". Also in §3.5: two-limb characteristics (one limb present and one structurally absent is P; one answered and one unevidenced is .NR), and dependence, where applicability_on records whether a cell exists and dependence_group whether it adds evidence; the two are never merged. .TI, a tie across a form's instances, entered the schema on 2026-12-03 and is newer than the manual's §3.5. The next slide tests these four. -->
 
 ---
 
@@ -146,9 +146,9 @@ With enough characteristics, any two forms separate. So the sets a comparison ma
 - **C**<br>You coded `P` with low confidence, and your note argues the feature was really absent. Keep the `P`?
 - **D**<br>A modern historian calls an arrangement "functionally a limited liability". Is the cell articulated?
 
-> **Notes.** Give readers five minutes. Each case is a real error from the repository's history, named in `CLAUDE.md` or `ONBOARDING.md` §3.5. Ask them to write the value and one sentence of reason for each.
+> **Notes.** Give readers five minutes. Each case is a real error from the repository's history, named in `AGENTS.md` or `ONBOARDING.md` §3.5. Ask them to write the value and one sentence of reason for each.
 
-<!-- Notes. Give readers five minutes. Each case is a real error from the repository's history, named in CLAUDE.md or ONBOARDING.md §3.5. Ask them to write the value and one sentence of reason for each. -->
+<!-- Notes. Give readers five minutes. Each case is a real error from the repository's history, named in AGENTS.md or ONBOARDING.md §3.5. Ask them to write the value and one sentence of reason for each. -->
 
 ---
 
@@ -163,9 +163,9 @@ With enough characteristics, any two forms separate. So the sets a comparison ma
 - **C · almost always a `0`**<br>A `P` beside low confidence and a note arguing for `0` is how the *waqf* pooling error survived.
 - **D · no: analyst-imposed**<br>Articulated needs the tradition's own idiom. CI forbids it beside a `[verify]` citation.
 
-> **Notes.** The cases behind the answers: A, `bazacle_mill` `AP1` and `asiento_averia` `AP1`, both `.NR` because neither source asks whether a member's private creditors could reach the fund (`CLAUDE.md`). B, `waqf_khayri` `LR4`, corrected from `P` to `0` on exactly this reasoning. C, `CLAUDE.md`, "P means half-present". D, `ONBOARDING.md` §3.5. Seminar question: which of the four would a validator catch, and which only a reader? (Only D is caught by CI, and only when a `[verify]` sits beside it.)
+> **Notes.** The cases behind the answers: A, `bazacle_mill` `AP1` and `asiento_averia` `AP1`, both `.NR` because neither source asks whether a member's private creditors could reach the fund (`AGENTS.md`). B, `waqf_khayri` `LR4`, corrected from `P` to `0` on exactly this reasoning. C, `AGENTS.md`, "P means half-present". D, `ONBOARDING.md` §3.5. Seminar question: which of the four would a validator catch, and which only a reader? (Only D is caught by CI, and only when a `[verify]` sits beside it.)
 
-<!-- Notes. The cases behind the answers: A, bazacle_mill AP1 and asiento_averia AP1, both .NR because neither source asks whether a member's private creditors could reach the fund (CLAUDE.md). B, waqf_khayri LR4, corrected from P to 0 on exactly this reasoning. C, CLAUDE.md, "P means half-present". D, ONBOARDING.md §3.5. Seminar question: which of the four would a validator catch, and which only a reader? (Only D is caught by CI, and only when a [verify] sits beside it.) -->
+<!-- Notes. The cases behind the answers: A, bazacle_mill AP1 and asiento_averia AP1, both .NR because neither source asks whether a member's private creditors could reach the fund (AGENTS.md). B, waqf_khayri LR4, corrected from P to 0 on exactly this reasoning. C, AGENTS.md, "P means half-present". D, ONBOARDING.md §3.5. Seminar question: which of the four would a validator catch, and which only a reader? (Only D is caught by CI, and only when a [verify] sits beside it.) -->
 
 ---
 
@@ -269,7 +269,7 @@ With enough characteristics, any two forms separate. So the sets a comparison ma
 2. **The `database` field links a claim to data.** A note naming a census is anchored in it, and the graph draws the edge.
 3. **`source-session` slugs are quarantine handles.** The bundle builder withholds notes by slug, then scrubs every link to them.
 4. **Batches write to both trees.** Notes and hub entries in the vault; rows, logbooks and records in the codebooks.
-5. **One doctrine, two places.** Both `CLAUDE.md` files share terminology and house rules. Change one, check the other.
+5. **One doctrine, two places.** Both `AGENTS.md` files share terminology and house rules. Change one, check the other.
 
 > **Notes.** `ONBOARDING.md` §5. Channel 3 in detail: `make_blind_bundle.py --withhold-sessions` removes every note with those slugs, then scrubs the MOC entries, Foam link-reference definitions and inline wikilinks that pointed at them. The slug is what lets an operator withhold material without reading it. Channel 4, an example: the 2026-10-07 comanda batch added eleven vault notes, edited three MOCs and added 84 rows across both censuses. Channel 5: the reserved terms (genetic, convergence, hazard against risk), the soft-wrap rule and the no-git rule are identical in both repositories.
 
@@ -519,7 +519,7 @@ With enough characteristics, any two forms separate. So the sets a comparison ma
 
 ## Your three answers, your self-check, and one place where you think the two repositories could still leak into each other
 
-##### Source: `ONBOARDING.md` in HistorEE_codebooks, the canonical manual, with `CLAUDE.md`, `CONTRIBUTING.md`, `records/README.md` and `CHANGELOG.md` in the codebooks, and `CLAUDE.md` and `tags.md` in the vault. Where this deck and those files disagree, the files win.
+##### Source: `ONBOARDING.md` in HistorEE_codebooks, the canonical manual, with `AGENTS.md`, `CONTRIBUTING.md`, `records/README.md` and `CHANGELOG.md` in the codebooks, and `AGENTS.md` and `tags.md` in the vault. Where this deck and those files disagree, the files win.
 
 > **Notes.** Open the seminar by collecting the leak suggestions: they are the most useful thing a newcomer can give the project, because they have not yet learned what not to see. The companion walk-through, `onboarding/geniza-batch-2026-12-05.md`, shows the whole procedure run once, end to end.
 

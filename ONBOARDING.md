@@ -4,11 +4,11 @@
 
 Maintainer: Michael Schiltz · State described: 7 October 2026 · Repositories: `michaelschiltz/HistorEE_codebooks` (branch `main`) and `michaelschiltz/myfoamrepo` (branch `master`)
 
-<!-- House rule for this file: it is copied into every blind bundle. Never add a coded value, a form's result or a batch finding unless it already appears in CLAUDE.md or CONTRIBUTING.md. Prose is soft-wrapped; tables are padded (check_tables.py --fix). -->
+<!-- House rule for this file: it is copied into every blind bundle. Never add a coded value, a form's result or a batch finding unless it already appears in AGENTS.md or CONTRIBUTING.md. Prose is soft-wrapped; tables are padded (check_tables.py --fix). -->
 
 > **Canonical copy:** `HistorEE_codebooks/ONBOARDING.md`. Any PDF or Drive copy is a dated snapshot of this file and may be out of date.
 >
-> This manual orients; it does not legislate. The binding rules live in the repositories themselves — `CLAUDE.md`, `CONTRIBUTING.md` and `CHARACTER-CODING.md` in the codebooks, `CLAUDE.md` and `tags.md` in the vault. Where this document and those files disagree, the files win, and the discrepancy should be reported so that this manual can be corrected.
+> This manual orients; it does not legislate. The binding rules live in the repositories themselves — `AGENTS.md`, `CONTRIBUTING.md` and `CHARACTER-CODING.md` in the codebooks, `AGENTS.md` and `tags.md` in the vault (each repository's `CLAUDE.md` is only a pointer to its `AGENTS.md`, kept for Claude Code). Where this document and those files disagree, the files win, and the discrepancy should be reported so that this manual can be corrected.
 
 ---
 
@@ -56,7 +56,9 @@ HistorEE_codebooks/
 ├── scripts/                      validators, generators, the blind-bundle builder
 ├── CONTRIBUTING.md               the coding manual
 ├── CHARACTER-CODING.md           when a new characteristic is warranted, and when it is a mistake
-├── CLAUDE.md                     rules governing assistant sessions
+├── AGENTS.md                     rules governing any agent's sessions, and the list of skills
+├── CLAUDE.md                     pointer to AGENTS.md, for Claude Code
+├── .agents/skills/               the coding procedures as agent skills (§8.3); .claude/skills/ links to them
 ├── EDITING-CSV.md                how to hand-edit data.csv in VS Code without breaking it
 └── CHANGELOG.md                  dataset-level change record
 ```
@@ -210,7 +212,7 @@ The relation runs in five channels.
 
 **4. Batches write to both trees.** A typical batch adds source notes and claim notes to the vault (with the batch slug as `source-session`, and entries in the relevant MOCs) and rows, logbook entries and `records/` files to the codebooks. The 2026-10-07 comanda batch, for instance, added eleven vault notes, edited three MOCs, and added 84 rows across both censuses.
 
-**5. One doctrine, two places.** Reserved terminology, the soft-wrap rule, the "no `git` from the sandbox" rule and the provenance stance are identical in both `CLAUDE.md` files. A rule changed in one must be checked against the other.
+**5. One doctrine, two places.** Reserved terminology, the soft-wrap rule, the "no `git` from the sandbox" rule and the provenance stance are identical in both `AGENTS.md` files. A rule changed in one must be checked against the other.
 
 The tension inside channels 1 and 3 is the methodological centre of the project: a session that has read the vault cannot un-read it, so the same notes that *inform* an open coding *contaminate* a blind one.
 
@@ -258,7 +260,7 @@ A blind batch splits across separate sessions, and the split is the point.
 
 **Chat B, the coder**, works only inside the bundle (e.g. `~/GitHub/_blind-<slug>-<date>`). It does not look at the live repo or the real vault, and treats every hole in the bundle's vault as a hole the scrubber made, never as evidence. It fixes every cell before computing anything about the matrix, and freezes its record before the live tree is granted.
 
-**The prompt is the one channel a bundle cannot scrub.** Read it back against the withheld section and delete every sentence that appears in both. The same applies to any loaded skill or procedure file: on 2026-09-07 a worked example in the coding skill was found to contain the answer to a cell under blind coding.
+**The prompt is the one channel a bundle cannot scrub.** Read it back against the withheld section and delete every sentence that appears in both. The same applies to any loaded skill or procedure file: on 2026-09-07 a worked example in the coding skill was found to contain the answer to a cell under blind coding. Since 2026-12-05 the skills are tracked in both repositories and ship in every bundle, and the bundle manifest records a hash of them, so the coder's instructions are part of the record; they still have to be read back.
 
 ### 6.3 What every coding pass hands back
 
@@ -299,7 +301,7 @@ Judge a batch by what the matrix learned, not by cells filled. **A proposal that
 
 **The maintainer, always:** every `git` operation (commits and pushes are made by hand in VS Code, signed); granting folders to sessions; lifting the `data.csv` prohibition; theory calls — promoting a characteristic into a component set, declaring a claim set, any comparative claim; adjudicating re-codings; deletions and renames of anything one did not create.
 
-**Assistant sessions (Claude):** read granted folders; run scripts and read-only diagnostics; draft rows, notes, logbook entries, CHANGELOG blocks and commit messages; write to the live tree once told to. Never `git`, not even `git status` inside a bundle — the sandbox leaves `index.lock` files that block the maintainer's client. Every session ends by writing a session record (`claude/<slug>-<date>.md`) to the claude.ai project, which is what the next session reads.
+**Assistant sessions (any agent):** read granted folders; run scripts and read-only diagnostics; draft rows, notes, logbook entries, CHANGELOG blocks and commit messages; write to the live tree once told to. Never `git`, not even `git status` inside a bundle — an agent's sandbox can leave `index.lock` files that block the maintainer's client. Every coding session ends with a report note in the vault, which is its session record in any environment; the maintainer's claude.ai sessions also write it to the claude.ai project as `claude/<slug>-<date>.md`, which is what his next session reads.
 
 **A collaborating researcher** may take any of four roles, and should know which one a given session puts them in:
 
@@ -338,13 +340,17 @@ Formally, new contributors work on a branch (`coding/<dataset>-<name>`), open a 
 
 Most coding is currently done by Claude sessions under the maintainer's direction, and a researcher operating or reviewing them needs four habits. Treat every assistant coding as a proposal. Keep chats separated as §6.2 requires, and open the coding chat with only the bundle folder granted. Read prompts back against withheld predictions before sending them. And check claims by count rather than by sample — on 2026-09-08 a "house practice" flagged from three rows turned out to be the majority practice.
 
-Three packaged procedures (Claude skills) encode the protocols and are worth reading as documents in their own right, whether or not one uses them:
+Three packaged procedures encode the protocols and are worth reading as documents in their own right, whether or not one uses an agent at all. They live in the repositories as **agent skills** in the open Agent Skills format, one folder per skill, each with a `SKILL.md`:
 
-| Skill                         | Use                                                                                                                 |
-|-------------------------------|---------------------------------------------------------------------------------------------------------------------|
-| `code-a-form`                 | Turn literature on one form into proposed rows: orientation, source checks, missingness, the three-part deliverable |
-| `run-a-coding-batch`          | The envelope: blind bundle, separate chats, blind economy, application pipeline                                     |
-| `bookmark-collection-to-foam` | Turn an online collection, finding aid or archive portal into a reference note in the vault, linked to its MOC      |
+| Skill                         | Where                                               | Use                                                                                                                 |
+|-------------------------------|-----------------------------------------------------|---------------------------------------------------------------------------------------------------------------------|
+| `code-a-form`                 | codebooks `.agents/skills/code-a-form/`             | Turn literature on one form into proposed rows: orientation, source checks, missingness, the three-part deliverable |
+| `run-a-coding-batch`          | codebooks `.agents/skills/run-a-coding-batch/`      | The envelope: blind bundle, separate chats, blind economy, application pipeline                                     |
+| `bookmark-collection-to-foam` | vault `.agents/skills/bookmark-collection-to-foam/` | Turn an online collection, finding aid or archive portal into a reference note in the vault, linked to its MOC      |
+
+**Using them from your own agent.** Most coding agents read `AGENTS.md` at a repository's root by themselves, and many also discover skills in `.agents/skills/` (Codex, Cursor, Gemini CLI and others); Claude Code finds them through the `.claude/skills/` symlinks, which on Windows need `git config core.symlinks true` before cloning. An agent that does neither — a web chat given files by hand — must be told to read `AGENTS.md` and then the skill for the task, in full, before it starts. Check at the start of a session that your agent has actually loaded them: ask it what `code-a-form` requires before Step 1.
+
+**One procedure, many environments.** The skills name operations, not tools, so that every coder, human or model, follows the same text: a second model is a second rater only on that condition (§3.3, `coder_model`). The tool calls for one environment are in the skill's `references/env-<environment>.md`; notes exist for claude.ai and Claude Code. If you work in another environment, tell the maintainer before your first session, and draft the note for it. A note may say how a step is done in that environment, never what the step is. Record your environment beside `coder_model` in the bundle manifest.
 
 ---
 
@@ -356,7 +362,7 @@ Both repositories are public and every push is publication. Withheld predictions
 
 ### 9.2 Where things live
 
-GitHub holds the data and the notes. Google Drive holds the grant application, the decision log, the bibliography, the deliverables register and this manual. Zotero holds the sources, and is the place a source must exist to be cited properly — a loose PDF in a cloud folder is the weaker arrangement, and a citation resting on one is treated as unverified until its metadata is confirmed. The claude.ai project holds the session records that give continuity between assistant sessions.
+GitHub holds the data and the notes. Google Drive holds the grant application, the decision log, the bibliography, the deliverables register and this manual. Zotero holds the sources, and is the place a source must exist to be cited properly — a loose PDF in a cloud folder is the weaker arrangement, and a citation resting on one is treated as unverified until its metadata is confirmed. The vault's report notes hold the session records of coding sessions; the claude.ai project holds the same records for the maintainer's own Claude sessions, which read them for continuity.
 
 ### 9.3 Known standing defects
 
@@ -379,7 +385,7 @@ The codebooks' DOI is cited in footnotes of Part 1 and Part 2 of the ERC Synergy
 ## 10. First-week checklist
 
 1. Clone both repositories into `~/GitHub/`; install the vault's pre-commit hook, and in the codebooks enable the tracked hooks with `git config core.hooksPath .githooks`; `pip install frictionless`; run the full check suite on both and confirm it is green.
-2. Read, in this order: codebooks `README.md`, `CONTRIBUTING.md`, `CHARACTER-CODING.md`, `CLAUDE.md`, `EDITING-CSV.md`, `records/README.md`; vault `readme.md`, `CLAUDE.md`, `tags.md`, `glossary.md`.
+2. Read, in this order: codebooks `README.md`, `CONTRIBUTING.md`, `CHARACTER-CODING.md`, `AGENTS.md`, `EDITING-CSV.md`, `records/README.md`; vault `readme.md`, `AGENTS.md`, `tags.md`, `glossary.md`. Then the three skills (§8.3), whether or not you will use an agent.
 3. Read both characteristic vocabularies in full, definitions included.
 4. Open three views in `views/` and one completed batch end to end: its `records/NOTES-…` files, its logbook 4 entry and its CHANGELOG block. The 2026-10-07 comanda batch is recent and open; the 2026-09-05 `shielding-witness` batch is the clearest blind one.
 5. Read the vault note *Blind re-coding workflow - operator, coder, application* and logbook 4's standing table of spent-blind slugs.

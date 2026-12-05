@@ -47,3 +47,7 @@ _transfer*.tar
 # kept on the presenter's machine, never published. ASGe (Archivio di Stato di Genova),
 # su concessione del Ministero della Cultura.
 onboarding/marp/img/ee2027/genoa-scriba-c60v.jpg
+
+# Skill archives built by scripts/package_skills.sh for installing elsewhere;
+# the folders in .agents/skills/ are canonical, the archives are derived.
+_skills-dist/

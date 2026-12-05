@@ -21,6 +21,8 @@ Contributors and roles are declared in `CITATION.cff`. Every observation carries
 | Coder      | Enters and normalises data; documents decisions in the logbook. |
 | Reviewer   | Second pair of eyes on every PR touching data or schema.        |
 
+**Coding with an AI agent.** The rules here bind an agent exactly as they bind a person. An agent additionally follows `AGENTS.md`, and the procedures for coding a form and running a batch are the skills it lists in `.agents/skills/` (`code-a-form`, `run-a-coding-batch`). Whatever agent or tool you use, it codes from those same files: never from a private copy, a rewritten prompt or a model-specific variant, because a second model counts as a second rater only if it followed the same procedure. Record the agent's `coder_model` and `coder_effort` on every row it codes, and the environment it ran in when a bundle is built for it (`make_blind_bundle.py --coder-environment`).
+
 ## 3. The workflow
 
 1. Branch from `main` (`git switch -c coding/<dataset>-<yourname>`).

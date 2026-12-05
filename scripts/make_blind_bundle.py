@@ -22,12 +22,13 @@ Usage:
   python3 scripts/make_blind_bundle.py --out ~/blind-2026-08-20 \
       --codebooks . --vault ../myfoamrepo \
       --withhold-dates 2026-08-16,2026-08-17,2026-08-18 \
-      --withhold-sessions maritime-blind-recoding,bodemerij-amsterdam-blind-coding
+      --withhold-sessions maritime-blind-recoding,bodemerij-amsterdam-blind-coding \
+      --coder-environment claude.ai
 
 Then hand the coder ONLY the bundle path. Their output comes back as CSVs or patches
 against the base commits recorded in the manifest.
 """
-import argparse, fnmatch, re, shutil, subprocess
+import argparse, fnmatch, hashlib, os, re, shutil, subprocess
 from pathlib import Path
 
 LOG = []
@@ -111,15 +112,29 @@ def copy_repo(src: Path, dst: Path):
              f"Every untracked file in the working tree is in this bundle. ***")
         return
 
-    kept = 0
+    kept = links = 0
     for rel in map(Path, tracked):
         s, d = src / rel, dst / rel
-        if not s.is_file() or _floored(rel):
+        if _floored(rel):
+            continue
+        # A tracked symlink is recreated as a link, not dereferenced. Since
+        # 2026-12-05 `.claude/skills/<name>` links into `.agents/skills/<name>`
+        # so that Claude Code finds the same skill files every other agent reads;
+        # `is_file()` is False on a link to a directory, and a bundle without the
+        # links would leave a Claude Code coder with no skills, or with a copy
+        # outside the manifest's hash. The targets are relative and inside the repo.
+        if s.is_symlink():
+            d.parent.mkdir(parents=True, exist_ok=True)
+            os.symlink(os.readlink(s), d)
+            links += 1
+            continue
+        if not s.is_file():
             continue
         d.parent.mkdir(parents=True, exist_ok=True)
         shutil.copy2(s, d)
         kept += 1
-    note(f"copied {src.name} at {head_of(src)[:8]} -- {kept} tracked file(s)")
+    note(f"copied {src.name} at {head_of(src)[:8]} -- {kept} tracked file(s)"
+         + (f", {links} symlink(s) recreated" if links else ""))
 
     floored, review = 0, []
     for s in sorted(src.rglob("*")):
@@ -350,6 +365,37 @@ def drop_notes_by_session(vault: Path, sessions):
     return removed
 
 
+def _via_symlink(f: Path, root: Path) -> bool:
+    """True if `f` is reached through a symlinked directory inside `root`.
+
+    `.claude/skills/<name>` links to `.agents/skills/<name>`; walking both would
+    report every hit in a skill twice."""
+    return any((root / q).is_symlink() for q in f.relative_to(root).parents
+               if str(q) != ".")
+
+
+def skills_shipped(root: Path):
+    """(skill path, metadata.version, sha256) for every SKILL.md folder in the bundle,
+    plus one digest over all of them.
+
+    The skills are the coder's standing instructions. Since 2026-12-05 they are
+    tracked under `.agents/skills/` in both repos and ship with the bundle, so
+    the manifest can say exactly which text the coder was given: the digest
+    changes if one byte of any skill file does. Symlinked copies are skipped."""
+    rows, overall = [], hashlib.sha256()
+    for sk in sorted(root.glob("*/.agents/skills/*/SKILL.md")):
+        folder = sk.parent
+        h = hashlib.sha256()
+        for f in sorted(x for x in folder.rglob("*") if x.is_file()):
+            rel = f.relative_to(folder).as_posix().encode()
+            h.update(rel + b"\0" + f.read_bytes() + b"\0")
+        m = re.search(r'^\s+version:\s*"?([^"\n]+)"?\s*$', sk.read_text(encoding="utf-8"), re.M)
+        rows.append((folder.relative_to(root).as_posix(), m.group(1) if m else "unversioned",
+                     h.hexdigest()))
+        overall.update(rows[-1][0].encode() + b"\0" + h.hexdigest().encode() + b"\0")
+    return rows, overall.hexdigest()
+
+
 def residual_mentions(root: Path, terms):
     """Report every surviving mention of a withheld TYPE CODE OR NOTE TITLE, for hand review.
 
@@ -377,6 +423,8 @@ def residual_mentions(root: Path, terms):
     for f in sorted(root.rglob("*")):
         if not f.is_file() or f.suffix.lower() not in {".md", ".csv", ".json", ".txt"}:
             continue
+        if _via_symlink(f, root):
+            continue
         try:
             txt = f.read_text(encoding="utf-8")
         except Exception:
@@ -403,6 +451,11 @@ def main():
                          "manifest, since the coder can no longer compute it.")
     ap.add_argument("--keep-exemplar", action="store_true")
     ap.add_argument("--keep-changelog", action="store_true")
+    ap.add_argument("--coder-environment", default="",
+                    help="where the coding chat will run, e.g. claude.ai, claude-code, "
+                         "codex -- recorded in the manifest beside the skills digest, "
+                         "since the same model behind different tools is not the same "
+                         "coder (AGENTS.md, Skills).")
     a = ap.parse_args()
 
     dates = [d for d in a.withhold_dates.split(",") if d]
@@ -502,6 +555,8 @@ def main():
     if types or removed_titles:
         residual = residual_mentions(out, set(types) | set(removed_titles))
 
+    skills, skills_digest = skills_shipped(out)
+
     manifest = out.parent / (out.name + ".manifest.md")
     manifest.write_text(
         "# Blind bundle manifest — FOR THE MAINTAINER, NOT THE CODER\n\n"
@@ -513,6 +568,14 @@ def main():
                    for k, v in next_ids.items()) if next_ids else "")
         + ("".join(f"- NEXT FREE recoding_id for {k}: `{v}` -- SUPPLY THIS TO THE CODER\n"
                    for k, v in next_rec_ids.items()) if next_rec_ids else "")
+        + f"- coder environment: {a.coder_environment or 'NOT STATED -- record it before the coding chat opens'}\n"
+        + f"- skills digest: `{skills_digest}`\n"
+        + "\n"
+        "## Skills shipped\n\n"
+        "The coder's standing instructions. Read them back against the withheld section\n"
+        "like the prompt; the residual sweep below covers them only when it runs.\n\n"
+        + ("".join(f"- `{s}` version {v} -- sha256 `{h}`\n" for s, v, h in skills)
+           if skills else "- NONE -- the bundle carries no .agents/skills/; the coder has no skills\n")
         + "\n"
         "## Removed\n\n" + "".join(f"- {l}\n" for l in LOG) + "\n"
         + ("## RESIDUAL MENTIONS -- HAND REVIEW REQUIRED BEFORE THE BUNDLE SHIPS\n\n"
