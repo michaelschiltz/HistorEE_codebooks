@@ -14,6 +14,7 @@ BT Bava Metzia,,,not-in-library,"Babylonian Talmud, presumably via Sefaria; add 
 Cizakca 2000,,,not-in-library,two rows (waqf_khayri); presumably A History of Philanthropic Foundations (2000) - add to Zotero
 "constituta of Jacopo Tiepolo, May 1233",AYNZLYBP,deputazionedistoriapatriaperlevenezieNuovoArchivioVeneto1891,resolved,"a primary-source label the parser read as author-date; the 1233 constituta are printed in Besta & Predelli, Gli statuti civili di Venezia anteriori al 1242 (NAV 1901), which is AYNZLYBP - confirm"
 Constitutum usus of Pisa,H8GJZ4TA,bonainiStatutiIneditiCitta1870,resolved,"ed. Bonaini, Statuti inediti della citta di Pisa II (1870)"
+Costa & Albuquerque 2025,LKYJWBJH,costaGamblingOceanHazards2025,resolved,
 Coudy 1957,WVR6A3RT,coudyTontineRoyalleSous1957,resolved,duplicate pair (Royalle/royale); ZV8JNM8J has no attachment and no forename - merge in Zotero
 Cuadrada & Lopez Perez 1991,X9Z35SMG,cuadradaMediterraniaMedievalSocietats1991,resolved,
 D'Amico 2026,LN9XXKW5,damicoBusinessOrganizationEarly2026,resolved,"Business Organization in Early Modern Japan, Enterprise & Society (2026), 1-31 (identified by MS). The rows cite manuscript pages (e.g. ""manuscript 4, 17-18""), which need not match the published pagination - re-base when convenient. Missed by the bootstrap because Zotero spells the name with a typographic apostrophe"
