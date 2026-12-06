@@ -43,9 +43,8 @@ _transfer*.tar
 *.fls
 *.fdb_latexmk
 
-# Images shown in the onboarding decks under a concession rather than an open licence:
-# kept on the presenter's machine, never published. ASGe (Archivio di Stato di Genova),
-# su concessione del Ministero della Cultura.
+# A local copy of an image the EE2027 deck loads from museidigenova.it (personal use
+# only under that site's terms): never published.
 onboarding/marp/img/ee2027/genoa-scriba-c60v.jpg
 
 # Skill archives built by scripts/package_skills.sh for installing elsewhere;
