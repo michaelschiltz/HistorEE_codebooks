@@ -51,6 +51,17 @@ All notable, dataset-level changes are recorded here. This is the human-readable
 - The `guild_box_brabant` entry (`loss_mitigation_forms` 0.2.2) says "after five forms whose `MC1` could not be set because they pool assets while moving no peril". That overstates a pattern the 2026-08-12 audit took apart (logbook 4): `MC1` was then `.NR` on four forms, for three unlike reasons. Recorded here because the history is not rewritten. Today it is `.NR` on six, four of them for no peril at issue, three of those `same-persons` (logbook 4, 2026-10-21).
 - Zenodo concept DOI in `README.md` and `CITATION.cff` corrected from 10.5281/zenodo.1462909 (the 2018 `even-keel` codebooks record, carried over from the predecessor repository) to 10.5281/zenodo.21341360.
 
+## loss_mitigation_forms — 2026-12-08 (ii)
+
+**`kaijogin` `LS3` coded after all: MS reopened ruling 2, and the frozen `.NR` cell goes in as `LM-0882`.**
+
+- **Why.** The live `LS3` definition places the sea-loan family where the characteristic is exact; the blind bundle's redaction had removed that clause. The cell asks the 2026-10-22 debtor-route question of the borrower, and no deed answers it (`records/RULINGS-kaijogin-ruling-2-reopened-2026-12-08.md`).
+- **What changes.** One row, and one sentence appended to the `kaijogin` type row's `key_source`. `kaijogin` now differs from `sea_loan` on `RB3`, `PR1` and `LS3` (`.NR` against 1), and from `bottomry` on `RB3` and `LS3` (`.NR` against 0).
+- **Left as committed, flagged.** The notes of `LM-0872`–`LM-0881` still say `LS3` is not coded. A correction needs a recoding pass.
+- **Regenerated.** The `loss_mitigation_forms` codebook (rows), built twice and identical; the risk-pooling view is unchanged.
+- **Logbooks.** 2 and 4, 2026-12-08 (ii).
+- **Version.** Unchanged at 0.11.0.
+
 ## loss_mitigation_forms — 2026-12-08
 
 **New form `kaijogin` (海上銀, *nagegane* 投銀 in the literature): Japanese sea loans of 1614–1640, coded blind from deeds in Japanese, Chinese and Portuguese. Ten rows and one type code. It agrees with `sea_loan` on six of the eight characteristics both code, and differs on `RB3` (`surety`, the census's first) and `PR1` (1). `LS3` is not coded, on a ruling the applying chat has flagged for reconsideration.**
