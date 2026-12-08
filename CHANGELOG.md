@@ -51,6 +51,37 @@ All notable, dataset-level changes are recorded here. This is the human-readable
 - The `guild_box_brabant` entry (`loss_mitigation_forms` 0.2.2) says "after five forms whose `MC1` could not be set because they pool assets while moving no peril". That overstates a pattern the 2026-08-12 audit took apart (logbook 4): `MC1` was then `.NR` on four forms, for three unlike reasons. Recorded here because the history is not rewritten. Today it is `.NR` on six, four of them for no peril at issue, three of those `same-persons` (logbook 4, 2026-10-21).
 - Zenodo concept DOI in `README.md` and `CITATION.cff` corrected from 10.5281/zenodo.1462909 (the 2018 `even-keel` codebooks record, carried over from the predecessor repository) to 10.5281/zenodo.21341360.
 
+## loss_mitigation_forms — 2026-12-08
+
+**New form `kaijogin` (海上銀, *nagegane* 投銀 in the literature): Japanese sea loans of 1614–1640, coded blind from deeds in Japanese, Chinese and Portuguese. Ten rows and one type code. It agrees with `sea_loan` on six of the eight characteristics both code, and differs on `RB3` (`surety`, the census's first) and `PR1` (1). `LS3` is not coded, on a ruling the applying chat has flagged for reconsideration.**
+
+- **Rows.** `LM-0872`–`LM-0881`, entered from the proposed rows in `records/`, ids aside. All are `primary-transactional`, with `coder_effort` `high`. Each row's notes carry an adjudication marker; the `MC1` and `RB2` notes record that the coded value was upheld.
+- **Type.** `kaijogin`, with `boundary_basis` `contemporary-terminology` (medium) and no `cooccurs_with`. Its `key_source` names the rulings.
+- **What the matrix learned.**
+  - `RB3` `surety` gets its first instance, from two Chinese deeds, at low confidence.
+  - Against `bottomry` and `respondentia`, the only difference is the object of security.
+  - Against `sea_loan`, `PR1` is 1 for P, and `RB3` is `surety` for `none`.
+  - `RB1` and `RB4` again move together: one fact.
+- **Ruled by MS at application** (`records/RULINGS-kaijogin-adjudication-2026-12-08.md`):
+  - (1) the lender's docket is an admissible ground of assignment;
+  - (2) `LS3` is not coded for this form;
+  - (3) `RB2` keeps `labour-provider`;
+  - (4) `MC1` is `allocation`.
+  - Flagged after ruling 2: the live `LS3` definition codes the sea-loan family, and the blind bundle's redaction had removed that clause (logbook 4).
+- **Records.** Priors at `4bf51f7`, confirmed by hash before any source was opened; coding record at `98e6a22`, with its instance files registered in `scripts/check_counts.py`. Both are anchored in the research ledger.
+- **References.** `references/works.csv` gains eleven `resolved` rows: Matsutake 1989a and 1989b, Oka 2001 and 2021, and seven Fukuoka City Museum items. 2003B00139 is cited in no `source_ref`, so it gives a W3.
+- **Regenerated.** The `loss_mitigation_forms` codebook (rows and forms coded) was built twice and is identical. `loss_mitigation_forms--risk-pooling` is unchanged: `kaijogin` is allocation, not pooling.
+- **Logbooks.** 2, 4 (with two standing rows) and 5, all 2026-12-08.
+- **Version.** Unchanged at 0.11.0: rows and a type code.
+- **Checks.** All green:
+  - `frictionless` VALID on `loss_mitigation_forms`;
+  - `check_dependence.py` on both directories (0 problems);
+  - `check_vocabularies.py`, `check_softwrap.py`, `check_tables.py` (and `--new-record` on the rulings file), and `check_quotations.py --strict`;
+  - `check_citations.py`: 0 errors and 151 warnings, the new one the expected W3;
+  - `check_error_rates.py`;
+  - `check_counts.py --worktree`: 0 failures, with the standing `withheld` warning;
+  - `build_codebook.py --check` and `build_views.py --check` on the risk-pooling view.
+
 ## organizational_forms and loss_mitigation_forms — 2026-12-04 (iii)
 
 **New forms `shirka_mufawada`, `shirka_inan` and `shutafut`, with their `_alloc` rows: Ḥanafī and rabbinic partnership as the law states it, coded blind from al-Sarakhsī, *al-Mabsūṭ* 11, and Maimonides, *Hilkhot sheluḥin ve-shutafin*. 129 rows and six type codes. *Mufāwaḍa* and *ʿinān* part on owner shielding alone; the priors were committed after the sources were opened.**

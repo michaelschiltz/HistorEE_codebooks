@@ -128,3 +128,14 @@ Weiss 1967,DF7TY72E,weissDocumentsWrittenHillel1967,resolved,"MA thesis, 1967: t
 Weiss 1970,NGPZBCTH,weissLegalDocumentsWritten1970,resolved,"PhD diss., University of Pennsylvania. pass geniza-partnership-2026-12-03; edition read in the Princeton Geniza Project's digital edition (pgp-metadata commit 82678cbc), not from this item"
 "al-Sarakhsī, Mabsūṭ 11",,,not-in-library,"vol. 11, Kitab al-sharika, pp. 150-219, read as the Shamila e-text (book 5423, following the printed pagination); the same work as 'al-Sarakhsi, al-Mabsut' (vol. 22), labelled as the shirka-shutafut rows write it; add to Zotero with the printed volume for the page-image check"
 "Maimonides, Sheluḥin ve-shutafin",,,not-in-library,"Mishneh Torah, Hilkhot sheluhin ve-shutafin, chs. 1-5 and 9-10, read as the Torat Emet 363 e-text via Sefaria (vocalised); add a Zotero record for a printed edition"
+Matsutake 1989a,X35JHCTD,shochikuShuinsenJidaiTo1989,resolved,pass kaijogin-2026-12-08; deeds read on the page images (pp. 179-195)
+Matsutake 1989b,YB4PJG7W,shochikuShuinsenJidaiTo1989a,resolved,pass kaijogin-2026-12-08; deeds read on the page images (pp. 115-146); Chinese deeds and translated diary extracts
+Oka 2001,3YVUQVHP,okaGreatMerchantNagasaki2001,resolved,"pass kaijogin-2026-12-08; Portuguese bond doc. (1), pp. 40-41, read on the page image"
+Oka 2021,BE25LQY9,okaNambanTradeMerchants2021,resolved,"pass kaijogin-2026-12-08; secondary (ch. 3, pp. 86-147); tables 3.1 and 3.2 checked against the deeds (C7)"
+Fukuoka City Museum 2003B00122,KXHDLTLT,katsunoKatsunoJiroEmonganwa09nen2tsuki15nichi1623,resolved,pass kaijogin-2026-12-08; museum image; = Matsutake 1989a doc. 11; the catalogue's sender 勝野二郎右衛門 differs from the reading 勝野又左衛門 (records/RULINGS-kaijogin-adjudication-2026-12-08.md)
+Fukuoka City Museum 2003B00124,YFTHGSJV,kasazukechumigiemonTadashiMigiEmonkanei02nen10tsuki11nichi1625,resolved,pass kaijogin-2026-12-08; museum image; not printed by Matsutake
+Fukuoka City Museum 2003B00131,ZR8U9HKP,motoyamaMotoyamaSukeemonTokanei08nenuru10tsuki13nichi1631,resolved,pass kaijogin-2026-12-08; museum image; not printed by Matsutake
+Fukuoka City Museum 2003B00132,UTA4VLJW,rikimaruRikimaruTsugiHyoekanei09nen2tsuki9nichi1632,resolved,pass kaijogin-2026-12-08; museum image; not printed by Matsutake
+Fukuoka City Museum 2003B00137,GJDRFB2F,takagiTakagiMasatsuguTokanei10nen2tsuki23nichi1633,resolved,pass kaijogin-2026-12-08; museum image; = Matsutake 1989b doc. 25
+Fukuoka City Museum 2003B00138,GSEYDQPY,takagiTakagiMasatsuguTokanei10nen2tsuki23nichi1633a,resolved,pass kaijogin-2026-12-08; museum image; = Matsutake 1989b doc. 24
+Fukuoka City Museum 2003B00139,A7GBSDPA,frcocarualhoFuranshisukokaruvaryotoginshomon1633,resolved,"pass kaijogin-2026-12-08; museum images; Portuguese rescheduling, assigned neither; cited in notes and key_source only, not in a source_ref, so W3 is expected"
