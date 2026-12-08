@@ -58,6 +58,24 @@ Say so early, name the slug that spent it, and re-plan in the open rather than s
 
 Withholding documents for a replication protects them only from a coder who is not given the means to derive them. A holdback drawn from a public corpus can be derived without the withheld list, as the one drawn on 2026-12-03 can: a selection rule stated in the bundle README regenerates the corpus from the public data, and the committed `INSTANCES-` file names the documents that were coded, so the difference is the holdback. **So a replication bundle carries neither the first pass's instance files nor its bundle README, and the coding chat is not granted `records/`.** Withhold, beside the list itself, any seeded script that regenerates it: that is why the 2026-12-03 pass's extract script is `withheld` in C8. Record in the replication's standing-table row what the coder could have derived, and from what.
 
+### Redacting a definition: remove the instance, keep the scope
+
+A withheld form is often named in the vocabulary itself, in a definition's notes on where a characteristic applies. **Redact the instance, keep the rule** (the shirka-shutafut operator's practice, 2026-12-04). But a single phrase can do both jobs: it names the withheld forms *and* states which forms the rule covers. Blanking such a phrase removes the rule along with the instance, and a marker does not put it back.
+
+**The case: `kaijogin`, 2026-12-08.**
+
+- **What was redacted.** The `LS3` definition says the characteristic is exact for "the sea-loan family", where the member is a single party facing outside creditors. It is not coded for bilateral capital-labour contracts such as `commenda_alloc`. The bundle replaced "the sea-loan family, where it is exact" with `[redacted: names a withheld row]`, and its README said that a redaction never removes a rule. All that remained was the commenda exclusion.
+- **What the coder did with it.** The form under test was a sea loan. The coder challenged `LS3` on the commenda ground, and MS withdrew the cell.
+- **The repair.** Forty minutes later the live definition was seen and the ruling reopened. That took three rulings files, a reopening commit and ten recodings (`LM-R0117`–`R0126`; logbook 4, 2026-12-08).
+
+**So, for every sentence redacted in a definition, a type row or a ruling summary:**
+
+1. **Split it into instance and rule before redacting.** The instance is the withheld form's name or value. The rule is what the sentence says about which forms, locators or values it applies to.
+2. **Keep the rule, in the definition's own terms, beside the marker.** For example, "the sea-loan family, where it is exact" becomes "[redacted: names a withheld row]; that is, where the member is a single debtor facing outside creditors, where it is exact". If the rule cannot be stated without the instance, say so in the brief and put it to the maintainer before the bundle ships. A rule the coder cannot see is a ruling the coder cannot follow.
+3. **Read every redacted definition of a characteristic in scope back against the form under test.** Would the unredacted text decide whether or how the characteristic applies to this form? If it would, the rule must survive the redaction, even if it discloses that forms of that class exist in the census. That disclosure is a cost of the blind, to record in the spend row, not a reason to hide the rule.
+4. **Say why a characteristic is in scope.** If the operator adds one beyond the form's usual set, the README gives the reason in rule terms (for example "`LS3`: the census codes it for forms whose member is a single debtor"), unless the reason states a value. The `kaijogin` README gave none, and the coder had nothing to weigh against its locator objection.
+5. **List each definition redaction in the README by kind:** "instance only", or "instance; scope restated". "The rules stand" is a claim to check, not a formula.
+
 ### A structural limit of `--withhold-types`
 
 **Withholding a form's rows withholds its *antecedents* too.** Any characteristic whose locator or applicability depends on another cell **of the same form** becomes uncodable inside the bundle, and the coder can only guess or flag. `AP3` and `LR1` depend on `CF1`; `PY1`–`PY3` on `PY0`; `VF2` on `VF1`; `DR2` on `DR1`. On 2026-09-07 a coder resolved `CF1` from the sources, concluded there was no labour-supplying party, and took the locator as `members`, but the live `CF1` was `P`. The values survived only because the previous coding had already made them robust to both readings. **A re-coding bundle should either withhold the dependent cells and hand the coder its own antecedents, or accept that every such cell comes back flagged.** Neither is free, and the choice belongs to the operator.

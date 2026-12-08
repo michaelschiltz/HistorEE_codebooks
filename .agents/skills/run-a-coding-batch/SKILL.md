@@ -2,7 +2,7 @@
 name: "run-a-coding-batch"
 description: "Run a HistorEE_codebooks coding batch end to end: set up the blind bundle and the separate coding chat, then apply an approved proposal to the live repo — schema, vocabulary, data, generated files, logbooks, CHANGELOG and commit messages. Use when planning a batch, building a blind bundle, or when the maintainer says to write a proposal into the live tree."
 metadata:
-  version: "2026-12-05.3"
+  version: "2026-12-08.1"
   canonical: "HistorEE_codebooks/.agents/skills/run-a-coding-batch"
 ---
 
@@ -39,7 +39,7 @@ If a batch is small enough that A and B would be the same chat, say so and let t
 
 ## The operator's part: primary editions and the blind economy
 
-The operator chat reads `references/operator.md` in full before any reconnaissance. It covers settling the reading of a primary edition before any row exists, and the blind economy: the spend ladder, budgets and their reconciliation, spent blinds, holdbacks, and the structural limit of `--withhold-types`.
+The operator chat reads `references/operator.md` in full before any reconnaissance. It covers settling the reading of a primary edition before any row exists, and the blind economy: the spend ladder, budgets and their reconciliation, spent blinds, holdbacks, redacting a definition without removing its scope, and the structural limit of `--withhold-types`.
 
 ## Priors, and why an mtime is not evidence
 
