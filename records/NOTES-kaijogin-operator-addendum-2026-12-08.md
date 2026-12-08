@@ -1,0 +1,28 @@
+# Operator addendum — `kaijogin-2026-12-08` (after the build)
+
+Continues `records/NOTES-kaijogin-operator-2026-12-08.md`. Same chat.
+
+## 1. The build
+
+- Built by MS at base `64ae3d4` with the command of the brief §9, into `~/GitHub/_blind-kaijogin-2026-12-08`. No vault in the bundle.
+- The script's own manifest (`~/GitHub/_blind-kaijogin-2026-12-08.manifest.md`) lies outside the folder granted to the operator and was **not read**. Its residual-mentions list was replaced by the operator's own term sweep (`records/READBACK-kaijogin-operator-2026-12-08.md` §3), which is wider: it covers prose terms and authors, not only type codes. MS should glance at the manifest's "RESIDUAL MENTIONS" and "NEXT FREE record_id" lines before the application.
+- **The standing row of `estado-da-india-sweep-2026-12-06` survived the build** and was removed by hand. `--withhold-sessions` did not match it; the likeliest cause is that the operator lengthened that row the same day (logbook 4, the 2026-12-07 continuation). Worth a look at `drop_standing_rows` when the bundler is next touched; not repaired here.
+- `records/` stripped to its README (299 files removed) and `scripts/check_counts.py` removed, with MS's delete permission on the bundle folder.
+- Sources copied from `~/Downloads/kaijogin-sources-2026-12-08/` into `sources/`; their hashes match `records/MANIFEST-kaijogin-sources-2026-12-08.sha256`.
+- Hand redactions: as listed in the bundle README. Checks inside the bundle after the redactions: `check_vocabularies`, `check_dependence` (both datasets), `check_softwrap`, `check_tables`, `check_quotations --strict`, `check_citations` pass; every committed view is `current`.
+
+## 2. Budget, reconciled after the build
+
+| question                            | budgeted                              | actual                                                                                                                                                                   | over?                                           |
+|-------------------------------------|---------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------|
+| where the sea-loan forms are stated | 5 on the lines the scrub judges       | 5 on 75 lines in the bundle: the notes of 21 cells and recodings of other forms that name the withheld rows, four definitions, five type rows, logbook passages, scripts | no                                              |
+| the rest of the matrix              | not planned beyond the residual lines | the windows of up to 220 characters around each hit only                                                                                                                 | no                                              |
+| the bundle's own checks             | not budgeted                          | the checks' outputs; `build_views.py` and `check_dependence.py` usage                                                                                                    | yes: required to certify the bundle; no content |
+
+**By accident:** none.
+
+## 3. Standing row, final draft (to be filed in logbook 4 at application)
+
+| slug                           | date and kind                                                         | spent                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
+|--------------------------------|-----------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| `kaijogin-operator-2026-12-08` | 2026-12-08, operator for the blind first coding `kaijogin-2026-12-08` | In addition to `estado-da-india-sweep-2026-12-06` (same chat): the full rows and type rows of `sea_loan`, `bottomry`, `respondentia`, `bodemerij_amsterdam`, and the values of `marine_insurance`; the loss census's value tables; logbook headings matching sea-loan terms; the redaction windows of the bundle (75 lines); the shirka-shutafut operator records as models; the shipped skills and doctrine files by term sweep. **Prejudices** any blind coding by this chat of `kaijogin`, `kotozutegin` and the sea-loan family, on every characteristic. Records: `records/BUDGET-`, `NOTES-`, `NOTES-…-addendum-`, `PREDICTIONS-`, `READBACK-`, `VALUE-TABLES-kaijogin-operator-2026-12-08.*`. |

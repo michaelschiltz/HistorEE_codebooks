@@ -1,0 +1,20 @@
+# Bundle _blind-kaijogin-2026-12-08 as handed to the coding chat, built by MS with make_blind_bundle.py at base 64ae3d4 (no vault: --vault pointed at a path that does not exist) and hand-redacted by the operator chat kaijogin-operator-2026-12-08 on 2026-12-08. README.md is records/BUNDLE-README-kaijogin-2026-12-08.md and PRIORS-TEMPLATE.md is records/PRIORS-TEMPLATE-kaijogin-2026-12-08.md, byte for byte. The redacted repository copy is not listed: it is derived from the tracked tree at base and its redactions are listed in README.md. The sources are those of records/MANIFEST-kaijogin-sources-2026-12-08.sha256, byte for byte.
+# uncommitted: ./sources/MATSUTAKE-*.pdf | third-party article PDFs (Nagasaki University repository), not for deposit
+# uncommitted: ./sources/OKA-2001-*.pdf | third-party article PDF (BPJS via Redalyc), not for deposit
+# uncommitted: ./sources/OKA-2021-*.pdf | extracts of a Brill monograph under copyright, not for deposit
+# uncommitted: ./sources/fukuoka/*.jpg | museum images (Fukuoka City Museum), third-party; kept out of the deposit like other library images
+f4a7ae705df87104cf49149553da2ba448ed90f3e9e5e77979b96bcb4c3ea4bf  ./PRIORS-TEMPLATE.md
+ff3d737fa1d5480355b3a625c18d33de202334c759940e05ca2f6ebf1431eb19  ./README.md
+cdf2f2c70ec6da788486781860765dc69256171b55caad3879d986373e61af0e  ./sources/MATSUTAKE-1989-1-keiei-to-keizai-69-2.pdf
+2f58e6d840257e3c0832ff649e9ae82591531e9ccabe18286b73bdd49b052f40  ./sources/MATSUTAKE-1989-2-keiei-to-keizai-69-3.pdf
+4caef0663388a9298c96db96a3639ef673ad3a748e170b2dd491af7a9d2760d8  ./sources/OKA-2001-BPJS-2.pdf
+c82b0c74da56a93d2304c0d1e37eb8a60577f4b1af02f7d20a02dd24f80174e9  ./sources/OKA-2021-ch3-ch4.pdf
+f9723c91100f5b2e559b81e38e74c89cccf825edec0b32e5dcd31977baf79808  ./sources/OKA-2021-ch6-s4-s5.pdf
+d9cb4cba55133500000306194d3b3383aefe82bb2cecdfd9820b211e48c76811  ./sources/fukuoka/FUKUOKA-2003B00122.jpg
+2788e0a29371dfdfe57600ad7206f06bf792f89ae49d707c54562bdb0549650e  ./sources/fukuoka/FUKUOKA-2003B00124.jpg
+d3bdf72da80ab6daebd93a0dfe21c4496cbb292e5aad7a82e62ec48d0b4d5a61  ./sources/fukuoka/FUKUOKA-2003B00131.jpg
+9578df99d3b0a742e33e6aafd4cca492ce3b3587552d7688cb68594b029e1b5c  ./sources/fukuoka/FUKUOKA-2003B00132.jpg
+2cebcbd3f322fbbba6c826fd9b71fd72c269ddc9f658b74a2fdcd56ed836f78b  ./sources/fukuoka/FUKUOKA-2003B00137.jpg
+030cc90bd55315e05afd1e30ab4536d7b4d125a91ecb53656d274c4ceb8b70fe  ./sources/fukuoka/FUKUOKA-2003B00138.jpg
+8d11820054ee85aa4db7c47355411260f917a5ad76b496a5fef80f298ea9d2f0  ./sources/fukuoka/FUKUOKA-2003B00139-1.jpg
+0285c740299e0e4065d77b0137f80b3c02a7f4b98c1d4b846b68359d271bb493  ./sources/fukuoka/FUKUOKA-2003B00139-2.jpg
