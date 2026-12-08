@@ -1,0 +1,51 @@
+# Value tables, loss_mitigation_forms, live tree at 8e92385 (2026-12-08), operator kaijogin-operator-2026-12-08
+# Counts are forms holding the value; ZERO = allowed value held by no form; ONE = held by exactly one form.
+# Computed BEFORE the bundle; the bundle withholds sea_loan, bottomry, respondentia, bodemerij_amsterdam, so the coder sees lower counts on MC1, RB1-RB4, PR1, LS3.
+
+## loss_mitigation_forms: 871 rows, 57 forms coded (live tree at 8e92385 plus uncommitted: none)
+MC1: allocation:17 spreading:4 pooling:30 | tokens {'.NR': 6} | ZERO - | ONE -
+MB1: kinship:0 locality:7 occupation:5 confession:3 contract:3 territorial-subject:5 | tokens {'.NR': 8} | ZERO ['kinship'] | ONE -
+MB2: 1:23 P:0 0:1 | tokens {'.NR': 9} | ZERO ['P'] | ONE ['0(averia_pool)']
+MB3: voluntary:32 compulsory:9 | tokens {'.NA': 2, '.NR': 6} | ZERO - | ONE -
+CN1: ex-ante-periodic:24 ex-ante-lump:3 ex-post-assessment:2 | tokens {'.NA': 3, '.NR': 3} | ZERO - | ONE -
+CN2: equal:16 proportional-to-stake:4 proportional-to-capacity:0 | tokens {'.NA': 3, '.NR': 11} | ZERO ['proportional-to-capacity'] | ONE -
+CN3: 1:15 P:2 0:0 | tokens {'.NR': 10, '.NA': 4} | ZERO ['0'] | ONE -
+HZ1: idiosyncratic:3 covariate:1 mixed:7 | tokens {'.NR': 26} | ZERO - | ONE ['covariate(averia_pool)']
+HZ2: 1:2 P:6 0:0 | tokens {'.NR': 4} | ZERO ['0'] | ONE -
+PY0: collective-good:2 individual-indemnity:12 individual-draw:17 | tokens {'.NA': 14, '.NR': 5} | ZERO - | ONE -
+PY1: realised-loss:7 life-event:5 rotation:14 need-assessed:2 | tokens {'.NA': 3, '.NR': 1} | ZERO - | ONE -
+PY2: rotation-lot:5 rotation-fixed:0 auction:2 indemnity:6 need-assessed:3 | tokens {'.NA': 3, '.NR': 14} | ZERO ['rotation-fixed'] | ONE -
+PY3: 1:12 P:3 0:2 | tokens {'.NA': 2, '.NR': 5} | ZERO - | ONE -
+LS1: pro-rata:5 equal:0 capped:1 residual-on-fund:2 | tokens {'.NA': 1, '.NR': 7} | ZERO ['equal'] | ONE ['capped(avariz_vakfi_kirkcesme)']
+LS2: 1:6 P:1 0:3 | tokens {'.NA': 4, '.NR': 12} | ZERO - | ONE ['P(ko_mochiyori_yutsu_1876)']
+LS3: 1:4 P:1 0:6 | tokens {'.NA': 1, '.NR': 20} | ZERO - | ONE ['P(guild_box_dutch)']
+VF1: communal-attestation:2 official-adjudication:9 documentary:1 claimant-oath:8 none:0 stipulated-trust:1 | tokens {'.NA': 11, '.NR': 6, '.TI': 1} | ZERO ['none'] | ONE ['documentary(guild_box_dutch)', 'stipulated-trust(geniza_partnership_joint_alloc)']
+VF2: loss-occurrence:5 claimant-need:1 claimant-fault:1 conduct-compliance:0 mixed:11 | tokens {'.NR': 9, '.NA': 11} | ZERO ['conduct-compliance'] | ONE ['claimant-need(craft_pension_edinburgh)', 'claimant-fault(confraternity_fund_it)']
+GV1: collective:11 elder-fixed:0 external-administered:5 | tokens {'.NR': 17} | ZERO ['elder-fixed'] | ONE -
+DR1: single-event:2 fixed-cycle:14 open-ended:16 | tokens {'.NA': 1, '.NR': 3} | ZERO - | ONE -
+DR2: on-completion:6 on-default:0 perpetual:0 none:0 | tokens {'.NA': 15, '.NR': 6} | ZERO ['on-default', 'perpetual', 'none'] | ONE -
+RB1: capital-provider:10 labour-provider:0 third-party:2 shared:8 all-stakeholders:2 | tokens {} | ZERO ['labour-provider'] | ONE -
+RB2: capital-provider:9 labour-provider:3 third-party:0 shared:9 all-stakeholders:0 | tokens {} | ZERO ['third-party', 'all-stakeholders'] | ONE -
+RB3: vessel:1 goods:1 freight:0 real-estate:3 surety:0 personal:0 general-estate:2 mixed:4 none:11 | tokens {'.NR': 24, '.NA': 1} | ZERO ['freight', 'surety', 'personal'] | ONE ['vessel(bottomry)', 'goods(respondentia)']
+RB4: 1:9 P:0 0:3 | tokens {'.NA': 9} | ZERO ['P'] | ONE -
+PR1: 1:6 P:5 0:42 | tokens {'.NR': 2} | ZERO - | ONE -
+
+## allocation rows (MC1=allocation): 17
+type | MC1 | MB3 | RB1 | RB2 | RB3 | RB4 | PR1 | PY0 | VF1 | VF2 | LS3
+avariz_fund | allocation | voluntary | — | — | mixed | — | 0 | .NR | .NR | .NR | .NR
+avariz_vakfi_kirkcesme | allocation | .NA | — | — | mixed | — | 0 | individual-indemnity | official-adjudication | .NR | 0
+bottomry | allocation | — | capital-provider | labour-provider | vessel | 1 | 1 | — | — | — | 0
+comanda_ad_societatem_alloc | allocation | voluntary | shared | shared | general-estate | 0 | 0 | .NA | .NR | .NR | —
+comanda_alloc | allocation | voluntary | capital-provider | capital-provider | general-estate | 1 | 0 | .NA | claimant-oath | mixed | —
+commenda_alloc | allocation | voluntary | capital-provider | capital-provider | none | 1 | 0 | .NA | claimant-oath | mixed | —
+geniza_partnership_capital_labour_alloc | allocation | voluntary | shared | shared | real-estate | 0 | 0 | .NA | .TI | mixed | —
+geniza_partnership_joint_alloc | allocation | voluntary | shared | shared | .NR | .NA | 0 | .NA | stipulated-trust | .NR | —
+isqa_alloc | allocation | voluntary | shared | shared | none | 0 | 0 | .NA | claimant-oath | mixed | —
+mudaraba_alloc | allocation | voluntary | capital-provider | capital-provider | none | 1 | 0 | .NA | claimant-oath | mixed | —
+qirad_alloc | allocation | voluntary | capital-provider | capital-provider | none | 1 | 0 | .NA | claimant-oath | mixed | —
+respondentia | allocation | — | capital-provider | labour-provider | goods | 1 | 1 | — | — | — | —
+sea_loan | allocation | voluntary | capital-provider | labour-provider | none | 1 | P | .NA | — | — | 1
+shirka_inan_alloc | allocation | voluntary | shared | shared | .NR | .NA | 0 | .NA | claimant-oath | loss-occurrence | —
+shirka_mufawada_alloc | allocation | voluntary | shared | shared | .NR | .NA | 0 | .NA | claimant-oath | loss-occurrence | —
+shutafut_alloc | allocation | voluntary | shared | shared | .NR | .NA | 0 | .NA | claimant-oath | loss-occurrence | —
+societas_maris | allocation | voluntary | shared | shared | none | 1 | 0 | .NA | .NR | — | —

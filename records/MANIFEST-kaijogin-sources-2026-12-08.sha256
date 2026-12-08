@@ -1,0 +1,18 @@
+# Sources of pass kaijogin-2026-12-08, staged by the operator chat kaijogin-operator-2026-12-08 on 2026-12-08 from MS's ZoteroFiles: Matsutake 1989 (1)-(2) (Nagasaki University repository copies; Zotero X35JHCTD, YB4PJG7W); Oka 2001 (BPJS 2, open access via Redalyc; 3YVUQVHP); Oka 2021 (Brill), PDF pp. 100-161 (ch. 3-4) and 200-212 (ch. 6 s. 4-5), extracted with qpdf (BE25LQY9); eight images of seven Shimai documents, Fukuoka City Museum 2003B00122, 124, 131, 132, 137, 138, 139 (two images), downloaded 2026-12-07 through MS's Chrome, rights statement 'no copyright'. They go into the bundle's sources/ unchanged.
+# uncommitted: ./MATSUTAKE-*.pdf | third-party article PDFs (Nagasaki University repository), not for deposit
+# uncommitted: ./OKA-2001-*.pdf | third-party article PDF (BPJS via Redalyc), not for deposit
+# uncommitted: ./OKA-2021-*.pdf | extracts of a Brill monograph under copyright, not for deposit
+# uncommitted: ./fukuoka/*.jpg | museum images (Fukuoka City Museum), third-party; kept out of the deposit like other library images
+cdf2f2c70ec6da788486781860765dc69256171b55caad3879d986373e61af0e  ./MATSUTAKE-1989-1-keiei-to-keizai-69-2.pdf
+2f58e6d840257e3c0832ff649e9ae82591531e9ccabe18286b73bdd49b052f40  ./MATSUTAKE-1989-2-keiei-to-keizai-69-3.pdf
+4caef0663388a9298c96db96a3639ef673ad3a748e170b2dd491af7a9d2760d8  ./OKA-2001-BPJS-2.pdf
+c82b0c74da56a93d2304c0d1e37eb8a60577f4b1af02f7d20a02dd24f80174e9  ./OKA-2021-ch3-ch4.pdf
+f9723c91100f5b2e559b81e38e74c89cccf825edec0b32e5dcd31977baf79808  ./OKA-2021-ch6-s4-s5.pdf
+d9cb4cba55133500000306194d3b3383aefe82bb2cecdfd9820b211e48c76811  ./fukuoka/FUKUOKA-2003B00122.jpg
+2788e0a29371dfdfe57600ad7206f06bf792f89ae49d707c54562bdb0549650e  ./fukuoka/FUKUOKA-2003B00124.jpg
+d3bdf72da80ab6daebd93a0dfe21c4496cbb292e5aad7a82e62ec48d0b4d5a61  ./fukuoka/FUKUOKA-2003B00131.jpg
+9578df99d3b0a742e33e6aafd4cca492ce3b3587552d7688cb68594b029e1b5c  ./fukuoka/FUKUOKA-2003B00132.jpg
+2cebcbd3f322fbbba6c826fd9b71fd72c269ddc9f658b74a2fdcd56ed836f78b  ./fukuoka/FUKUOKA-2003B00137.jpg
+030cc90bd55315e05afd1e30ab4536d7b4d125a91ecb53656d274c4ceb8b70fe  ./fukuoka/FUKUOKA-2003B00138.jpg
+8d11820054ee85aa4db7c47355411260f917a5ad76b496a5fef80f298ea9d2f0  ./fukuoka/FUKUOKA-2003B00139-1.jpg
+0285c740299e0e4065d77b0137f80b3c02a7f4b98c1d4b846b68359d271bb493  ./fukuoka/FUKUOKA-2003B00139-2.jpg
