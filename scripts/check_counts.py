@@ -141,6 +141,32 @@ PASSES = [
         "no_row_except": {"PGPID-1421": "assigned, and one instance with PGPID 2180 under C10 "
                           "(a scribal note of the same arrangement); coded there"},
     },
+    {
+        # Blind first coding of kaijogin (海上銀), 2026-12-08: 40 documents printed by
+        # Matsutake 1989a/b, seven Shimai documents (Fukuoka City Museum images), Oka 2001
+        # and 2021. One row per loan or document, no corpus file. Rows with no coded
+        # characteristic are assigned `neither`, or listed below with their reason
+        # (records/NOTES-kaijogin-coding-2026-12-08.md).
+        "name": "kaijogin",
+        "corpus": None,
+        "instances": "INSTANCES-kaijogin-2026-12-08.csv",
+        "chars": "INSTANCE-CHARS-kaijogin-2026-12-08.csv",
+        "no_row": ("assigned_type", "neither"),
+        "no_row_except": {
+            **{i: "translation-only: a translation is not a witness of clauses (README C9)"
+               for i in ("MT-1", "MT-3", "MT-5", "MT-13", "MT-15", "MT-17", "MT-18", "MT-19",
+                         "MT-20", "MT-21", "MT-22a", "MT-26", "MT-28", "MT-30", "MT-31", "MT-32")},
+            **{i: "described-only: the loan is known by reference or description, its deed is not in the bundle"
+               for i in ("MT-11b", "MT-23", "MT-24b", "MT-25b", "FK-2003B00122b",
+                         "OKA21-98", "OKA21-101", "OKA21-113")},
+            **{i: "not-a-loan: a petition, letter or order, read for context"
+               for i in ("OKA01-2", "OKA01-3", "OKA01-6", "OKA01-7", "OKA01-8")},
+            **{i: "other-contract: entrusted silver (kotozutegin type), out of the form's scope"
+               for i in ("OKA01-4", "OKA01-5")},
+            **{i: "kaijogin, second witness of a loan coded under its other witness (linked_to); counted once"
+               for i in ("MT-24", "MT-25", "FK-2003B00122a", "OKA21-110")},
+        },
+    },
 ]
 
 # Superseded record -> its successor, and the key whose set must be kept.
