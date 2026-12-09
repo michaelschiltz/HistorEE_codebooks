@@ -1,0 +1,10 @@
+# Marp CLI settings for the onboarding decks (onboarding/*.md). Marp CLI reads this
+# file when it is run from the repository root, e.g.
+#   npx @marp-team/marp-cli onboarding/ee2027-historee-2026-12-05.md --pdf
+# allowLocalFiles: PDF, PPTX and image exports otherwise leave out every picture
+# stored in the repository (onboarding/marp/img/), with no error; only pictures
+# loaded from a web address survive. HTML exports are not affected by this setting,
+# but they link the pictures by relative path, so keep the HTML in onboarding/.
+allowLocalFiles: true
+themeSet:
+  - onboarding/marp/historee.css
