@@ -40,6 +40,8 @@ Several characteristics here fail this now and are flagged in the vocabulary rat
 - `MG4=religious` for the *ʿisqa* was coded "for consistency with `waqf_khayri`", which is precisely the prohibited move.
 - `FP4`'s "political authority" does not map onto a corporate minority community.
 
+**Calling a characteristic functional does not exempt it.** Đoàn and Đoàn (2023) show French scholars classifying the Vietnamese *điển* through the categories of French security law: sale, mortgage, pledge, antichresis, *vente à réméré*. The scholars treated the local practices as full equivalents of those categories and set aside as inessential whatever did not fit (71–72). The categories were offered as functions, but they were the functions French law recognised. This is the failure `AP4` and `MG4=religious` show, made under a functionalist label. The remedy the authors propose matches this file's. Allow a *partial* functional equivalent, a practice with functions its counterpart lacks (80). And expect one local term to cover a cluster of instruments (70) that may answer a characteristic differently. In this matrix the first is a cell note. The second is the variation rule of `CONTRIBUTING.md` §4: modal state with the counts in `notes`, or a split row for a coherent variant. Never a value forced onto the whole cluster.
+
 ### 4. Discriminant validity — is it one construct or two?
 
 Campbell & Fiske (1959) on the multitrait–multimethod matrix: whether two purported constructs are distinct **cannot be settled analytically**. You must observe cases where they come apart.
@@ -71,6 +73,14 @@ Twelve characteristics carry `none` in both (`CI5`, split from `CI1` on 2026-10-
 4. **A facet is a filing address, not a weighting.** The two-letter prefixes (`LP`, `AP`, `TS`, `CI`, `LR`, `MG`, `FP`, `CF`) name the facet a characteristic is filed in, a rough anatomy that carries no theory. Components cut across facets: owner shielding is `AP3` and `LR1`, loss sharing `LR3` and `CF2`. No comparative claim may group, sum, count or cluster by facet, since that is an undeclared weighting. Codes are numbered in order of entry, so adjacency means nothing (`LR6` was added after `LR2`–`LR5`). Logbook 1, 2026-12-09.
 
 **What the sets leave out.** Governance, meaning who decides for the fund, is in neither set: `MG1`–`MG4` are `none`, and only outcome coupling (`LR2`, `LR6`) touches the decision-maker. Standard definitions of the corporation count governance as defining (delegated management in the *Anatomy of Corporate Law*, managerial hierarchy in Harris), so this is where the census departs furthest from them. It is a choice, because the theory predicts nothing about governance mode as such, and `MG2` cannot yet express managerial hierarchy (logbook 1, 2026-09-07 and 2026-12-09).
+
+## What comparable datasets have learned
+
+Two published reversals make the case for rules this repository already follows. Neither is cited for its subject matter; each is cited for what one coding decision did to a published finding.
+
+**Missing is not absent.** Whitehouse et al. (2019) used the Seshat databank to argue that beliefs in moralizing gods follow the rise of "megasocieties". Beheim et al. (2021) found that 61% (490) of the moralizing-god observations passed to the statistical tests were labelled "Unknown" in Seshat. The authors' scripts had recoded them as known absences, and the published methods did not report it. Missingness and coded absence then correlated at *r* = 0.97, so the study amounted to an analysis of where Seshat's gaps lay (accepted manuscript, 3). Run on the known observations alone, or under standard imputation, the result reversed. The authors retracted the letter, and their corrected reanalysis maintains its headline result (Whitehouse et al. 2023, 124). The lesson here does not depend on which side is right. One undocumented recoding of unknown into absent decided a finding in *Nature*. That is the conflation the separation of `.NR` from `0` exists to prevent, and the reason the rule is not open to negotiation (`AGENTS.md`, "Missing values").
+
+**A legal coding that does not document its sources cannot be audited.** La Porta et al.'s (1998) antidirector rights index was used in more than a hundred published papers. Its variable definitions were ambiguous, and the statutes and precedents behind each value were not recorded. So claims that particular values were wrong could not be checked one by one (Spamann 2010, 469). Spamann re-collected the law for 46 countries from primary materials with local lawyers, documented every value, and coded under a written protocol. Thirty-three countries needed correction. Corrected and original values correlate at only 0.53, and three of the index's most influential claims fail on the corrected data (467, 470). The correction was a documented re-collection, not a blind one, so it supports documentation and audit-by-recoding rather than blinding as such. For this census, every cell carries a `source_ref` and a locator so that it can be audited. Definitions state their rulings so that an ambiguity is not resolved silently, case by case. And re-coding (`recodings.csv`, the blind and primary passes) is how the census audits itself, not an optional extra.
 
 ## What this means in practice
 
@@ -108,7 +118,7 @@ Full records, DOI-verified, in the Zotero collection `HistorEE — coding catego
 
 - Rieppel, O. 2002. Similarity. *Biological Journal of the Linnean Society* 75: 59–82. `10.1046/j.1095-8312.2002.00006.x`
 - Rieppel, O. 2007. The poverty of taxonomic characters. *Biology and Philosophy* 22: 95–113. `10.1007/s10539-006-9024-z`
-- Watanabe, S. 1969. *Knowing and Guessing: A Quantitative Study of Inference and Information.* Wiley. **Not yet in Zotero — pre-DOI, needs manual entry.**
+- Watanabe, S. 1969. *Knowing and Guessing: A Quantitative Study of Inference and Information.* Wiley. Pre-DOI; in Zotero since 2026-12-09, pagination unverified.
 - Goodman, N. 1972. Seven strictures on similarity, in *Problems and Projects.* **Not yet in Zotero.**
 
 **Typology construction**
@@ -116,7 +126,7 @@ Full records, DOI-verified, in the Zotero collection `HistorEE — coding catego
 - Haspelmath, M. 2010. Comparative concepts and descriptive categories in crosslinguistic studies. *Language* 86: 663–687. `10.1353/lan.2010.0021`
 - Collier, D., LaPorte, J. & Seawright, J. 2012. Putting typologies to work. *Political Research Quarterly* 65: 217–232. `10.1177/1065912912437162`
 - Sartori, G. 1970. Concept misformation in comparative politics. *American Political Science Review* 64: 1033–1053. `10.2307/1958356`
-- Campbell, D.T. & Fiske, D.W. 1959. Convergent and discriminant validation by the multitrait-multimethod matrix. *Psychological Bulletin* 56: 81–105. **Not yet in Zotero; pagination unverified.**
+- Campbell, D.T. & Fiske, D.W. 1959. Convergent and discriminant validation by the multitrait-multimethod matrix. *Psychological Bulletin* 56(2): 81–105. `10.1037/h0046016`
 - Lazarsfeld, P. 1937, and Barton, A. 1955, on property space and its reduction. **Not yet in Zotero; citations unverified.**
 
 **Diversity budget**
@@ -125,4 +135,13 @@ Full records, DOI-verified, in the Zotero collection `HistorEE — coding catego
 - Thiem, A. & Mkrtchyan, L. 2024. Case-to-factor ratios and model specification in qualitative comparative analysis. *Field Methods.* `10.1177/1525822X231159458`
 - Duşa, A. & Marx, A. 2024. Comment on the above. *Field Methods.* `10.1177/1525822X231159462`
 
-**Unverified leads, not yet consulted.** Archaeology had this argument sixty years ago over material forms with no direct access to descent, which is closer to our case than biology is: the Ford–Spaulding debate (*American Antiquity*, 1953–54), Dunnell's *Systematics in Prehistory* (1971), Adams & Adams' *Archaeological Typology and Practical Reality* (1991). Also Ritchey on cross-consistency assessment in general morphological analysis, which exists to prune exactly the combinatorial explosion described above.
+**Comparable datasets and functional comparison**
+
+- Beheim, B. et al. 2021. Treatment of missing data determined conclusions regarding moralizing gods. *Nature.* `10.1038/s41586-021-03655-4` Read in the accepted manuscript (LSE Research Online); pages cited are the manuscript's.
+- Whitehouse, H. et al. 2023. Testing the Big Gods hypothesis with global historical data: a review and "retake". *Religion, Brain & Behavior* 13(2): 124–166. `10.1080/2153599X.2022.2074085`
+- Spamann, H. 2010. The "antidirector rights index" revisited. *Review of Financial Studies* 23(2): 467–486. `10.1093/rfs/hhp067`
+- Đoàn Thanh Hải & Đoàn Thị Phương Diệp. 2023. What is wrong with the functionalist approach used by French scholars in studying 'điển'? *Comparative Legal History* 11(1): 45–81. `10.1080/2049677X.2023.2207381`
+
+All four are in the Zotero collection `HistorEE — coding categories and their legitimation` (subcollections 3 and 5).
+
+**Unverified leads, not yet consulted.** Archaeology had this argument sixty years ago over material forms with no direct access to descent, which is closer to our case than biology is: the Ford–Spaulding debate (*American Antiquity*, 1953; Ford's statement, "On the Concept of Types", *American Anthropologist* 56, 1954, is in Zotero but unread), Dunnell's *Systematics in Prehistory* (1971), Adams & Adams' *Archaeological Typology and Practical Reality* (1991). Also Ritchey on cross-consistency assessment in general morphological analysis, which exists to prune exactly the combinatorial explosion described above.
