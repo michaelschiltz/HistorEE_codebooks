@@ -20,7 +20,7 @@ No mechanism filter (this dataset has no mechanism characteristic). **43 forms Ã
 | `compagnie_antwerpen_1582`          | 0     | 1     | 1     | .NR   |
 | `compagnie_antwerpen_1608`          | 0     | 1     | 1     | .NR   |
 | `compania_castilla`                 | 0     | .NR   | 1     | .NR   |
-| `compania_factoria_sevilla`         | P     | 1     | P     | .NR   |
+| `compania_factoria_sevilla`         | P     | 1     | P     | .NV   |
 | `deed_of_settlement_company`        | P     | .NR   | P     | .NR   |
 | `fraterna`                          | .NR   | 0     | 1     | .NR   |
 | `geniza_partnership_capital_labour` | .NR   | 2     | .TI   | .NR   |

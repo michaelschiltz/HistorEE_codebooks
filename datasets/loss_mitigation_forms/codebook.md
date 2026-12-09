@@ -42,8 +42,8 @@ Absence is coded, never blank. These tokens are treated as missing by the schema
 |  1 | `record_id`     | string |    ✓     |                                                                                                        | 882/882 |
 |  2 | `type_id`       | string |          |                                                                                                        | 882/882 |
 |  3 | `char_id`       | string |          |                                                                                                        | 882/882 |
-|  4 | `value`         | string |          |                                                                                                        | 575/882 |
-|  5 | `confidence`    | string |          | `high`, `medium`, `low`                                                                                | 576/882 |
+|  4 | `value`         | string |          |                                                                                                        | 576/882 |
+|  5 | `confidence`    | string |          | `high`, `medium`, `low`                                                                                | 577/882 |
 |  6 | `articulation`  | string |          | `articulated`, `analyst-imposed`                                                                       | 275/882 |
 |  7 | `source_ref`    | string |          |                                                                                                        | 792/882 |
 |  8 | `source_lang`   | string |          | `ja`, `nl`, `de`, `fr`, `en`, `es`, `he`, `arc`, `ar`, `la`, `it`, `tr`, `zh`, `pl`, `pt`, `ca`, `jrb` | 762/882 |

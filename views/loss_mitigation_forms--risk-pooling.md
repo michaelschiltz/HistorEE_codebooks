@@ -9,7 +9,7 @@ Mechanism filter: `MC1 = pooling`. **30 forms × 9 characteristics.** This is NO
 | `averia_pool`                     | 0     | 1     | 1     | 1     | 2     | 0     | 0     | .NA   | .NA   |
 | `confraternity_fund_it`           | 0     | 2     | 1     | 0     | 2     | 0     | 1     | 0     | .NR   |
 | `craft_pension_edinburgh`         | 0     | .NR   | --    | 1     | 2     | 0     | 1     | 3     | 4     |
-| `craft_widows_fund_edinburgh`     | 0     | .NR   | --    | 0     | 2     | P     | 1     | 1     | .NR   |
+| `craft_widows_fund_edinburgh`     | 0     | .NR   | --    | 0     | 2     | P     | 1     | 1     | .NV   |
 | `friendly_society_england`        | 0     | .NR   | P     | 0     | 2     | 0     | 1     | 0     | 3     |
 | `friendly_society_female_england` | 0     | .NR   | P     | 0     | 2     | P     | 1     | 0     | 3     |
 | `general_average`                 | 2     | 2     | P     | 1     | 2     | 0     | 1     | 0     | 3     |
@@ -22,13 +22,13 @@ Mechanism filter: `MC1 = pooling`. **30 forms × 9 characteristics.** This is NO
 | `ko_hokoin_1832`                  | 0     | .NR   | --    | 0     | 2     | 0     | 2     | 2     | .NR   |
 | `ko_horyuji_50kan`                | 0     | .NR   | --    | .NR   | 2     | 0     | 2     | 2     | .NR   |
 | `ko_kosaburo_1802`                | 0     | .NR   | --    | .NR   | 2     | 0     | 2     | 2     | .NR   |
-| `ko_meio_1498`                    | 0     | .NR   | --    | .NR   | 2     | 0     | 2     | 2     | .NR   |
+| `ko_meio_1498`                    | 0     | .NR   | --    | .NV   | 2     | 0     | 2     | 2     | .NR   |
 | `ko_mitarai_gin_1805`             | 0     | .NR   | --    | 0     | 2     | 0     | 2     | 2     | .NR   |
 | `ko_mitarai_hanei_1840`           | 0     | .NR   | --    | 0     | 2     | 0     | 2     | 2     | 2     |
 | `ko_mitarai_mujin_1773`           | 0     | .NR   | --    | 0     | 2     | 0     | 2     | 2     | 0     |
 | `ko_mochiyori_yutsu_1876`         | 0     | .NR   | --    | 0     | 2     | 0     | 2     | 2     | 2     |
 | `ko_shijunin_1829`                | 0     | --    | --    | --    | 2     | --    | --    | --    | 0     |
-| `ko_usui_bango_1822`              | 0     | .NR   | --    | 0     | 2     | 0     | 2     | 2     | .NR   |
+| `ko_usui_bango_1822`              | 0     | .NR   | --    | 0     | 2     | 0     | 2     | 2     | .NV   |
 | `ko_yamakuni_1555`                | 0     | .NR   | --    | .NR   | 2     | 0     | 2     | 2     | .NR   |
 | `she_death_aid`                   | 2     | .NR   | .NR   | 0     | 2     | 0     | 1     | 1     | 3     |
 | `tontine`                         | --    | --    | --    | --    | 2     | .NR   | --    | --    | --    |

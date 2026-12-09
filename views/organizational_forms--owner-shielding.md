@@ -12,7 +12,7 @@ No mechanism filter (this dataset has no mechanism characteristic). **43 forms Ã
 | `begijnhof`                         | .NR   | .NR   |
 | `bruderschaft_salzburg`             | .NR   | .NR   |
 | `casa_san_giorgio`                  | .NR   | .NR   |
-| `chartered_corporation_england`     | .NR   | .NR   |
+| `chartered_corporation_england`     | .NV   | .NV   |
 | `comanda`                           | .NR   | .NR   |
 | `comanda_ad_societatem`             | .NR   | .NR   |
 | `commenda`                          | 0     | 1     |
