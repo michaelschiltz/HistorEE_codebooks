@@ -3,7 +3,7 @@
 > **Generated file.** Do not edit by hand. Produced by `scripts/build_codebook.py` from `datapackage.json`. Edit the schema and regenerate.
 
 - **Dataset**: `loss_mitigation_forms`  
-- **Version**: 0.11.0  
+- **Version**: 0.12.0  
 - **License**: CC-BY-4.0  
 - **Contributors**: Michael Schiltz (maintainer)  
 - **Rows**: 882  
@@ -24,12 +24,13 @@ Attribution and timestamps are supplied by Git (`git blame` for line-level histo
 
 Absence is coded, never blank. These tokens are treated as missing by the schema (`missingValues`):
 
-| Token | Meaning                                                                        |
-|-------|--------------------------------------------------------------------------------|
-| `.NR` | not recorded in the source                                                     |
-| `.IL` | present but illegible / damaged                                                |
-| `.NA` | not applicable to this record type                                             |
-| `.TI` | tied across instances: no single modal state; each instance's state in `notes` |
+| Token | Meaning                                                                                     |
+|-------|---------------------------------------------------------------------------------------------|
+| `.NR` | not recorded in the source                                                                  |
+| `.IL` | present but illegible / damaged                                                             |
+| `.NA` | not applicable to this record type                                                          |
+| `.TI` | tied across instances: no single modal state; each instance's state in `notes`              |
+| `.NV` | no fitting value: the source answers, but no allowed value fits; what it says is in `notes` |
 
 > `.ZERO` is **not** here: a source-recorded zero is the value `0`, a datum, not an absence (see the `missingness` field).
 
@@ -80,7 +81,7 @@ Coded structural characteristic. Controlled vocabulary: vocabularies/loss_mitiga
 
 ### `value` — Coded state
 
-The characteristic's state for this form. Ternary characteristics: 1 present, P partial, 0 absent. Nominal characteristics: one of that characteristic's allowed categories. Absence (0) is a datum, kept distinct from .NA (inapplicable) and .NR (not yet coded). .TI (tied across instances, added 2026-12-03 with pass geniza-partnership-2026-12-03): for a form coded from several instances, the instances that answer the cell have no single modal state and no split resolves it; each instance's state is given in notes (CONTRIBUTING §4; records/RULINGS-tie-across-instances-2026-11-19.md).
+The characteristic's state for this form. Ternary characteristics: 1 present, P partial, 0 absent. Nominal characteristics: one of that characteristic's allowed categories. Absence (0) is a datum, kept distinct from .NA (inapplicable) and .NR (not recorded in the source; corrected 2026-12-09 from 'not yet coded', which no row has meant: a cell not yet coded has no row). .TI (tied across instances, added 2026-12-03 with pass geniza-partnership-2026-12-03): for a form coded from several instances, the instances that answer the cell have no single modal state and no split resolves it; each instance's state is given in notes (CONTRIBUTING §4; records/RULINGS-tie-across-instances-2026-11-19.md). .NV (no fitting value in the vocabulary, added 2026-12-09): the source addresses the question, and none of the characteristic's allowed values fits what it says; the cell's notes state what the source says and why no value fits. It is not silence (.NR) and not inapplicability (.NA). Ruled by MS, records/RULINGS-instrument-gaps-2026-12-09.md, ruling 1; logbook 1, 2026-12-09 (iv).
 
 - **type** string
 

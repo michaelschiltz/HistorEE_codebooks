@@ -29,7 +29,7 @@ ROOT = Path(__file__).resolve().parent.parent
 PREFIX = {"OF": "organizational_forms",
           "LM": "loss_mitigation_forms",
           "CR": "clearing_records"}
-MISSING = {"", ".NR", ".IL", ".NA", ".TI"}
+MISSING = {"", ".NR", ".IL", ".NA", ".TI", ".NV"}
 
 
 def die(msg: str) -> None:

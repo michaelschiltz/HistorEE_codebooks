@@ -127,7 +127,7 @@ Ruled by MS on 2026-11-18, before the Carrera de Indias batch (logbook 5, 2026-1
 
 ## 4. Coding conventions (the parts referees test)
 
-**Missingness is disaggregated.** Never leave a cell blank. Any field may carry one of three inline tokens, which the schema's `missingValues` treats as missing rather than as a value. A fourth, `.TI`, is declared only in `organizational_forms` and `loss_mitigation_forms`, for the `value` of a form coded from instances (see "Variation across a form's instances" below):
+**Missingness is disaggregated.** Never leave a cell blank. Any field may carry one of three inline tokens, which the schema's `missingValues` treats as missing rather than as a value. Two more are declared only in `organizational_forms` and `loss_mitigation_forms`: `.TI`, for the `value` of a form coded from instances (see "Variation across a form's instances" below), and `.NV`, for a `value` the source answers in terms no allowed value fits (below the table):
 
 | Token | Meaning                            |
 |-------|------------------------------------|
@@ -135,8 +135,13 @@ Ruled by MS on 2026-11-18, before the Carrera de Indias batch (logbook 5, 2026-1
 | `.IL` | present but illegible / damaged    |
 | `.NA` | not applicable to this record type |
 | `.TI` | tied across a form's instances     |
+| `.NV` | no fitting value in the vocabulary |
 
-Conflating these is the single most common way a historical dataset gets discredited. They are three different epistemic states (four where `.TI` is declared), and a blank cell tells you none of them.
+Conflating these is the single most common way a historical dataset gets discredited. They are three different epistemic states (five where `.TI` and `.NV` are declared), and a blank cell tells you none of them. A cell not yet coded has no row at all; no token means "not yet coded" (ruling 1 of `records/RULINGS-instrument-gaps-2026-12-09.md`, which corrected the datapackages' old wording for `.NR`).
+
+**The tradition's own term sits beside the analyst's code, at form level.** Each type row in `vocabularies/<dataset>_type.csv` carries `term`, the term in its own script as the key source writes it (無尽, قراض, עיסקא, *comanda*), and `term_romanised`. They are filled from the cited source, never from memory, and are `.NR` until entered. A term that varies across a form's instances goes in the row's notes in the batch record; a cell's own idiom stays where it was, in an `articulated` quotation. Ruling 4 of `records/RULINGS-instrument-gaps-2026-12-09.md`. Added 2026-12-09 with every row `.NR`: the columns exist, the terms are still to be entered.
+
+**`.NV` is not silence and not inapplicability.** Use it where the source addresses the question and none of the characteristic's allowed values fits what it says: two values at once (`partenrederij MG4`, both customary and private-contract), a state the value set cannot name (`RB3` before `real-estate`), a composite the characteristic admits only one of (`CN2`'s two-part tariff). The cell carries its real `source_ref`, `source_lang` and `source_read`, and `notes` state what the source says and why no value fits. `confidence` is the confidence that no allowed value fits. A child whose applicability depends on a `.NV` parent stays `.NR`, never `.NA`, because the parent's state is unknown in the vocabulary's terms. `.NV` flags the characteristic, not the form: where the same misfit recurs across forms it is evidence for a well-formedness or comparative-concept repair under `CHARACTER-CODING.md` tests 1 and 3, never for forcing the nearest value. Introduced by ruling 1 of `records/RULINGS-instrument-gaps-2026-12-09.md` (logbook 1, 2026-12-09 (iv)); it settles the question logbook 6 left open on 2026-08-08.
 
 A fourth state — the source recording an actual zero — is **not** a fourth token. `0` is a datum, and writing a special string for it would make it indistinguishable from the other three. Where a field could plausibly be either a real zero or an unrecorded absence (typically amounts), pair the literal `0` with a companion `missingness` field (the `example_missingness` pattern in the template) coded `observed` / `not_recorded` / `illegible` / `not_applicable` / `explicit_zero`. `clearing_records` shows both mechanisms in the same two rows — inline tokens on `amount_original` and `payee`, and the field pair on a real zero:
 

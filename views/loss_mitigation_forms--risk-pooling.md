@@ -37,7 +37,7 @@ Mechanism filter: `MC1 = pooling`. **30 forms × 9 characteristics.** This is NO
 | `torinoke_mujin`                  | 0     | .NR   | --    | 0     | 2     | 0     | 2     | 2     | 0     |
 | `widows_fund_scotland`            | --    | 0     | --    | 1     | 2     | 1     | 1     | 1     | --    |
 
-**Missingness.** `--` no row entered · `.NR` not recorded in the source · `.IL` illegible · `.NA` inapplicable · `.TI` tied across instances · `0` an observed absence. These are six different epistemic states and are never collapsed.
+**Missingness.** `--` no row entered · `.NR` not recorded in the source · `.IL` illegible · `.NA` inapplicable · `.TI` tied across instances · `.NV` no fitting value in the vocabulary · `0` an observed absence. These are seven different epistemic states and are never collapsed.
 
 ## Character states
 

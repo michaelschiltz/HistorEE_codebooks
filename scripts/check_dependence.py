@@ -37,7 +37,7 @@ BLOCKING = {
     ("MG3", "MG1"): {"contract", "beneficiary"},
     ("VF2", "VF1"): {"none"},
 }
-MISSING = {".NR", ".IL", ".NA", ".TI"}
+MISSING = {".NR", ".IL", ".NA", ".TI", ".NV"}
 
 
 def load(dataset: Path, vocab: Path):

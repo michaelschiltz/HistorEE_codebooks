@@ -50,7 +50,7 @@ No mechanism filter (this dataset has no mechanism characteristic). **43 forms �
 | `voc_1623`                          | 1     | 2     |
 | `waqf_khayri`                       | .NA   | .NA   |
 
-**Missingness.** `--` no row entered · `.NR` not recorded in the source · `.IL` illegible · `.NA` inapplicable · `.TI` tied across instances · `0` an observed absence. These are six different epistemic states and are never collapsed.
+**Missingness.** `--` no row entered · `.NR` not recorded in the source · `.IL` illegible · `.NA` inapplicable · `.TI` tied across instances · `.NV` no fitting value in the vocabulary · `0` an observed absence. These are seven different epistemic states and are never collapsed.
 
 ## Character states
 

@@ -42,7 +42,7 @@ from build_codebook import md_table  # noqa: E402
 
 # The four states a cell can be in, kept visually distinct in every format.
 NO_ROW = "--"          # the form x characteristic pair was never entered
-MISSING_TOKENS = {".NR", ".IL", ".NA", ".TI"}
+MISSING_TOKENS = {".NR", ".IL", ".NA", ".TI", ".NV"}
 
 # Which vocabularies describe which dataset. Mirrors the registry in
 # scripts/check_dependence.py; a dataset absent here has no characteristic
@@ -173,8 +173,8 @@ def render_md(chars, types, cells, codes, forms, component, mechanism, claim, da
     L.append("")
     L.append(f"**Missingness.** `{NO_ROW}` no row entered · `.NR` not recorded in the "
              "source · `.IL` illegible · `.NA` inapplicable · `.TI` tied across instances · "
-             "`0` an observed absence. "
-             "These are six different epistemic states and are never collapsed.\n")
+             "`.NV` no fitting value in the vocabulary · `0` an observed absence. "
+             "These are seven different epistemic states and are never collapsed.\n")
     L.append("## Character states\n")
     for c in codes:
         m, legend = maps[c]
@@ -253,6 +253,7 @@ def render_tex(chars, types, cells, codes, forms, component, mechanism, claim, d
              r"Missingness is never collapsed: \texttt{--} no row entered, \texttt{.NR} not "
              r"recorded in the source, \texttt{.IL} illegible, \texttt{.NA} inapplicable, "
              r"\texttt{.TI} tied across instances, "
+             r"\texttt{.NV} no fitting value in the vocabulary, "
              r"\texttt{0} an observed absence.}")
     L.append(r"\begin{tabular}{l" + "c" * len(codes) + "}")
     L.append(r"\toprule")

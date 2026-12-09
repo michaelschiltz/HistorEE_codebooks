@@ -1,0 +1,46 @@
+dataset,char_id,units,disagree,alpha_tokens,units_values,alpha_values,source_class,passes
+organizational_forms,AP1,7,3,0.133,1,,primary-transactional 3; secondary 4,comanda-primary-2026-10-27; commenda-primary-2026-09-28; commenda-secondary-2026-09-28; opus55-recode-mutual-pole-2026-09-26
+organizational_forms,AP2,7,0,,0,,mixed 1; primary-transactional 3; secondary 3,comanda-primary-2026-10-27; commenda-primary-2026-09-28; commenda-secondary-2026-09-28; opus55-recode-mutual-pole-2026-09-26
+organizational_forms,AP3,7,2,0.458,2,,primary-transactional 3; secondary 4,comanda-primary-2026-10-27; commenda-primary-2026-09-28; commenda-secondary-2026-09-28; opus55-recode-mutual-pole-2026-09-26
+organizational_forms,AP4,7,0,1.000,1,,.NA 4; primary-transactional 2; secondary 1,comanda-primary-2026-10-27; commenda-primary-2026-09-28; commenda-secondary-2026-09-28; opus55-recode-mutual-pole-2026-09-26
+organizational_forms,CF1,8,0,1.000,8,1.000,primary-transactional 4; secondary 4,comanda-primary-2026-10-27; commenda-primary-2026-09-28; commenda-secondary-2026-09-28; opus55-recode-mutual-pole-2026-09-26; venetian-pass-2026-10-25
+organizational_forms,CF2,7,1,0.735,5,0.000,.NA 2; primary-transactional 3; secondary 2,comanda-primary-2026-10-27; commenda-primary-2026-09-28; commenda-secondary-2026-09-28; opus55-recode-mutual-pole-2026-09-26
+organizational_forms,CF3,8,0,1.000,8,1.000,primary-transactional 4; secondary 4,comanda-primary-2026-10-27; commenda-primary-2026-09-28; commenda-secondary-2026-09-28; opus55-recode-mutual-pole-2026-09-26; venetian-pass-2026-10-25
+organizational_forms,CI1,8,2,0.268,7,0.000,mixed 1; primary-transactional 4; secondary 3,comanda-primary-2026-10-27; commenda-primary-2026-09-28; commenda-secondary-2026-09-28; opus55-recode-mutual-pole-2026-09-26; venetian-pass-2026-10-25
+organizational_forms,CI2,7,3,0.235,1,,mixed 1; primary-transactional 3; secondary 3,comanda-primary-2026-10-27; commenda-primary-2026-09-28; commenda-secondary-2026-09-28; opus55-recode-mutual-pole-2026-09-26
+organizational_forms,CI3,7,1,0.000,0,,primary-transactional 3; secondary 4,comanda-primary-2026-10-27; commenda-primary-2026-09-28; commenda-secondary-2026-09-28; opus55-recode-mutual-pole-2026-09-26
+organizational_forms,CI4,7,0,,0,,primary-transactional 3; secondary 4,comanda-primary-2026-10-27; commenda-primary-2026-09-28; commenda-secondary-2026-09-28; opus55-recode-mutual-pole-2026-09-26
+organizational_forms,CI5,1,0,,1,,primary-transactional 1,comanda-primary-2026-10-27
+organizational_forms,FP1,3,1,0.615,3,0.615,primary-transactional 1; secondary 2,comanda-primary-2026-10-27; opus55-recode-mutual-pole-2026-09-26
+organizational_forms,FP2,3,0,,0,,primary-transactional 1; secondary 2,comanda-primary-2026-10-27; opus55-recode-mutual-pole-2026-09-26
+organizational_forms,FP3,3,2,-0.250,0,,primary-transactional 1; secondary 2,comanda-primary-2026-10-27; opus55-recode-mutual-pole-2026-09-26
+organizational_forms,FP4,3,1,0.545,2,1.000,primary-transactional 1; secondary 2,comanda-primary-2026-10-27; opus55-recode-mutual-pole-2026-09-26
+organizational_forms,LP1,7,4,-0.300,0,,primary-transactional 3; secondary 4,comanda-primary-2026-10-27; commenda-primary-2026-09-28; commenda-secondary-2026-09-28; opus55-recode-mutual-pole-2026-09-26
+organizational_forms,LP2,7,3,0.339,2,0.000,mixed 1; primary-transactional 3; secondary 3,comanda-primary-2026-10-27; commenda-primary-2026-09-28; commenda-secondary-2026-09-28; opus55-recode-mutual-pole-2026-09-26
+organizational_forms,LP3,7,1,0.480,1,0.000,primary-transactional 3; secondary 4,comanda-primary-2026-10-27; commenda-primary-2026-09-28; commenda-secondary-2026-09-28; opus55-recode-mutual-pole-2026-09-26
+organizational_forms,LR1,7,2,0.458,2,,primary-transactional 3; secondary 4,comanda-primary-2026-10-27; commenda-primary-2026-09-28; commenda-secondary-2026-09-28; opus55-recode-mutual-pole-2026-09-26
+organizational_forms,LR2,7,0,1.000,6,1.000,primary-transactional 3; secondary 4,comanda-primary-2026-10-27; commenda-primary-2026-09-28; commenda-secondary-2026-09-28; opus55-recode-mutual-pole-2026-09-26
+organizational_forms,LR3,7,2,0.536,7,0.536,primary-transactional 3; secondary 4,comanda-primary-2026-10-27; commenda-primary-2026-09-28; commenda-secondary-2026-09-28; opus55-recode-mutual-pole-2026-09-26
+organizational_forms,LR4,7,4,0.119,5,0.333,primary-transactional 3; secondary 4,comanda-primary-2026-10-27; commenda-primary-2026-09-28; commenda-secondary-2026-09-28; opus55-recode-mutual-pole-2026-09-26
+organizational_forms,LR5,7,4,0.133,1,,.NA 3; primary-transactional 2; secondary 2,comanda-primary-2026-10-27; commenda-primary-2026-09-28; commenda-secondary-2026-09-28; opus55-recode-mutual-pole-2026-09-26
+organizational_forms,LR6,8,0,1.000,6,1.000,.NA 1; primary-transactional 4; secondary 3,comanda-primary-2026-10-27; commenda-primary-2026-09-28; commenda-secondary-2026-09-28; opus55-recode-mutual-pole-2026-09-26; venetian-pass-2026-10-25
+organizational_forms,MG1,3,0,1.000,3,1.000,primary-transactional 1; secondary 2,comanda-primary-2026-10-27; opus55-recode-mutual-pole-2026-09-26
+organizational_forms,MG2,3,1,0.545,2,1.000,mixed 1; primary-transactional 1; secondary 1,comanda-primary-2026-10-27; opus55-recode-mutual-pole-2026-09-26
+organizational_forms,MG3,3,0,1.000,1,,.NA 2; secondary 1,comanda-primary-2026-10-27; opus55-recode-mutual-pole-2026-09-26
+organizational_forms,MG4,3,0,1.000,3,1.000,primary-transactional 1; secondary 2,comanda-primary-2026-10-27; opus55-recode-mutual-pole-2026-09-26
+organizational_forms,TS1,3,1,0.444,2,,primary-transactional 1; secondary 2,comanda-primary-2026-10-27; opus55-recode-mutual-pole-2026-09-26
+organizational_forms,TS2,8,0,1.000,8,1.000,primary-transactional 4; secondary 4,comanda-primary-2026-10-27; commenda-primary-2026-09-28; commenda-secondary-2026-09-28; opus55-recode-mutual-pole-2026-09-26; venetian-pass-2026-10-25
+organizational_forms,TS3,3,1,0.000,0,,primary-transactional 1; secondary 2,comanda-primary-2026-10-27; opus55-recode-mutual-pole-2026-09-26
+organizational_forms,TS4,3,1,0.545,2,0.000,primary-transactional 1; secondary 2,comanda-primary-2026-10-27; opus55-recode-mutual-pole-2026-09-26
+organizational_forms,ALL,186,40,0.742,90,0.878,.NA 12; mixed 5; primary-transactional 77; secondary 92,comanda-primary-2026-10-27; commenda-primary-2026-09-28; commenda-secondary-2026-09-28; opus55-recode-mutual-pole-2026-09-26; venetian-pass-2026-10-25
+loss_mitigation_forms,MB3,6,0,,6,,primary-transactional 4; secondary 2,comanda-primary-2026-10-27; commenda-primary-2026-09-28; commenda-secondary-2026-09-28; venetian-pass-2026-10-25
+loss_mitigation_forms,MC1,7,0,,7,,primary-transactional 5; secondary 2,comanda-primary-2026-10-27; commenda-primary-2026-09-28; commenda-secondary-2026-09-28; venetian-pass-2026-10-25
+loss_mitigation_forms,PR1,7,0,,7,,primary-transactional 5; secondary 2,comanda-primary-2026-10-27; commenda-primary-2026-09-28; commenda-secondary-2026-09-28; venetian-pass-2026-10-25
+loss_mitigation_forms,PY0,5,0,,0,,.NA 3; primary-transactional 2,comanda-primary-2026-10-27; commenda-primary-2026-09-28; commenda-secondary-2026-09-28
+loss_mitigation_forms,RB1,7,0,1.000,7,1.000,primary-transactional 5; secondary 2,comanda-primary-2026-10-27; commenda-primary-2026-09-28; commenda-secondary-2026-09-28; venetian-pass-2026-10-25
+loss_mitigation_forms,RB2,6,2,0.511,4,1.000,primary-transactional 4; secondary 2,comanda-primary-2026-10-27; commenda-primary-2026-09-28; commenda-secondary-2026-09-28; venetian-pass-2026-10-25
+loss_mitigation_forms,RB3,5,4,-0.029,3,0.091,primary-transactional 3; secondary 2,comanda-primary-2026-10-27; commenda-primary-2026-09-28; commenda-secondary-2026-09-28
+loss_mitigation_forms,RB4,6,0,,6,,primary-transactional 4; secondary 2,comanda-primary-2026-10-27; commenda-primary-2026-09-28; commenda-secondary-2026-09-28; venetian-pass-2026-10-25
+loss_mitigation_forms,VF1,5,3,0.069,1,0.000,primary-transactional 3; secondary 2,comanda-primary-2026-10-27; commenda-primary-2026-09-28; commenda-secondary-2026-09-28
+loss_mitigation_forms,VF2,3,2,-0.250,1,,primary-transactional 2; secondary 1,comanda-primary-2026-10-27; commenda-primary-2026-09-28; commenda-secondary-2026-09-28
+loss_mitigation_forms,ALL,57,11,0.788,42,0.919,.NA 3; primary-transactional 37; secondary 17,comanda-primary-2026-10-27; commenda-primary-2026-09-28; commenda-secondary-2026-09-28; venetian-pass-2026-10-25

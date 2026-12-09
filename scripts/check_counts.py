@@ -74,7 +74,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 REC = ROOT / "records"
-MISSING = {".NR", ".IL", ".NA", ".TI"}
+MISSING = {".NR", ".IL", ".NA", ".TI", ".NV"}
 ROMAN = {"I": "1", "II": "2", "III": "3", "IV": "4"}
 
 # --- Passes ---------------------------------------------------------------

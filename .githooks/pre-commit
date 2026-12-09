@@ -74,9 +74,10 @@ if echo "$staged" | grep -qE '^(records/|scripts/check_counts\.py$)'; then
 fi
 
 # --- 3. generated files ----------------------------------------------------------------
-echo "$staged" | grep -qE '^(datasets/|vocabularies/|views/|scripts/build_)' || exit $fail
+echo "$staged" | grep -qE '^(datasets/|vocabularies/|views/|scripts/build_|scripts/agreement\.py$|logbook/4-appendix-agreement\.csv$)' || exit $fail
 
 "$PY" scripts/build_codebook.py --check >/dev/null || fail=1
+"$PY" scripts/agreement.py --check >/dev/null || fail=1   # generated from recodings.csv (2026-12-09)
 
 for f in views/*.md views/*.tex; do
   [ -f "$f" ] || continue
@@ -93,6 +94,7 @@ if [ "$fail" -ne 0 ]; then
 pre-commit: a check failed (see above). If it is a generated file:
   codebook.md and views/ are never edited by hand: edit datapackage.json, data.csv or the
   vocabulary, run scripts/build_codebook.py and/or scripts/build_views.py, and stage the result.
+  logbook/4-appendix-agreement.csv is generated from recodings.csv: run scripts/agreement.py.
 MSG
   exit 1
 fi

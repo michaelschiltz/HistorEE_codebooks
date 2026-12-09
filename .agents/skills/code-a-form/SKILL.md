@@ -2,7 +2,7 @@
 name: "code-a-form"
 description: "Code a new institutional form into the HistorEE_codebooks matrix from uploaded literature. Use when adding a form to loss_mitigation_forms or organizational_forms, extracting codings from sources, proposing data.csv rows, or when the user uploads literature about a specific institution (tontine, kō/mujin, confraternity fund, waqf, commenda, etc.) and asks for codings."
 metadata:
-  version: "2026-12-05.3"
+  version: "2026-12-09.1"
   canonical: "HistorEE_codebooks/.agents/skills/code-a-form"
 ---
 
@@ -78,7 +78,9 @@ Code only from the uploaded literature and the vault. If you find yourself writi
 
 ### Missingness is the whole discipline
 
-`.NR` not recorded in the source · `.IL` illegible · `.NA` not applicable · `0` an observed absence. Four different epistemic states, never collapsed.
+`.NR` not recorded in the source · `.IL` illegible · `.NA` not applicable · `.TI` tied across instances · `.NV` no fitting value in the vocabulary · `0` an observed absence. Different epistemic states, never collapsed.
+
+**Where the source answers but no allowed value fits, the cell is `.NV`, not `.NR`.** State in `notes` what the source says and why no value fits; never force the nearest value (`CONTRIBUTING.md` §4).
 
 **A source that does not address a question yields `.NR`, never `0`.** This is the single most common way to wreck the dataset. `bazacle_mill AP1` and `asiento_averia AP1` are `.NR` because neither author asks the question, not because the answer is no.
 
@@ -145,7 +147,7 @@ Three parts, always, and a fourth when the batch reads primary documents in full
 
 Emit a CSV fragment with the dataset's exact columns and **placeholder record IDs** (`LM-XXXX-01`, `LM-XXXX-02`, …). Never assign real IDs: parallel threads coding different forms will collide, and `frictionless` will not catch it because uniqueness passes within each fragment. The maintainer assigns IDs at merge.
 
-Also emit the proposed row(s) for `vocabularies/<dataset>_type.csv` if the form is new to the census.
+Also emit the proposed row(s) for `vocabularies/<dataset>_type.csv` if the form is new to the census, with `term` (the tradition's own term in its own script, as the key source writes it) and `term_romanised` (its romanisation, the source's or a standard system named in `notes`); `.NR` where the source gives none.
 
 Every row carries `coder=ai`. Every row carries either a real short citation in `source_ref` or `[verify]`.
 

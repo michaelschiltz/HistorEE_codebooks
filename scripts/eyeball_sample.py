@@ -48,7 +48,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 RECORD = ROOT / "records" / "instances-2026-11-03.csv"
 PER_STRATUM = 10
-ABSENT_TOKENS = {".NR", ".NA", ".TI", ""}
+ABSENT_TOKENS = {".NR", ".NA", ".TI", ".NV", ""}
 
 # Question put to the reader for each field. The same wording serves a field
 # whether the record holds a value or a coded absence, so the sheet does not

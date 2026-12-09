@@ -2,7 +2,7 @@
   "name": "loss_mitigation_forms",
   "title": "Loss-mitigation forms — feature coding",
   "description": "PROVISIONAL / PARTLY ASSISTANT-CODED seed dataset. A morphological coding of arrangements that mitigate loss WITHOUT an entity, sorted by Harris's (2023) three-way distinction: allocation (risk assigned to a named party by contract - sea loan, bottomry, respondentia, commenda), spreading (transferred to third parties for a premium - marine insurance), and pooling (mutualised among stakeholders - general average, averia, ko/mujin, confraternity funds). Harris's own open question - under which conditions risk was spread as opposed to pooled or allocated - is what MC1 is for. Stored long/tidy. Carries the same WP1 component vocabulary as organizational_forms, so the packages join at component level. RULE: a characteristic lives in exactly one dataset; forms suffixed _alloc are cross-references to organizational_forms entries, coded here only on loss-allocation characteristics and never on the entity characteristics coded there. Rows with coder 'ai' are provisional.",
-  "version": "0.11.0",
+  "version": "0.12.0",
   "licenses": [
     {
       "name": "CC-BY-4.0",
@@ -36,7 +36,8 @@
           ".NR",
           ".IL",
           ".NA",
-          ".TI"
+          ".TI",
+          ".NV"
         ],
         "fields": [
           {
@@ -66,7 +67,7 @@
             "name": "value",
             "type": "string",
             "title": "Coded state",
-            "description": "The characteristic's state for this form. Ternary characteristics: 1 present, P partial, 0 absent. Nominal characteristics: one of that characteristic's allowed categories. Absence (0) is a datum, kept distinct from .NA (inapplicable) and .NR (not yet coded). .TI (tied across instances, added 2026-12-03 with pass geniza-partnership-2026-12-03): for a form coded from several instances, the instances that answer the cell have no single modal state and no split resolves it; each instance's state is given in notes (CONTRIBUTING §4; records/RULINGS-tie-across-instances-2026-11-19.md)."
+            "description": "The characteristic's state for this form. Ternary characteristics: 1 present, P partial, 0 absent. Nominal characteristics: one of that characteristic's allowed categories. Absence (0) is a datum, kept distinct from .NA (inapplicable) and .NR (not recorded in the source; corrected 2026-12-09 from 'not yet coded', which no row has meant: a cell not yet coded has no row). .TI (tied across instances, added 2026-12-03 with pass geniza-partnership-2026-12-03): for a form coded from several instances, the instances that answer the cell have no single modal state and no split resolves it; each instance's state is given in notes (CONTRIBUTING §4; records/RULINGS-tie-across-instances-2026-11-19.md). .NV (no fitting value in the vocabulary, added 2026-12-09): the source addresses the question, and none of the characteristic's allowed values fits what it says; the cell's notes state what the source says and why no value fits. It is not silence (.NR) and not inapplicability (.NA). Ruled by MS, records/RULINGS-instrument-gaps-2026-12-09.md, ruling 1; logbook 1, 2026-12-09 (iv)."
           },
           {
             "name": "confidence",
@@ -223,7 +224,8 @@
           ".NR",
           ".IL",
           ".NA",
-          ".TI"
+          ".TI",
+          ".NV"
         ],
         "fields": [
           {

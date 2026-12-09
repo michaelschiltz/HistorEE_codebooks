@@ -154,6 +154,8 @@ def build(dataset_dir: Path, check: bool = False) -> Path:
     ]
     if ".TI" in missing:  # declared only where forms are coded from instances (2026-12-03)
         tokens.append(["`.TI`", "tied across instances: no single modal state; each instance's state in `notes`"])
+    if ".NV" in missing:  # no fitting value in the vocabulary (2026-12-09)
+        tokens.append(["`.NV`", "no fitting value: the source answers, but no allowed value fits; what it says is in `notes`"])
     for line in md_table(["Token", "Meaning"], tokens):
         w(line)
     w("\n> `.ZERO` is **not** here: a source-recorded zero is the value `0`, a datum, "
