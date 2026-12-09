@@ -55,6 +55,16 @@ All notable, dataset-level changes are recorded here. This is the human-readable
 - The `guild_box_brabant` entry (`loss_mitigation_forms` 0.2.2) says "after five forms whose `MC1` could not be set because they pool assets while moving no peril". That overstates a pattern the 2026-08-12 audit took apart (logbook 4): `MC1` was then `.NR` on four forms, for three unlike reasons. Recorded here because the history is not rewritten. Today it is `.NR` on six, four of them for no peril at issue, three of those `same-persons` (logbook 4, 2026-10-21).
 - Zenodo concept DOI in `README.md` and `CITATION.cff` corrected from 10.5281/zenodo.1462909 (the 2018 `even-keel` codebooks record, carried over from the predecessor repository) to 10.5281/zenodo.21341360.
 
+### Flagged, not changed
+
+- **Four gaps between the instrument and the literature on coding comparative data**, recorded in logbook 1, 2026-12-09 (iii) for decision:
+  1. `.NR` is defined as "not yet coded" in both datapackages and as "not recorded in the source" everywhere else. It also still stands in for "the vocabulary has no fitting value", a use flagged in logbook 6 on 2026-08-08 and never decided.
+  2. No chance-corrected agreement statistic is computed per characteristic.
+  3. No distance rule is declared for similarity claims on the component sets. It should be fixed, with a sensitivity test, before the first such claim, for the same reason as rule 2 of `CHARACTER-CODING.md`.
+  4. The source's own term has no structured field in `organizational_forms` or `loss_mitigation_forms`.
+
+  No value, schema or version changes.
+
 ## loss_mitigation_forms — 2026-12-08 (ii)
 
 **`kaijogin` `LS3` coded after all: MS reopened ruling 2, and the frozen `.NR` cell goes in as `LM-0882`. The ten earlier rows' notes are corrected by recoding.**
