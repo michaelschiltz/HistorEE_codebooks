@@ -37,6 +37,7 @@ All notable, dataset-level changes are recorded here. This is the human-readable
 
 ### Changed
 
+- **Pass `nv-token-sweep-2026-12-09` adjudicated by MS** (`records/RULINGS-nv-token-sweep-2026-12-09.md`; logbook 1, 2026-12-09 (vi)). A second sweep of all `.NR` cells found no other cell left behind by a value-set widening, and six misfits the first keyword list missed: five recoded `.NR` → `.NV` (`OF-0507`, `LM-0083`, `LM-0220`, `LM-0260`, `LM-0626`), `LM-0736` kept `.NR`. `.NV` now stands on 10 and 32 cells. No version change.
 - **Pass `nv-token-2026-12-09` adjudicated by MS** (`records/RULINGS-nv-token-adjudication-2026-12-09.md`; logbook 1, 2026-12-09 (v)). 37 cells are recoded `.NR` → `.NV`, the first in `data.csv` (9 in `organizational_forms`, 28 in `loss_mitigation_forms`). `LM-0123` (`ko_mochiyori_yutsu_1876` `RB3`) is overruled to `real-estate`: a cell missed when `RB3` was widened on 2026-08-12. `OF-0992` keeps `.NR`. No version change.
 - **The four gaps flagged on 2026-12-09 are ruled and applied** (`records/RULINGS-instrument-gaps-2026-12-09.md`; logbook 1, 2026-12-09 (iv); logbooks 3 and 4 of the same date). **`organizational_forms` 0.14.0 → 0.15.0, `loss_mitigation_forms` 0.11.0 → 0.12.0**: both widen `missingValues`, on the precedent of 2026-12-03.
   1. **`.NR` and `.NV`.**

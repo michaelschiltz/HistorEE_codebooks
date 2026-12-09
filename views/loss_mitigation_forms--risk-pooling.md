@@ -32,7 +32,7 @@ Mechanism filter: `MC1 = pooling`. **30 forms × 9 characteristics.** This is NO
 | `ko_yamakuni_1555`                | 0     | .NR   | --    | .NR   | 2     | 0     | 2     | 2     | .NR   |
 | `she_death_aid`                   | 2     | .NR   | .NR   | 0     | 2     | 0     | 1     | 1     | 3     |
 | `tontine`                         | --    | --    | --    | --    | 2     | .NR   | --    | --    | --    |
-| `tontine_en_1693`                 | 1     | 0     | --    | 0     | 2     | 0     | 2     | 1     | .NR   |
+| `tontine_en_1693`                 | 1     | 0     | --    | 0     | 2     | 0     | 2     | 1     | .NV   |
 | `tontine_fr_royal`                | --    | 0     | --    | 0     | 2     | P     | 2     | --    | --    |
 | `torinoke_mujin`                  | 0     | .NR   | --    | 0     | 2     | 0     | 2     | 2     | 0     |
 | `widows_fund_scotland`            | --    | 0     | --    | 1     | 2     | 1     | 1     | 1     | --    |
