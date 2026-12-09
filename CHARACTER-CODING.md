@@ -87,7 +87,7 @@ Note that counting **distinct signatures** does not test redundancy: *n* forms w
 
 ## References
 
-Full records, DOI-verified, in the Zotero collection `method — typology and character coding`.
+Full records, DOI-verified, in the Zotero collection `HistorEE — coding categories and their legitimation / 6 typology and character coding`.
 
 **Character individuation and independence**
 
