@@ -37,6 +37,7 @@ All notable, dataset-level changes are recorded here. This is the human-readable
 
 ### Changed
 
+- **The WP1 set declared a comparative concept, and a milieu test added for WP1 claims**, both ruled by MS (`records/RULINGS-wp1-concept-and-milieu-2026-12-09.md`; logbook 1, 2026-12-09 (viii)). `CHARACTER-CODING.md` states that both component sets are comparative concepts, and rule 5 gains a third sensitivity test: a WP1 similarity claim must hold on pairs that share `MB1` and on pairs that do not. `AGENTS.md` and `ONBOARDING.md` §3.4 updated. No data change.
 - `CHARACTER-CODING.md`: two passages from Fauquet (1939), read in full. One in "What comparable datasets have learned": types by function break on hybrid forms, which coding profiles under declared conventions answers. One in "What the sets leave out": milieu (`MB1`) is in neither set. References gain Fauquet, ILO 1934 and Šalčius 1936. Logbook 1, 2026-12-09 (vii). No data change.
 - **Pass `nv-token-sweep-2026-12-09` adjudicated by MS** (`records/RULINGS-nv-token-sweep-2026-12-09.md`; logbook 1, 2026-12-09 (vi)). A second sweep of all `.NR` cells found no other cell left behind by a value-set widening, and six misfits the first keyword list missed: five recoded `.NR` → `.NV` (`OF-0507`, `LM-0083`, `LM-0220`, `LM-0260`, `LM-0626`), `LM-0736` kept `.NR`. `.NV` now stands on 10 and 32 cells. No version change.
 - **Pass `nv-token-2026-12-09` adjudicated by MS** (`records/RULINGS-nv-token-adjudication-2026-12-09.md`; logbook 1, 2026-12-09 (v)). 37 cells are recoded `.NR` → `.NV`, the first in `data.csv` (9 in `organizational_forms`, 28 in `loss_mitigation_forms`). `LM-0123` (`ko_mochiyori_yutsu_1876` `RB3`) is overruled to `real-estate`: a cell missed when `RB3` was widened on 2026-08-12. `OF-0992` keeps `.NR`. No version change.
@@ -70,7 +71,6 @@ All notable, dataset-level changes are recorded here. This is the human-readable
 
 ### Flagged, not changed
 
-- **Whether a WP1 similarity claim must also be checked within `MB1` classes**, so that a similarity does not track milieu rather than mechanism (Fauquet 1939; logbook 1, 2026-12-09 (vii)). Not ruled.
 - **Four gaps between the instrument and the literature on coding comparative data**, recorded in logbook 1, 2026-12-09 (iii) for decision:
   1. `.NR` is defined as "not yet coded" in both datapackages and as "not recorded in the source" everywhere else. It also still stands in for "the vocabulary has no fitting value", a use flagged in logbook 6 on 2026-08-08 and never decided.
   2. No chance-corrected agreement statistic is computed per characteristic.
