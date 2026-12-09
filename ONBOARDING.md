@@ -88,7 +88,7 @@ With enough characteristics any two forms separate; that is Watanabe's ugly duck
 - **WP1 — management of loss** (the individual's trajectory): owner shielding, outcome coupling, loss sharing, risk pooling. Eight characteristics.
 - **Twelve characteristics are `none` in both**: description only, never part of a comparative claim.
 
-Three rules follow and are not optional. No comparative claim runs on all 33 characteristics. The set a claim runs on is fixed before the coding it is tested on. And `none` is not a holding pen: promoting a characteristic into a set is a theoretical claim needing the same justification as adding one. Each component has its own generated view in `views/`; read the second line of any view, which states its filter, before trusting it.
+Four rules follow and are not optional. No comparative claim runs on all 33 characteristics. The set a claim runs on is fixed before the coding it is tested on. `none` is not a holding pen: promoting a characteristic into a set is a theoretical claim needing the same justification as adding one. And the two-letter prefixes (`LP`, `AP`, `LR` and so on) are filing addresses, not groupings: components cut across them, so nothing comparative may be read off a facet. Why the instrument has this shape, and the literature that legitimates it, is gathered in the vault's `MOC - The coding instrument and its rationale` and in the Zotero collection `HistorEE — coding categories and their legitimation`. Each component has its own generated view in `views/`; read the second line of any view, which states its filter, before trusting it.
 
 ### 3.5 Coding conventions a newcomer gets wrong first
 

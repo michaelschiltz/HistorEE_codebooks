@@ -68,6 +68,9 @@ Twelve characteristics carry `none` in both (`CI5`, split from `CI1` on 2026-10-
 1. **No comparative claim runs on the full 33.** State which component set it runs on. A claim spanning both sets must say so and say why.
 2. **The set is declared before the coding it will be used on**, not assembled afterwards from whatever separated well. This is the falsifiability commitment; retrospective selection destroys it.
 3. **`none` is not a holding pen.** A characteristic is `none` because the theory makes no prediction about it, and moving one into a component set is a theoretical claim requiring the same justification as adding a characteristic.
+4. **A facet is a filing address, not a weighting.** The two-letter prefixes (`LP`, `AP`, `TS`, `CI`, `LR`, `MG`, `FP`, `CF`) name the facet a characteristic is filed in, a rough anatomy that carries no theory. Components cut across facets: owner shielding is `AP3` and `LR1`, loss sharing `LR3` and `CF2`. No comparative claim may group, sum, count or cluster by facet, since that is an undeclared weighting. Codes are numbered in order of entry, so adjacency means nothing (`LR6` was added after `LR2`–`LR5`). Logbook 1, 2026-12-09.
+
+**What the sets leave out.** Governance, meaning who decides for the fund, is in neither set: `MG1`–`MG4` are `none`, and only outcome coupling (`LR2`, `LR6`) touches the decision-maker. Standard definitions of the corporation count governance as defining (delegated management in the *Anatomy of Corporate Law*, managerial hierarchy in Harris), so this is where the census departs furthest from them. It is a choice, because the theory predicts nothing about governance mode as such, and `MG2` cannot yet express managerial hierarchy (logbook 1, 2026-09-07 and 2026-12-09).
 
 ## What this means in practice
 
