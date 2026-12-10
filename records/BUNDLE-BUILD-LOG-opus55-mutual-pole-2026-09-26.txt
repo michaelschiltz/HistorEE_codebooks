@@ -1,0 +1,316 @@
+copied HistorEE_codebooks at 2b5f634f -- 92 tracked file(s)
+  93 file(s) excluded by the standing floor (.git, __pycache__, proposed*, *.tar)
+  1 UNTRACKED file(s) in HistorEE_codebooks were NOT copied -- read this list before handing over the bundle:
+    - .claude/settings.local.json
+  ^ anything here the coder legitimately needs belongs in the repo, committed, not copied into the bundle by hand.
+  stripped column 'exemplar' from loss_mitigation_characteristic.csv
+  removed from 2. data inclusion and exclusion.md: ## 2026-09-04 — ai — `avariz_vakfi` and `bruderschaft_salzburg` in; `confraternita` created as an umbrella and deliberately not coded
+  removed from 4. tests done and results used or discarded.md: ## 2026-09-04 — ai — the zero-instance set was computed on purpose, one value was filled and three were reached and refused
+  removed from 5. quality and nature of sources.md: ## 2026-09-04 — ai — five sources read in full, one OCR substitution class that would have produced a false absence, and the Kars/Kıvrım dependence confirmed from both sides
+  removed from 6. other.md: ## 2026-09-04 — ai — the `organizational_forms` `source_lang` enum had no `tr`, and it blocked the batch rather than merely annoying it
+  removed from 6. other.md: ## 2026-09-04 (ii) — ai — six vocabulary and schema strains recorded, none repaired
+  removed 46 row(s) for avariz_fund, avariz_vakfi, avariz_vakfi_kirkcesme, bruderschaft_salzburg from loss_mitigation_forms/data.csv
+  removed 64 row(s) for avariz_fund, avariz_vakfi, avariz_vakfi_kirkcesme, bruderschaft_salzburg from organizational_forms/data.csv
+  removed clearing_records/codebook.md (row counts would betray the removal)
+  removed loss_mitigation_forms/codebook.md (row counts would betray the removal)
+  removed organizational_forms/codebook.md (row counts would betray the removal)
+  removed 2 vocabulary row(s) for avariz_fund, avariz_vakfi, avariz_vakfi_kirkcesme, bruderschaft_salzburg from vocabularies/loss_mitigation_type.csv (key_source states the reasoning under test)
+  removed 2 vocabulary row(s) for avariz_fund, avariz_vakfi, avariz_vakfi_kirkcesme, bruderschaft_salzburg from vocabularies/organizational_form_type.csv (key_source states the reasoning under test)
+  removed views/loss_mitigation_forms--risk-pooling-2026-08-19.pdf (it tabulates the withheld rows)
+  removed views/loss_mitigation_forms--risk-pooling-2026-08-19.tex (it tabulates the withheld rows)
+  removed views/loss_mitigation_forms--risk-pooling.tex (it tabulates the withheld rows)
+  regenerated 1 view(s) for loss_mitigation_forms from the scrubbed data.csv
+  regenerated 9 view(s) for organizational_forms from the scrubbed data.csv
+  removed CHANGELOG.md (it records the reasoning under test)
+copied myfoamrepo at b93b2ae6 -- 691 tracked file(s)
+  406 file(s) excluded by the standing floor (.git, __pycache__, proposed*, *.tar)
+  removed note: A perfectly correlated peril leaves only the time average
+  removed note: A scheme for extending the cooperative pooling census
+  removed note: ASI epigraphy and the published corpora
+  removed note: Academia Sinica IHP - the Grand Secretariat archives in Taipei
+  removed note: Acta Turcarum - the Ottoman series at Dubrovnik
+  removed note: Antwerp schepenregisters and the regesten
+  removed note: Archief Ieper - one charter and five accounts
+  removed note: Archief van de Stad Brussel
+  removed note: Archiv der Hansestadt Lubeck
+  removed note: Archives de Paris and the fire of 1871
+  removed note: Archives departementales de l'Herault - Montpellier
+  removed note: Archives departementales de la Gironde - Bordeaux
+  removed note: Archives departementales de la Haute-Garonne
+  removed note: Archives departementales de la Loire-Atlantique - Nantes
+  removed note: Archives departementales de la Seine-Maritime - Rouen
+  removed note: Archives departementales des Bouches-du-Rhone - Marseille
+  removed note: Archives departementales du Nord - the Chambre des comptes de Lille
+  removed note: Archives diplomatiques - La Courneuve and Nantes
+  removed note: Archives municipales de Bayonne - the Basque coast
+  removed note: Archives nationales - Paris and Pierrefitte
+  removed note: Archives nationales d'outre-mer - Aix-en-Provence
+  removed note: Archives nationales du monde du travail - Roubaix
+  removed note: Archivio Apostolico Vaticano
+  removed note: Archivio Storico Assicurazioni Generali - Trieste
+  removed note: Archivio Storico del Banco di Napoli
+  removed note: Archivio Storico del Monte dei Paschi di Siena
+  removed note: Archivio di Stato di Firenze
+  removed note: Archivio di Stato di Genova
+  removed note: Archivio di Stato di Lucca
+  removed note: Archivio di Stato di Milano - the Banco di Sant'Ambrogio
+  removed note: Archivio di Stato di Napoli
+  removed note: Archivio di Stato di Palermo
+  removed note: Archivio di Stato di Pisa
+  removed note: Archivio di Stato di Prato - the Datini archive
+  removed note: Archivio di Stato di Roma - the luoghi di monte
+  removed note: Archivio di Stato di Venezia
+  removed note: Archivo Foral de Bizkaia - the Consulado de Bilbao
+  removed note: Archivo General de Indias - Sevilla
+  removed note: Archivo General de Simancas
+  removed note: Archivo Historico Nacional - Madrid
+  removed note: Archivo Historico Provincial de Cadiz - notarial protocols and the Consulado
+  removed note: Archivo Historico Provincial de Sevilla - notarial protocols
+  removed note: Archivo de la Corona de Aragon - Barcelona
+  removed note: Arxiu Historic de Protocols de Barcelona
+  removed note: Arxiu del Regne de Mallorca
+  removed note: Arxiu del Regne de Valencia
+  removed note: Asiatisk Kompagni and the Danish trading companies
+  removed note: Averijgrossen - the general average adjudications
+  removed note: BT 41 BT 31 and the company files
+  removed note: Ba County archive - Sichuan Provincial Archives
+  removed note: Bank of Japan Currency Museum - the Senpeikan documents
+  removed note: Bayerisches Hauptstaatsarchiv - Munchen
+  removed note: Begijnhof archives - where the beguinages records are
+  removed note: Belgian archives online - the access layers
+  removed note: BelgicaPress and KBR - the thin full-text layer
+  removed note: Bergen and the Hanseatic Kontor
+  removed note: Berlin - the Turfan collection
+  removed note: Bodleian Library - the Oxford Genizah fragments
+  removed note: Bodmerei - where the German bottomry records are
+  removed note: Books are imaged and documents are not - the Japanese digital split
+  removed note: Bristol Archives
+  removed note: British Library - the India Office Records
+  removed note: British Library - the Stein collection
+  removed note: British archives online - the access layers
+  removed note: C 66 - the Patent Rolls and the charters
+  removed note: CODH datasets - the open machine-learning layer
+  removed note: Cairo - what the Geniza trip does and does not need
+  removed note: Cairo Geniza - the deposit and its survival rule
+  removed note: Cambridge University Library - the Taylor-Schechter Genizah Collection
+  removed note: Casa di San Giorgio - the Genoese public debt archive
+  removed note: Centrum for Naringslivshistoria - Stockholm
+  removed note: Chambre de commerce de Marseille - the 1599 archive
+  removed note: Chancery and the equity pleadings
+  removed note: Chettiar banking - the enquiry is public and the account books are not
+  removed note: Chinese archives - the Qing record divided by a sale and a strait
+  removed note: Chinese contracts - the private document boom and the market that feeds it
+  removed note: Chinese genealogies - Shanghai Library and FamilySearch
+  removed note: Chit funds and kuri - a living rotating association with no historical archive
+  removed note: Consulado de Burgos - the universidad de mercaderes
+  removed note: Croatian archives online - ARHiNET and the access layer
+  removed note: DHARMA - an ERC Synergy project that produced a TEI corpus of inscriptions
+  removed note: Danxin archives - National Taiwan University
+  removed note: Delpher - the full-text layer
+  removed note: Desolate Boedelkamer - Amsterdam
+  removed note: Deutsches Zeitungsportal - the German full-text layer
+  removed note: Digitalarkivet and the Norwegian archives
+  removed note: Drzavni arhiv u Dubrovniku
+  removed note: Drzavni arhiv u Splitu and the Dalmatian notariates
+  removed note: Drzavni arhiv u Zadru
+  removed note: Dunhuang she associations - bylaws for a funeral fund
+  removed note: Dutch archives online - the access layers
+  removed note: Duvel-i Ecnebiye - the Istanbul side of the Ragusan relationship
+  removed note: Echigo - the NIJL fonds behind the census's Echigo rows
+  removed note: FS - the Registry of Friendly Societies
+  removed note: FelixArchief - Antwerp city archive
+  removed note: First Historical Archives of China - Beijing
+  removed note: FranceArchives and the French access layers
+  removed note: Friedberg Genizah Project and Ktiv - the image union layer
+  removed note: Fuggerarchiv - Dillingen
+  removed note: Gallica and RetroNews - the French full-text layer
+  removed note: Geheimes Staatsarchiv Preussischer Kulturbesitz - Berlin
+  removed note: Gemeentearchief Zaanstad - the partenrederij country
+  removed note: Genchi hozon - keeping documents where they are
+  removed note: Geniza partnership documents - where the census's isqa and qirad evidence sits
+  removed note: German archives online - the federal access layers
+  removed note: Guild stele inscriptions - the huiguan's surviving record
+  removed note: Guildhall Library and the City livery companies
+  removed note: Gurema - the insolvent estate distributed among creditors
+  removed note: HCA - the High Court of Admiralty
+  removed note: Handoff - the non-European archive survey
+  removed note: Hanse documents on the Memory of the World register
+  removed note: Het Scheepvaartmuseum - Amsterdam
+  removed note: Het Utrechts Archief
+  removed note: Historiographical Institute - the Shiryo Hensanjo and the Dai Nihon series
+  removed note: Historisches Archiv der Stadt Koln and the 2009 collapse
+  removed note: Hof van Holland - the civil litigation record
+  removed note: Hrvatski drzavni arhiv - Zagreb
+  removed note: Huizhou documents - the largest private contract corpus
+  removed note: IDP - the digital reunification of a dispersed archive
+  removed note: IISG and NEHA - Amsterdam
+  removed note: ISAM Library Archive - the court register image collection
+  removed note: Indian inscriptions - the endowment recorded in stone
+  removed note: Indian merchant account books - bahi khata and kadai kanakku
+  removed note: Insolvente Boedelskamer - Antwerp
+  removed note: Institut fur Stadtgeschichte Frankfurt
+  removed note: Institute of Oriental Manuscripts - St Petersburg
+  removed note: Invisible East - an open corpus for the eastern Islamicate documents
+  removed note: Istanbul Kadi Sicilleri - the published transliterations
+  removed note: Istanbul Muftulugu Seriyye Sicilleri Arsivi
+  removed note: Itinera Nova - the Leuven aldermen's registers
+  removed note: JTS Library - the Elkan Nathan Adler Geniza collection
+  removed note: Japan Search - the national metadata aggregator
+  removed note: Japanese archives - custody follows the house
+  removed note: Jichitaishi - the municipal histories as Japan's print layer 3
+  removed note: John Rylands Library - the Rylands Genizah Collection
+  removed note: Juridictions consulaires - the merchant courts
+  removed note: KADOC - religious archives at Leuven
+  removed note: Kadijski spisi - the kadi documents at Dubrovnik
+  removed note: Kamer van Assurantie en Averij - Amsterdam
+  removed note: Kansallisarkisto - Finland
+  removed note: Kuyud-i Kadime Arsivi - Ankara
+  removed note: Kyoto Institute Library and Archives - the Toji Hyakugo Monjo
+  removed note: Kyu-bakufu hikitsugisho - the Edo town magistrate records
+  removed note: Landesarchiv Baden-Wurttemberg
+  removed note: Landesarchiv NRW and the Rhineland
+  removed note: Leiden University Library - the Kong Koan archive of Batavia
+  removed note: Liverpool Record Office and the Maritime Archives
+  removed note: Lloyd's and the marine insurance records
+  removed note: Maharashtra State Archives - the Peshwa Daftar
+  removed note: Medici Archive Project - the BIA platform
+  removed note: MiDRASH - the machine transcription of the Geniza
+  removed note: Milli Kutuphane - Ankara
+  removed note: Minna de Honkoku - crowdsourced transcription
+  removed note: Minutier central des notaires de Paris
+  removed note: Mitsui Bunko - the Mitsui house archive
+  removed note: Modi script and the forty million documents
+  removed note: Muhallefat and musadere - confiscation as an archive
+  removed note: NDL transmission service for individuals - the residency wall
+  removed note: NIJL Archives - the Shiryokan village and merchant fonds
+  removed note: NIJL Kokusho Database - the classical books union layer
+  removed note: Natie archives - where the Antwerp nations records are
+  removed note: Nationaal Archief - The Hague
+  removed note: National Archives of India - Abhilekh Patal
+  removed note: National Archives of Ireland PRONI and the Four Courts fire
+  removed note: National Archives of Japan - the Naikaku Bunko and the digital archive
+  removed note: National Diet Library - Digital Collections and the kotenseki OCR layer
+  removed note: National Library Sofia - the Oriental Department and the 1931 sale
+  removed note: National Library of China - the ancient books resource base
+  removed note: National Library of China and the Dunhuang Academy
+  removed note: National Library of Russia - the Firkovich and Antonin collections
+  removed note: National Library of Wales
+  removed note: National Palace Museum Taipei - the Qing palace memorials
+  removed note: National Records of Scotland
+  removed note: Noord-Hollands Archief - Haarlem
+  removed note: Nordic archives online - the access layers
+  removed note: Old Uyghur contracts - the documentary layer under the ortoq
+  removed note: Orta sandigi records - the guild and Janissary chests
+  removed note: Osaka Museum of History - the Konoike family documents
+  removed note: Osaka University of Commerce - the Museum of Commercial History
+  removed note: Osmanli Arsivi - Istanbul
+  removed note: PARES - the access layer for the Spanish state archives
+  removed note: PRC archival access - photography forbidden and catalogues curated
+  removed note: Parlement de Paris - serie X
+  removed note: Prefectural and municipal archives - the monjokan network
+  removed note: Princeton Geniza Project - the documentary database
+  removed note: Qing grain price database - a denominator from the memorials
+  removed note: Qingshui River documents - forest contracts in shares
+  removed note: Ragusan maritime insurance
+  removed note: Rajasthan State Archives - Bikaner and the princely bahis
+  removed note: Real Chancilleria de Valladolid
+  removed note: Rekihaku - the National Museum of Japanese History and khirin
+  removed note: Rigsarkivet Denmark - Daisy and Arkivalieronline
+  removed note: Rijksarchief in Belgie - the state archives network
+  removed note: Rijksarchief te Antwerpen and Beveren - the notarial series
+  removed note: Rijksarchief te Luik en Namen - the Walloon repositories
+  removed note: Riksarkivet Sweden - the national archives and the AI lab
+  removed note: Ryukoku University and the Otani collection
+  removed note: SIAS SIUSA and SAN - the Italian access layers
+  removed note: Sarajevo - the Oriental Institute loss and the Gazi Husrev-beg Library
+  removed note: Scots partnership has legal personality and English partnership does not
+  removed note: Service historique de la Defense - Lorient and the Compagnie des Indes
+  removed note: Shanxi piaohao records - letters, house rules and a collector's compilation
+  removed note: Shiga University - the Omi merchant archives
+  removed note: Shiryo Net and the disaster survival rule
+  removed note: Silk Road documents - one site's archive in twelve institutions
+  removed note: Sogdian commercial documents - thin but not empty
+  removed note: Source editions - Cairo Geniza
+  removed note: Source editions - EIC
+  removed note: Source editions - Edo Japan
+  removed note: Source editions - Iberian Atlantic
+  removed note: Source editions - Italian and Mediterranean commerce
+  removed note: Source editions - Low Countries and the Hanse
+  removed note: Source editions - New Julfa and the Mongol ortoq
+  removed note: Source editions - Ottoman and Islamic law
+  removed note: Source editions - VOC
+  removed note: Source editions - late-imperial China
+  removed note: Source editions - maritime law compilations
+  removed note: South Asian archives - the colonial state kept the record and the merchants kept their own
+  removed note: Sri Lanka National Archives - the Dutch records and the thombos
+  removed note: Staatsarchiv Bremen
+  removed note: Staatsarchiv Hamburg
+  removed note: Stadsarchief Amsterdam - the notarial archive
+  removed note: Stadsarchief Brugge - the Hanse and the nations
+  removed note: Stadsarchief Gent - the begijnhoven and the guilds
+  removed note: Stadsarchief Mechelen
+  removed note: Stadsarchief Rotterdam - the notarial archive and scanning on demand
+  removed note: Stadtarchiv Augsburg and the Staatsarchiv
+  removed note: Stadtarchiv Leipzig and the fairs
+  removed note: Stadtarchiv Nurnberg
+  removed note: Stadtarchiv Stralsund and the Wendish towns
+  removed note: Stiftung Hanseatisches Wirtschaftsarchiv - Hamburg
+  removed note: Stockholms stadsarkiv and the Swedish town records
+  removed note: Stora Kopparberg - the 1288 share
+  removed note: Stora Kopparberg and the oldest-share claim
+  removed note: Sumitomo Historical Archives - Kyoto
+  removed note: Svenska Ostindiska Companiet - the Gothenburg archive
+  removed note: Taiwan Shiho - the colonial survey of Chinese associations and shares
+  removed note: Tamil Nadu Archives - the Madras records and the Dutch series
+  removed note: Tata Central Archives and the scarcity of Indian business archives
+  removed note: Tereke defterleri - the Ottoman estate inventory series
+  removed note: The Adriatic scope edge - Kotor and the modern borders
+  removed note: The Anatolian court registers - museum to National Library to State Archives
+  removed note: The Bank of England Archive
+  removed note: The Bazacle records - a custody problem
+  removed note: The British Newspaper Archive and the commercial full-text layer
+  removed note: The Business Archives Council and the UK business archives
+  removed note: The Dubrovnik Ottoman documents in three scripts
+  removed note: The Dubrovnik quarantine of 1377
+  removed note: The German Wirtschaftsarchive - a distributed business archive
+  removed note: The Khalili Bactrian documents - a private collection as the archive
+  removed note: The Kux carries transferability with unlimited liability
+  removed note: The London Archives
+  removed note: The National Archives - Kew
+  removed note: The Nordic thinness - what is actually missing
+  removed note: The Otani dispersal - Kyoto, Tokyo, Lushun, Seoul
+  removed note: The Ottoman documents at Dubrovnik
+  removed note: The Prize Papers - HCA 32 and the German money
+  removed note: The Ragusan chancery and notarial series
+  removed note: The Silk Road layer 3 is a national editorial programme
+  removed note: The Silk Road record is documents and the census codes chronicles
+  removed note: The Sound Toll Registers
+  removed note: The Virtual Record Treasury and reconstruction as method
+  removed note: The amirautes - a series across the coastal departments
+  removed note: The archives departementales system
+  removed note: The clearing records dataset has no archive yet
+  removed note: The colonial enquiry as South Asia's layer 3
+  removed note: The eight thousand sacks - the Grand Secretariat archives sold as waste paper
+  removed note: The jajmani system has no archive
+  removed note: The joint Hindu family is a law-report institution
+  removed note: The mutual pole entered the library through the wrong census
+  removed note: The record of non-survivors survives where failure was administered
+  removed note: The smaller Geniza collections
+  removed note: The talha and the Zubusse are the same mechanism with opposite liability rules
+  removed note: The tasnif collections - subject classification over provenance
+  removed note: Thjodskjalasafn Islands - Iceland
+  removed note: Tokyo Metropolitan Archives - the Edo town office and the shichibu tsumikin
+  removed note: Toyo Bunko and the Digital Silk Road - the expedition library not the finds
+  removed note: Toyonaka City - the Chokoji-mura documents
+  removed note: Tung Wah Coffin Home Archives - Hong Kong
+  removed note: Vakiflar Genel Mudurlugu Arsivi - Ankara
+  removed note: Visby and the Gotland sea law
+  removed note: Westfries Archief - the Hoorn and Enkhuizen chambers
+  removed note: Zeeuws Archief - the Zeeland chamber and the MCC
+  removed note: Zhang Chuanxi 1995 - the contract compilation behind the census's Chinese rows
+  removed note: Zigong salt contracts - shareholding in the wells
+  dereferenced withheld titles in 26 file(s)
+  regenerated graph/ from the scrubbed note set
+
+bundle: /sessions/rcw-01bqt5ebzofd4wao2fmvqiua/build/_blind-opus55-mutual-pole-2026-09-26
+manifest: /sessions/rcw-01bqt5ebzofd4wao2fmvqiua/build/_blind-opus55-mutual-pole-2026-09-26.manifest.md

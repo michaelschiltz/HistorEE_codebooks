@@ -1,0 +1,21 @@
+deleted records/NOTES-mutual-pole-2026-09-04.md
+deleted records/NOTES-mutual-pole-coding-2026-09-04.md
+deleted records/proposed-rows-mutual-pole-2026-09-04.csv
+deleted records/proposed-type-rows-mutual-pole-2026-09-04.csv
+deleted records/NOTES-joint-stock-scope-verification-2026-09-06.md
+deleted records/NOTES-joint-stock-scope-2026-09-05.md
+deleted records/NOTES-shielding-witness-2026-09-05.md
+deleted records/proposed-retire-joint-stock-cells-2026-09-06.csv
+redacted 10 line(s) in HistorEE_codebooks/logbook/1. database architecture.md
+redacted 41 line(s) in HistorEE_codebooks/logbook/2. data inclusion and exclusion.md
+redacted 58 line(s) in HistorEE_codebooks/logbook/4. tests done and results used or discarded.md
+redacted 25 line(s) in HistorEE_codebooks/logbook/5. quality and nature of sources.md
+redacted 1 line(s) in HistorEE_codebooks/logbook/6. other.md
+redacted 7 line(s) in myfoamrepo/mocs/MOC - Ottoman archives.md
+redacted 1 line(s) in myfoamrepo/notes/Count degrees of freedom not cells.md
+redacted 2 line(s) in myfoamrepo/notes/Drelichman and Voth 2014 on the debts and defaults of Philip II.md
+redacted 1 line(s) in myfoamrepo/notes/The contingent asiento is a missing form in loss_mitigation_forms.md
+redacted 2 field(s) in HistorEE_codebooks/vocabularies/loss_mitigation_type.csv
+redacted 9 field(s) in HistorEE_codebooks/vocabularies/organizational_form_characteristic.csv
+redacted 3 field(s) in HistorEE_codebooks/vocabularies/organizational_form_type.csv
+redacted 4 field(s) in HistorEE_codebooks/datasets/loss_mitigation_forms/data.csv

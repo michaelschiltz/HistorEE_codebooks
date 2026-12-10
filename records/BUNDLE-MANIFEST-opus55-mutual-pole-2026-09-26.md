@@ -1,0 +1,643 @@
+# Blind bundle manifest — FOR THE MAINTAINER, NOT THE CODER
+
+- base `HistorEE_codebooks` = `2b5f634f9d07d0d7bc6b4e3875b27d64dc3bf9b3`
+- base `myfoamrepo` = `b93b2ae6ad46dbcc7f460f0d146c6fea2cc4a67d`
+- withheld dates: 2026-09-04
+- withheld sessions: archive-survey-synthesis, belgian-archives-backfill, belgian-archives-survey, british-archives-survey, chinese-archives-survey, croatian-archives-survey, dutch-archives-backfill, dutch-archives-survey, european-archives-survey, french-archives-survey, geniza-archives-survey, german-archives-survey, italian-archives-backfill, italian-archives-survey, japanese-archives-survey, joint-stock-scope-verification, mutual-pole-application, mutual-pole-scheme, nordic-archives-survey, opus55-recode-mutual-pole-scheme, ottoman-archives-survey, ottoman-communal-funds, ottoman-failure-records-followup, shareholding-and-pooling-scheme, silk-road-archives-survey, source-editions-survey, south-asian-archives-survey, spanish-archives-backfill, spanish-archives-survey, stora-kux-literature-check
+- withheld types: avariz_fund, avariz_vakfi, avariz_vakfi_kirkcesme, bruderschaft_salzburg
+- NEXT FREE record_id for loss_mitigation_forms: `LM-0741` -- SUPPLY THIS TO THE CODER
+- NEXT FREE record_id for organizational_forms: `OF-0836` -- SUPPLY THIS TO THE CODER
+- NEXT FREE recoding_id for loss_mitigation_forms: `LM-R0001` -- SUPPLY THIS TO THE CODER
+- NEXT FREE recoding_id for organizational_forms: `OF-R0001` -- SUPPLY THIS TO THE CODER
+
+## Removed
+
+- copied HistorEE_codebooks at 2b5f634f -- 92 tracked file(s)
+-   93 file(s) excluded by the standing floor (.git, __pycache__, proposed*, *.tar)
+-   1 UNTRACKED file(s) in HistorEE_codebooks were NOT copied -- read this list before handing over the bundle:
+-     - .claude/settings.local.json
+-   ^ anything here the coder legitimately needs belongs in the repo, committed, not copied into the bundle by hand.
+-   stripped column 'exemplar' from loss_mitigation_characteristic.csv
+-   removed from 2. data inclusion and exclusion.md: ## 2026-09-04 — ai — `avariz_vakfi` and `bruderschaft_salzburg` in; `confraternita` created as an umbrella and deliberately not coded
+-   removed from 4. tests done and results used or discarded.md: ## 2026-09-04 — ai — the zero-instance set was computed on purpose, one value was filled and three were reached and refused
+-   removed from 5. quality and nature of sources.md: ## 2026-09-04 — ai — five sources read in full, one OCR substitution class that would have produced a false absence, and the Kars/Kıvrım dependence confirmed from both sides
+-   removed from 6. other.md: ## 2026-09-04 — ai — the `organizational_forms` `source_lang` enum had no `tr`, and it blocked the batch rather than merely annoying it
+-   removed from 6. other.md: ## 2026-09-04 (ii) — ai — six vocabulary and schema strains recorded, none repaired
+-   removed 46 row(s) for avariz_fund, avariz_vakfi, avariz_vakfi_kirkcesme, bruderschaft_salzburg from loss_mitigation_forms/data.csv
+-   removed 64 row(s) for avariz_fund, avariz_vakfi, avariz_vakfi_kirkcesme, bruderschaft_salzburg from organizational_forms/data.csv
+-   removed clearing_records/codebook.md (row counts would betray the removal)
+-   removed loss_mitigation_forms/codebook.md (row counts would betray the removal)
+-   removed organizational_forms/codebook.md (row counts would betray the removal)
+-   removed 2 vocabulary row(s) for avariz_fund, avariz_vakfi, avariz_vakfi_kirkcesme, bruderschaft_salzburg from vocabularies/loss_mitigation_type.csv (key_source states the reasoning under test)
+-   removed 2 vocabulary row(s) for avariz_fund, avariz_vakfi, avariz_vakfi_kirkcesme, bruderschaft_salzburg from vocabularies/organizational_form_type.csv (key_source states the reasoning under test)
+-   removed views/loss_mitigation_forms--risk-pooling-2026-08-19.pdf (it tabulates the withheld rows)
+-   removed views/loss_mitigation_forms--risk-pooling-2026-08-19.tex (it tabulates the withheld rows)
+-   removed views/loss_mitigation_forms--risk-pooling.tex (it tabulates the withheld rows)
+-   regenerated 1 view(s) for loss_mitigation_forms from the scrubbed data.csv
+-   regenerated 9 view(s) for organizational_forms from the scrubbed data.csv
+-   removed CHANGELOG.md (it records the reasoning under test)
+- copied myfoamrepo at b93b2ae6 -- 691 tracked file(s)
+-   406 file(s) excluded by the standing floor (.git, __pycache__, proposed*, *.tar)
+-   removed note: A perfectly correlated peril leaves only the time average
+-   removed note: A scheme for extending the cooperative pooling census
+-   removed note: ASI epigraphy and the published corpora
+-   removed note: Academia Sinica IHP - the Grand Secretariat archives in Taipei
+-   removed note: Acta Turcarum - the Ottoman series at Dubrovnik
+-   removed note: Antwerp schepenregisters and the regesten
+-   removed note: Archief Ieper - one charter and five accounts
+-   removed note: Archief van de Stad Brussel
+-   removed note: Archiv der Hansestadt Lubeck
+-   removed note: Archives de Paris and the fire of 1871
+-   removed note: Archives departementales de l'Herault - Montpellier
+-   removed note: Archives departementales de la Gironde - Bordeaux
+-   removed note: Archives departementales de la Haute-Garonne
+-   removed note: Archives departementales de la Loire-Atlantique - Nantes
+-   removed note: Archives departementales de la Seine-Maritime - Rouen
+-   removed note: Archives departementales des Bouches-du-Rhone - Marseille
+-   removed note: Archives departementales du Nord - the Chambre des comptes de Lille
+-   removed note: Archives diplomatiques - La Courneuve and Nantes
+-   removed note: Archives municipales de Bayonne - the Basque coast
+-   removed note: Archives nationales - Paris and Pierrefitte
+-   removed note: Archives nationales d'outre-mer - Aix-en-Provence
+-   removed note: Archives nationales du monde du travail - Roubaix
+-   removed note: Archivio Apostolico Vaticano
+-   removed note: Archivio Storico Assicurazioni Generali - Trieste
+-   removed note: Archivio Storico del Banco di Napoli
+-   removed note: Archivio Storico del Monte dei Paschi di Siena
+-   removed note: Archivio di Stato di Firenze
+-   removed note: Archivio di Stato di Genova
+-   removed note: Archivio di Stato di Lucca
+-   removed note: Archivio di Stato di Milano - the Banco di Sant'Ambrogio
+-   removed note: Archivio di Stato di Napoli
+-   removed note: Archivio di Stato di Palermo
+-   removed note: Archivio di Stato di Pisa
+-   removed note: Archivio di Stato di Prato - the Datini archive
+-   removed note: Archivio di Stato di Roma - the luoghi di monte
+-   removed note: Archivio di Stato di Venezia
+-   removed note: Archivo Foral de Bizkaia - the Consulado de Bilbao
+-   removed note: Archivo General de Indias - Sevilla
+-   removed note: Archivo General de Simancas
+-   removed note: Archivo Historico Nacional - Madrid
+-   removed note: Archivo Historico Provincial de Cadiz - notarial protocols and the Consulado
+-   removed note: Archivo Historico Provincial de Sevilla - notarial protocols
+-   removed note: Archivo de la Corona de Aragon - Barcelona
+-   removed note: Arxiu Historic de Protocols de Barcelona
+-   removed note: Arxiu del Regne de Mallorca
+-   removed note: Arxiu del Regne de Valencia
+-   removed note: Asiatisk Kompagni and the Danish trading companies
+-   removed note: Averijgrossen - the general average adjudications
+-   removed note: BT 41 BT 31 and the company files
+-   removed note: Ba County archive - Sichuan Provincial Archives
+-   removed note: Bank of Japan Currency Museum - the Senpeikan documents
+-   removed note: Bayerisches Hauptstaatsarchiv - Munchen
+-   removed note: Begijnhof archives - where the beguinages records are
+-   removed note: Belgian archives online - the access layers
+-   removed note: BelgicaPress and KBR - the thin full-text layer
+-   removed note: Bergen and the Hanseatic Kontor
+-   removed note: Berlin - the Turfan collection
+-   removed note: Bodleian Library - the Oxford Genizah fragments
+-   removed note: Bodmerei - where the German bottomry records are
+-   removed note: Books are imaged and documents are not - the Japanese digital split
+-   removed note: Bristol Archives
+-   removed note: British Library - the India Office Records
+-   removed note: British Library - the Stein collection
+-   removed note: British archives online - the access layers
+-   removed note: C 66 - the Patent Rolls and the charters
+-   removed note: CODH datasets - the open machine-learning layer
+-   removed note: Cairo - what the Geniza trip does and does not need
+-   removed note: Cairo Geniza - the deposit and its survival rule
+-   removed note: Cambridge University Library - the Taylor-Schechter Genizah Collection
+-   removed note: Casa di San Giorgio - the Genoese public debt archive
+-   removed note: Centrum for Naringslivshistoria - Stockholm
+-   removed note: Chambre de commerce de Marseille - the 1599 archive
+-   removed note: Chancery and the equity pleadings
+-   removed note: Chettiar banking - the enquiry is public and the account books are not
+-   removed note: Chinese archives - the Qing record divided by a sale and a strait
+-   removed note: Chinese contracts - the private document boom and the market that feeds it
+-   removed note: Chinese genealogies - Shanghai Library and FamilySearch
+-   removed note: Chit funds and kuri - a living rotating association with no historical archive
+-   removed note: Consulado de Burgos - the universidad de mercaderes
+-   removed note: Croatian archives online - ARHiNET and the access layer
+-   removed note: DHARMA - an ERC Synergy project that produced a TEI corpus of inscriptions
+-   removed note: Danxin archives - National Taiwan University
+-   removed note: Delpher - the full-text layer
+-   removed note: Desolate Boedelkamer - Amsterdam
+-   removed note: Deutsches Zeitungsportal - the German full-text layer
+-   removed note: Digitalarkivet and the Norwegian archives
+-   removed note: Drzavni arhiv u Dubrovniku
+-   removed note: Drzavni arhiv u Splitu and the Dalmatian notariates
+-   removed note: Drzavni arhiv u Zadru
+-   removed note: Dunhuang she associations - bylaws for a funeral fund
+-   removed note: Dutch archives online - the access layers
+-   removed note: Duvel-i Ecnebiye - the Istanbul side of the Ragusan relationship
+-   removed note: Echigo - the NIJL fonds behind the census's Echigo rows
+-   removed note: FS - the Registry of Friendly Societies
+-   removed note: FelixArchief - Antwerp city archive
+-   removed note: First Historical Archives of China - Beijing
+-   removed note: FranceArchives and the French access layers
+-   removed note: Friedberg Genizah Project and Ktiv - the image union layer
+-   removed note: Fuggerarchiv - Dillingen
+-   removed note: Gallica and RetroNews - the French full-text layer
+-   removed note: Geheimes Staatsarchiv Preussischer Kulturbesitz - Berlin
+-   removed note: Gemeentearchief Zaanstad - the partenrederij country
+-   removed note: Genchi hozon - keeping documents where they are
+-   removed note: Geniza partnership documents - where the census's isqa and qirad evidence sits
+-   removed note: German archives online - the federal access layers
+-   removed note: Guild stele inscriptions - the huiguan's surviving record
+-   removed note: Guildhall Library and the City livery companies
+-   removed note: Gurema - the insolvent estate distributed among creditors
+-   removed note: HCA - the High Court of Admiralty
+-   removed note: Handoff - the non-European archive survey
+-   removed note: Hanse documents on the Memory of the World register
+-   removed note: Het Scheepvaartmuseum - Amsterdam
+-   removed note: Het Utrechts Archief
+-   removed note: Historiographical Institute - the Shiryo Hensanjo and the Dai Nihon series
+-   removed note: Historisches Archiv der Stadt Koln and the 2009 collapse
+-   removed note: Hof van Holland - the civil litigation record
+-   removed note: Hrvatski drzavni arhiv - Zagreb
+-   removed note: Huizhou documents - the largest private contract corpus
+-   removed note: IDP - the digital reunification of a dispersed archive
+-   removed note: IISG and NEHA - Amsterdam
+-   removed note: ISAM Library Archive - the court register image collection
+-   removed note: Indian inscriptions - the endowment recorded in stone
+-   removed note: Indian merchant account books - bahi khata and kadai kanakku
+-   removed note: Insolvente Boedelskamer - Antwerp
+-   removed note: Institut fur Stadtgeschichte Frankfurt
+-   removed note: Institute of Oriental Manuscripts - St Petersburg
+-   removed note: Invisible East - an open corpus for the eastern Islamicate documents
+-   removed note: Istanbul Kadi Sicilleri - the published transliterations
+-   removed note: Istanbul Muftulugu Seriyye Sicilleri Arsivi
+-   removed note: Itinera Nova - the Leuven aldermen's registers
+-   removed note: JTS Library - the Elkan Nathan Adler Geniza collection
+-   removed note: Japan Search - the national metadata aggregator
+-   removed note: Japanese archives - custody follows the house
+-   removed note: Jichitaishi - the municipal histories as Japan's print layer 3
+-   removed note: John Rylands Library - the Rylands Genizah Collection
+-   removed note: Juridictions consulaires - the merchant courts
+-   removed note: KADOC - religious archives at Leuven
+-   removed note: Kadijski spisi - the kadi documents at Dubrovnik
+-   removed note: Kamer van Assurantie en Averij - Amsterdam
+-   removed note: Kansallisarkisto - Finland
+-   removed note: Kuyud-i Kadime Arsivi - Ankara
+-   removed note: Kyoto Institute Library and Archives - the Toji Hyakugo Monjo
+-   removed note: Kyu-bakufu hikitsugisho - the Edo town magistrate records
+-   removed note: Landesarchiv Baden-Wurttemberg
+-   removed note: Landesarchiv NRW and the Rhineland
+-   removed note: Leiden University Library - the Kong Koan archive of Batavia
+-   removed note: Liverpool Record Office and the Maritime Archives
+-   removed note: Lloyd's and the marine insurance records
+-   removed note: Maharashtra State Archives - the Peshwa Daftar
+-   removed note: Medici Archive Project - the BIA platform
+-   removed note: MiDRASH - the machine transcription of the Geniza
+-   removed note: Milli Kutuphane - Ankara
+-   removed note: Minna de Honkoku - crowdsourced transcription
+-   removed note: Minutier central des notaires de Paris
+-   removed note: Mitsui Bunko - the Mitsui house archive
+-   removed note: Modi script and the forty million documents
+-   removed note: Muhallefat and musadere - confiscation as an archive
+-   removed note: NDL transmission service for individuals - the residency wall
+-   removed note: NIJL Archives - the Shiryokan village and merchant fonds
+-   removed note: NIJL Kokusho Database - the classical books union layer
+-   removed note: Natie archives - where the Antwerp nations records are
+-   removed note: Nationaal Archief - The Hague
+-   removed note: National Archives of India - Abhilekh Patal
+-   removed note: National Archives of Ireland PRONI and the Four Courts fire
+-   removed note: National Archives of Japan - the Naikaku Bunko and the digital archive
+-   removed note: National Diet Library - Digital Collections and the kotenseki OCR layer
+-   removed note: National Library Sofia - the Oriental Department and the 1931 sale
+-   removed note: National Library of China - the ancient books resource base
+-   removed note: National Library of China and the Dunhuang Academy
+-   removed note: National Library of Russia - the Firkovich and Antonin collections
+-   removed note: National Library of Wales
+-   removed note: National Palace Museum Taipei - the Qing palace memorials
+-   removed note: National Records of Scotland
+-   removed note: Noord-Hollands Archief - Haarlem
+-   removed note: Nordic archives online - the access layers
+-   removed note: Old Uyghur contracts - the documentary layer under the ortoq
+-   removed note: Orta sandigi records - the guild and Janissary chests
+-   removed note: Osaka Museum of History - the Konoike family documents
+-   removed note: Osaka University of Commerce - the Museum of Commercial History
+-   removed note: Osmanli Arsivi - Istanbul
+-   removed note: PARES - the access layer for the Spanish state archives
+-   removed note: PRC archival access - photography forbidden and catalogues curated
+-   removed note: Parlement de Paris - serie X
+-   removed note: Prefectural and municipal archives - the monjokan network
+-   removed note: Princeton Geniza Project - the documentary database
+-   removed note: Qing grain price database - a denominator from the memorials
+-   removed note: Qingshui River documents - forest contracts in shares
+-   removed note: Ragusan maritime insurance
+-   removed note: Rajasthan State Archives - Bikaner and the princely bahis
+-   removed note: Real Chancilleria de Valladolid
+-   removed note: Rekihaku - the National Museum of Japanese History and khirin
+-   removed note: Rigsarkivet Denmark - Daisy and Arkivalieronline
+-   removed note: Rijksarchief in Belgie - the state archives network
+-   removed note: Rijksarchief te Antwerpen and Beveren - the notarial series
+-   removed note: Rijksarchief te Luik en Namen - the Walloon repositories
+-   removed note: Riksarkivet Sweden - the national archives and the AI lab
+-   removed note: Ryukoku University and the Otani collection
+-   removed note: SIAS SIUSA and SAN - the Italian access layers
+-   removed note: Sarajevo - the Oriental Institute loss and the Gazi Husrev-beg Library
+-   removed note: Scots partnership has legal personality and English partnership does not
+-   removed note: Service historique de la Defense - Lorient and the Compagnie des Indes
+-   removed note: Shanxi piaohao records - letters, house rules and a collector's compilation
+-   removed note: Shiga University - the Omi merchant archives
+-   removed note: Shiryo Net and the disaster survival rule
+-   removed note: Silk Road documents - one site's archive in twelve institutions
+-   removed note: Sogdian commercial documents - thin but not empty
+-   removed note: Source editions - Cairo Geniza
+-   removed note: Source editions - EIC
+-   removed note: Source editions - Edo Japan
+-   removed note: Source editions - Iberian Atlantic
+-   removed note: Source editions - Italian and Mediterranean commerce
+-   removed note: Source editions - Low Countries and the Hanse
+-   removed note: Source editions - New Julfa and the Mongol ortoq
+-   removed note: Source editions - Ottoman and Islamic law
+-   removed note: Source editions - VOC
+-   removed note: Source editions - late-imperial China
+-   removed note: Source editions - maritime law compilations
+-   removed note: South Asian archives - the colonial state kept the record and the merchants kept their own
+-   removed note: Sri Lanka National Archives - the Dutch records and the thombos
+-   removed note: Staatsarchiv Bremen
+-   removed note: Staatsarchiv Hamburg
+-   removed note: Stadsarchief Amsterdam - the notarial archive
+-   removed note: Stadsarchief Brugge - the Hanse and the nations
+-   removed note: Stadsarchief Gent - the begijnhoven and the guilds
+-   removed note: Stadsarchief Mechelen
+-   removed note: Stadsarchief Rotterdam - the notarial archive and scanning on demand
+-   removed note: Stadtarchiv Augsburg and the Staatsarchiv
+-   removed note: Stadtarchiv Leipzig and the fairs
+-   removed note: Stadtarchiv Nurnberg
+-   removed note: Stadtarchiv Stralsund and the Wendish towns
+-   removed note: Stiftung Hanseatisches Wirtschaftsarchiv - Hamburg
+-   removed note: Stockholms stadsarkiv and the Swedish town records
+-   removed note: Stora Kopparberg - the 1288 share
+-   removed note: Stora Kopparberg and the oldest-share claim
+-   removed note: Sumitomo Historical Archives - Kyoto
+-   removed note: Svenska Ostindiska Companiet - the Gothenburg archive
+-   removed note: Taiwan Shiho - the colonial survey of Chinese associations and shares
+-   removed note: Tamil Nadu Archives - the Madras records and the Dutch series
+-   removed note: Tata Central Archives and the scarcity of Indian business archives
+-   removed note: Tereke defterleri - the Ottoman estate inventory series
+-   removed note: The Adriatic scope edge - Kotor and the modern borders
+-   removed note: The Anatolian court registers - museum to National Library to State Archives
+-   removed note: The Bank of England Archive
+-   removed note: The Bazacle records - a custody problem
+-   removed note: The British Newspaper Archive and the commercial full-text layer
+-   removed note: The Business Archives Council and the UK business archives
+-   removed note: The Dubrovnik Ottoman documents in three scripts
+-   removed note: The Dubrovnik quarantine of 1377
+-   removed note: The German Wirtschaftsarchive - a distributed business archive
+-   removed note: The Khalili Bactrian documents - a private collection as the archive
+-   removed note: The Kux carries transferability with unlimited liability
+-   removed note: The London Archives
+-   removed note: The National Archives - Kew
+-   removed note: The Nordic thinness - what is actually missing
+-   removed note: The Otani dispersal - Kyoto, Tokyo, Lushun, Seoul
+-   removed note: The Ottoman documents at Dubrovnik
+-   removed note: The Prize Papers - HCA 32 and the German money
+-   removed note: The Ragusan chancery and notarial series
+-   removed note: The Silk Road layer 3 is a national editorial programme
+-   removed note: The Silk Road record is documents and the census codes chronicles
+-   removed note: The Sound Toll Registers
+-   removed note: The Virtual Record Treasury and reconstruction as method
+-   removed note: The amirautes - a series across the coastal departments
+-   removed note: The archives departementales system
+-   removed note: The clearing records dataset has no archive yet
+-   removed note: The colonial enquiry as South Asia's layer 3
+-   removed note: The eight thousand sacks - the Grand Secretariat archives sold as waste paper
+-   removed note: The jajmani system has no archive
+-   removed note: The joint Hindu family is a law-report institution
+-   removed note: The mutual pole entered the library through the wrong census
+-   removed note: The record of non-survivors survives where failure was administered
+-   removed note: The smaller Geniza collections
+-   removed note: The talha and the Zubusse are the same mechanism with opposite liability rules
+-   removed note: The tasnif collections - subject classification over provenance
+-   removed note: Thjodskjalasafn Islands - Iceland
+-   removed note: Tokyo Metropolitan Archives - the Edo town office and the shichibu tsumikin
+-   removed note: Toyo Bunko and the Digital Silk Road - the expedition library not the finds
+-   removed note: Toyonaka City - the Chokoji-mura documents
+-   removed note: Tung Wah Coffin Home Archives - Hong Kong
+-   removed note: Vakiflar Genel Mudurlugu Arsivi - Ankara
+-   removed note: Visby and the Gotland sea law
+-   removed note: Westfries Archief - the Hoorn and Enkhuizen chambers
+-   removed note: Zeeuws Archief - the Zeeland chamber and the MCC
+-   removed note: Zhang Chuanxi 1995 - the contract compilation behind the census's Chinese rows
+-   removed note: Zigong salt contracts - shareholding in the wells
+-   dereferenced withheld titles in 26 file(s)
+-   regenerated graph/ from the scrubbed note set
+
+## RESIDUAL MENTIONS -- HAND REVIEW REQUIRED BEFORE THE BUNDLE SHIPS
+
+A withheld type code, or the TITLE of a withheld vault note, is still named in
+the files below. This is expected and cannot be automated away: characteristic
+definitions, neighbouring forms' cell notes and other type rows' scope prose all
+legitimately discuss a withheld form and must survive, and prose that QUOTES a
+note title -- logbook 4's standing table does, as evidence of what a session
+spent -- is beyond the reach of any dereferencer.
+READ EACH ONE AND DECIDE. A mention that merely names the form is usually fine;
+a mention that states one of its VALUES, or the reasoning behind one, is a leak,
+and so is a quoted note title, because in this vault a title IS a claim. Redact
+by hand, or withhold the neighbouring type or session as well.
+
+- `HistorEE_codebooks/datasets/loss_mitigation_forms/data.csv`:507 (`Archivio di Stato di Venezia`) -- ld's report - Puga & Trefler 2014, fig. 2 reproduces a colleganza of August 1199 from the Archivio di Stato di Venezia in which the capital travels 'at your own risk from sea and people', addressed to the sedentary investor, and at 753-821 they read
+- `HistorEE_codebooks/datasets/loss_mitigation_forms/data.csv`:552 (`avariz_fund`) -- eed. The value records the dominant documented trigger and not an exclusive one. Contrast avariz_fund PY1, where I decline to code at all: there the fund's PRINCIPAL disbursement - the quarter's tax share - fits none of the four values, so no dominan
+- `HistorEE_codebooks/datasets/loss_mitigation_forms/data.csv`:345 (`avariz_vakfi`) -- rgeons stated in 1748 that 'benefits are paid from the interest on capital', which is the avariz_vakfi_kirkcesme structure inside a contributory guild box.",claude-opus-5,high
+- `HistorEE_codebooks/datasets/loss_mitigation_forms/data.csv`:505 (`avariz_vakfi`) -- n from four forms to eight. Before it the value held sea_loan, bottomry, respondentia and avariz_vakfi_kirkcesme, and of the three with RB1/RB2 coded all three were loans reading capital-provider/labour-provider. All four forms added here read the tw
+- `HistorEE_codebooks/datasets/loss_mitigation_forms/data.csv`:513 (`avariz_vakfi`) -- D VF1 IN THE MC1=allocation FAMILY AND THE FIRST WITH A CONTEMPORANEOUS CLAUSE BEHIND IT: avariz_vakfi_kirkcesme is official-adjudication, sea_loan, bottomry and respondentia carry no VF1 row at all, and bodemerij_amsterdam is .NR.",claude-opus-5,hig
+- `HistorEE_codebooks/datasets/loss_mitigation_forms/data.csv`:345 (`avariz_vakfi_kirkcesme`) -- rgeons stated in 1748 that 'benefits are paid from the interest on capital', which is the avariz_vakfi_kirkcesme structure inside a contributory guild box.",claude-opus-5,high
+- `HistorEE_codebooks/datasets/loss_mitigation_forms/data.csv`:505 (`avariz_vakfi_kirkcesme`) -- n from four forms to eight. Before it the value held sea_loan, bottomry, respondentia and avariz_vakfi_kirkcesme, and of the three with RB1/RB2 coded all three were loans reading capital-provider/labour-provider. All four forms added here read the tw
+- `HistorEE_codebooks/datasets/loss_mitigation_forms/data.csv`:513 (`avariz_vakfi_kirkcesme`) -- D VF1 IN THE MC1=allocation FAMILY AND THE FIRST WITH A CONTEMPORANEOUS CLAUSE BEHIND IT: avariz_vakfi_kirkcesme is official-adjudication, sea_loan, bottomry and respondentia carry no VF1 row at all, and bodemerij_amsterdam is .NR.",claude-opus-5,hig
+- `HistorEE_codebooks/logbook/1. database architecture.md`:67 (`avariz_vakfi`) -- id "two coded forms and one value between them" and the column carries three.** They are `avariz_vakfi`, `begijnhof` and `waqf_khayri`, all coding `1`, with `.NA` on the other 21 — counted over the whole column, not sampled. **The count was stale on
+- `HistorEE_codebooks/logbook/1. database architecture.md`:115 (`avariz_vakfi`) -- | `avariz_vakfi` | **yes**, against its own type row | 8 / 4 | 0 |
+- `HistorEE_codebooks/logbook/1. database architecture.md`:125 (`avariz_vakfi`) -- **`avariz_vakfi` is a sub-pool form, and this finding is AGAINST the row's own scoping decision.** The type row states that "THE UNIT IS THE FISCAL COMMUNITY, NOT
+- `HistorEE_codebooks/logbook/1. database architecture.md`:129 (`avariz_vakfi`) -- which is the actual result: the scoping decision does not change a single coded value.** `avariz_vakfi`'s four `.NR` entity cells cannot move. `LP2=1` rests on Kars 174 and 181–182 — the Mercan Ağa and Gülcamii quarter funds, both undivided, both arr
+- `HistorEE_codebooks/logbook/1. database architecture.md`:131 (`avariz_vakfi`) -- merely restated: the test is the SOURCE'S OWN ENUMERATION, not the type row's scoping.** `avariz_vakfi` is why. A row can scope itself out of being a sub-pool form on paper; Kıvrım's table decides it and the type row does not.
+- `HistorEE_codebooks/logbook/1. database architecture.md`:187 (`avariz_vakfi`) -- 9-06.** This run was made at 643 rows and could not bind the five forms added after it — `avariz_vakfi`, `bruderschaft_salzburg`, `deed_of_settlement_company`, `compagnie_antwerpen_1582` and `compagnie_antwerpen_1608`. It was re-run over those five a
+- `HistorEE_codebooks/logbook/1. database architecture.md`:406 (`avariz_vakfi`) -- e cell?* — the sign-off. *Could that human check it?* — the twenty-three Turkish rows of `avariz_vakfi_kirkcesme`, which MS can assess for coherence but cannot verify against Küçük, since Turkish lies outside his working languages. One column can rec
+- `HistorEE_codebooks/logbook/1. database architecture.md`:406 (`avariz_vakfi_kirkcesme`) -- e cell?* — the sign-off. *Could that human check it?* — the twenty-three Turkish rows of `avariz_vakfi_kirkcesme`, which MS can assess for coherence but cannot verify against Küçük, since Turkish lies outside his working languages. One column can rec
+- `HistorEE_codebooks/logbook/1. database architecture.md`:116 (`bruderschaft_salzburg`) -- | `bruderschaft_salzburg` | no | 8 / 3 | 0 |
+- `HistorEE_codebooks/logbook/1. database architecture.md`:187 (`bruderschaft_salzburg`) -- was made at 643 rows and could not bind the five forms added after it — `avariz_vakfi`, `bruderschaft_salzburg`, `deed_of_settlement_company`, `compagnie_antwerpen_1582` and `compagnie_antwerpen_1608`. It was re-run over those five at 803 rows on 20
+- `HistorEE_codebooks/logbook/2. data inclusion and exclusion.md`:141 (`A perfectly correlated peril leaves only the time average`) -- is across time** — store in good years, release in bad. That is the claim of the vault's `A perfectly correlated peril leaves only the time average`, and a funded urban granary is its most literal institutional instance. **No census row currently let
+- `HistorEE_codebooks/logbook/2. data inclusion and exclusion.md`:466 (`A scheme for extending the cooperative pooling census`) -- d corporate forms` (its `## Notes` list, i.e. 33 note **titles**); and one note in full, `A scheme for extending the cooperative pooling census`. It ran four Zotero searches.
+- `HistorEE_codebooks/logbook/2. data inclusion and exclusion.md`:257 (`Archivio di Stato di Firenze`) -- cited, and nothing below may be treated as evidence.** The vault-side siblings are `notes/Archivio di Stato di Firenze.md` and `notes/Archivio di Stato di Venezia.md`, which carry the archival placement and the same warning.
+- `HistorEE_codebooks/logbook/2. data inclusion and exclusion.md`:259 (`Archivio di Stato di Firenze`) -- **Candidate 1 — `monte delle doti`, the Florentine dowry fund (1425–, Archivio di Stato di Firenze).** A state-run fund into which a father deposited on a daughter's behalf against a dowry payable at her marriage, forfeit or partl
+- `HistorEE_codebooks/logbook/2. data inclusion and exclusion.md`:257 (`Archivio di Stato di Venezia`) -- vidence.** The vault-side siblings are `notes/Archivio di Stato di Firenze.md` and `notes/Archivio di Stato di Venezia.md`, which carry the archival placement and the same warning.
+- `HistorEE_codebooks/logbook/2. data inclusion and exclusion.md`:261 (`Archivio di Stato di Venezia`) -- **Candidate 2 — the Venetian *muda*, the regulated convoy (Archivio di Stato di Venezia).** The state-regulated sailing system for the galley convoys. **It bears on an open question this census has already recorded and
+- `HistorEE_codebooks/logbook/2. data inclusion and exclusion.md`:85 (`Chinese genealogies - Shanghai Library and FamilySearch`) -- e pass while placing the grant's "lineage trusts". Vault-side record at `myfoamrepo/notes/Chinese genealogies - Shanghai Library and FamilySearch.md`; there is no separate vault note on the candidate.
+- `HistorEE_codebooks/logbook/2. data inclusion and exclusion.md`:61 (`Chit funds and kuri - a living rotating association with no historical archive`) -- archival survey, surfaced in the South Asian pass. Vault-side record at `myfoamrepo/notes/Chit funds and kuri - a living rotating association with no historical archive.md`.
+- `HistorEE_codebooks/logbook/2. data inclusion and exclusion.md`:9 (`Dunhuang she associations - bylaws for a funeral fund`) -- e archival survey, surfaced in the Silk Road pass. Vault-side record at `myfoamrepo/notes/Dunhuang she associations - bylaws for a funeral fund.md`.
+- `HistorEE_codebooks/logbook/2. data inclusion and exclusion.md`:101 (`Huizhou documents - the largest private contract corpus`) -- because nothing has been read beyond a publisher's notice. Vault-side: `myfoamrepo/notes/Huizhou documents - the largest private contract corpus.md`; and for a second, independent `shenhui_gu` instance described by a colonial legal survey, `myfoamre
+- `HistorEE_codebooks/logbook/2. data inclusion and exclusion.md`:37 (`Indian inscriptions - the endowment recorded in stone`) -- archival survey, surfaced in the South Asian pass. Vault-side record at `myfoamrepo/notes/Indian inscriptions - the endowment recorded in stone.md`.
+- `HistorEE_codebooks/logbook/2. data inclusion and exclusion.md`:193 (`Istanbul Kadi Sicilleri - the published transliterations`) -- ning head. Both read at one remove; neither row is touched. Vault note: `myfoamrepo/notes/Istanbul Kadi Sicilleri - the published transliterations.md`.
+- `HistorEE_codebooks/logbook/2. data inclusion and exclusion.md`:109 (`National Palace Museum Taipei - the Qing palace memorials`) -- es/Qing grain price database - a denominator from the memorials.md` and `myfoamrepo/notes/National Palace Museum Taipei - the Qing palace memorials.md`.
+- `HistorEE_codebooks/logbook/2. data inclusion and exclusion.md`:175 (`Orta sandigi records - the guild and Janissary chests`) -- n two existing rows already ask and cannot answer. Vault-side record at `myfoamrepo/notes/Orta sandigi records - the guild and Janissary chests.md`, which is about where the records are and nothing else.
+- `HistorEE_codebooks/logbook/2. data inclusion and exclusion.md`:109 (`Qing grain price database - a denominator from the memorials`) -- Chinese pass while placing the palace memorials. Vault-side records at `myfoamrepo/notes/Qing grain price database - a denominator from the memorials.md` and `myfoamrepo/notes/National Palace Museum Taipei - the Qing palace memorials.md`.
+- `HistorEE_codebooks/logbook/2. data inclusion and exclusion.md`:211 (`Scots partnership has legal personality and English partnership does not`) -- type row is minted in that batch with its source. Vault-side sibling at `myfoamrepo/notes/Scots partnership has legal personality and English partnership does not.md`, with the same warnings.
+- `HistorEE_codebooks/logbook/2. data inclusion and exclusion.md`:237 (`Stora Kopparberg and the oldest-share claim`) -- ce reachable in this pass the answer is **no**, and the reasoning is at `myfoamrepo/notes/Stora Kopparberg and the oldest-share claim.md` and `notes/The Kux carries transferability with unlimited liability.md`.
+- `HistorEE_codebooks/logbook/2. data inclusion and exclusion.md`:101 (`Taiwan Shiho - the colonial survey of Chinese associations and shares`) -- independent `shenhui_gu` instance described by a colonial legal survey, `myfoamrepo/notes/Taiwan Shiho - the colonial survey of Chinese associations and shares.md`.
+- `HistorEE_codebooks/logbook/2. data inclusion and exclusion.md`:237 (`The Kux carries transferability with unlimited liability`) -- soning is at `myfoamrepo/notes/Stora Kopparberg and the oldest-share claim.md` and `notes/The Kux carries transferability with unlimited liability.md`.
+- `HistorEE_codebooks/logbook/2. data inclusion and exclusion.md`:27 (`The Silk Road record is documents and the census codes chronicles`) -- ation resting on court histories is weaker than it looks.** Vault note: `myfoamrepo/notes/The Silk Road record is documents and the census codes chronicles.md`.
+- `HistorEE_codebooks/logbook/2. data inclusion and exclusion.md`:53 (`The joint Hindu family is a law-report institution`) -- so a coded row would be a row about Anglo-Hindu case law.** Vault note: `myfoamrepo/notes/The joint Hindu family is a law-report institution.md`. **The removal is the maintainer's to make; this entry does not make it.**
+- `HistorEE_codebooks/logbook/2. data inclusion and exclusion.md`:131 (`Tokyo Metropolitan Archives - the Edo town office and the shichibu tsumikin`) -- he archival survey, surfaced in the Japanese pass. Vault-side record at `myfoamrepo/notes/Tokyo Metropolitan Archives - the Edo town office and the shichibu tsumikin.md`.
+- `HistorEE_codebooks/logbook/2. data inclusion and exclusion.md`:179 (`avariz_fund`) -- n *avarız* fund "the inhabitants formed among themselves" that "would take MC1=pooling"; `avariz_fund`'s pass over B9Z8XKHJ then found that Çizakça's Bursa funds were founder-capitalised and that "capital pooling was practiced only by the trustees",
+- `HistorEE_codebooks/logbook/2. data inclusion and exclusion.md`:193 (`avariz_fund`) -- **One fact bearing on an existing row, recorded and not applied.** `avariz_fund` and `avariz_vakfi` cite Kars's six İstanbul court registers, nrs 3, 10, 12, 18, 20 and 22, 1618–1697. **Registers 3 (1027/1618), 12 (1073–74/1663–6
+- `HistorEE_codebooks/logbook/2. data inclusion and exclusion.md`:757 (`avariz_fund`) -- ### In: `avariz_fund`, renamed, `LM-0564`–`LM-0586`
+- `HistorEE_codebooks/logbook/2. data inclusion and exclusion.md`:45 (`avariz_vakfi`) -- rom the arrangement's own text**, where the waqf rows are coded from doctrine — the flag `avariz_vakfi` already carries about itself.
+- `HistorEE_codebooks/logbook/2. data inclusion and exclusion.md`:155 (`avariz_vakfi`) -- **Why it is worth a row: `avariz_vakfi`'s `key_source` has been asking for it.** That row flags, FLAGGED NOT REPAIRED, that its agreement with `waqf_khayri` on `TS1`, `TS2`, `CI2`, `LR2`
+- `HistorEE_codebooks/logbook/2. data inclusion and exclusion.md`:157 (`avariz_vakfi`) -- it bears on the one Ottoman result the census found by evidence rather than doctrine.** `avariz_vakfi` separates from `waqf_khayri` on `MG2=collective` against founder-fixed. Toukabri 2006 contrasts the two institutions in exactly those terms: the *
+- `HistorEE_codebooks/logbook/2. data inclusion and exclusion.md`:161 (`avariz_vakfi`) -- then the pair varies the *community*, not the *law*, and is a same-legal-genus case like `avariz_vakfi`. **That has to be answered from Gil's introduction before a brief is written.** (iii) **Boundary.** The *heqdesh* funded poor relief, which will t
+- `HistorEE_codebooks/logbook/2. data inclusion and exclusion.md`:179 (`avariz_vakfi`) -- worth a row and not merely a remark: the census has looked for this and not found it.** `avariz_vakfi_kirkcesme`'s `key_source` recorded as a SPLIT CANDIDATE, NOT YET EVIDENCED an *avarız* fund "the inhabitants formed among themselves" that "would t
+- `HistorEE_codebooks/logbook/2. data inclusion and exclusion.md`:183 (`avariz_vakfi`) -- ion` on the Ottoman rows is a property of the law of *vakıf* or of who put the money in. `avariz_vakfi`'s own `key_source` flags that the census's waqf rows share a doctrinal substrate and "the census has no way to say so". **A guild chest capitalise
+- `HistorEE_codebooks/logbook/2. data inclusion and exclusion.md`:193 (`avariz_vakfi`) -- **One fact bearing on an existing row, recorded and not applied.** `avariz_fund` and `avariz_vakfi` cite Kars's six İstanbul court registers, nrs 3, 10, 12, 18, 20 and 22, 1618–1697. **Registers 3 (1027/1618), 12 (1073–74/1663–64), 18 and 22 (110
+- `HistorEE_codebooks/logbook/2. data inclusion and exclusion.md`:259 (`avariz_vakfi`) -- capitalised fund with individual payouts already codes `allocation` and not `pooling` on `avariz_vakfi_kirkcesme`; whether the *monte delle doti* mutualises among depositors or merely administers segregated claims is exactly that question, and it can
+- `HistorEE_codebooks/logbook/2. data inclusion and exclusion.md`:295 (`avariz_vakfi`) -- ever heterogeneity across time — the ground on which `AP4=P` was reached and declined on `avariz_vakfi` eight days earlier. **A cell with no correct value is removed; it is not parked at `.NR`, which would assert that the source is silent when the so
+- `HistorEE_codebooks/logbook/2. data inclusion and exclusion.md`:763 (`avariz_vakfi`) -- **This is the split candidate the census already asked for.** `avariz_vakfi_kirkcesme`'s key_source records it as *"NOT YET EVIDENCED"* — Küçük noted avarız funds were capitalised either by wealthy donors or as an aid fund
+- `HistorEE_codebooks/logbook/2. data inclusion and exclusion.md`:942 (`avariz_vakfi`) -- nal practice was read and coded from the acts themselves, in the way the `ko_*` rows and `avariz_vakfi_kirkcesme` do. It does not claim a structural difference from the existing `bottomry` row, and that is not modesty — **it could not be assessed.**
+- `HistorEE_codebooks/logbook/2. data inclusion and exclusion.md`:179 (`avariz_vakfi_kirkcesme`) -- worth a row and not merely a remark: the census has looked for this and not found it.** `avariz_vakfi_kirkcesme`'s `key_source` recorded as a SPLIT CANDIDATE, NOT YET EVIDENCED an *avarız* fund "the inhabitants formed among themselves" that "would t
+- `HistorEE_codebooks/logbook/2. data inclusion and exclusion.md`:259 (`avariz_vakfi_kirkcesme`) -- capitalised fund with individual payouts already codes `allocation` and not `pooling` on `avariz_vakfi_kirkcesme`; whether the *monte delle doti* mutualises among depositors or merely administers segregated claims is exactly that question, and it can
+- `HistorEE_codebooks/logbook/2. data inclusion and exclusion.md`:763 (`avariz_vakfi_kirkcesme`) -- **This is the split candidate the census already asked for.** `avariz_vakfi_kirkcesme`'s key_source records it as *"NOT YET EVIDENCED"* — Küçük noted avarız funds were capitalised either by wealthy donors or as an aid fund
+- `HistorEE_codebooks/logbook/2. data inclusion and exclusion.md`:942 (`avariz_vakfi_kirkcesme`) -- nal practice was read and coded from the acts themselves, in the way the `ko_*` rows and `avariz_vakfi_kirkcesme` do. It does not claim a structural difference from the existing `bottomry` row, and that is not modesty — **it could not be assessed.**
+- `HistorEE_codebooks/logbook/2. data inclusion and exclusion.md`:313 (`bruderschaft_salzburg`) -- of the 32 characteristics deliberately uncoded, "a determination, not an omission", with `bruderschaft_salzburg` cut beneath it as the coded child.
+- `HistorEE_codebooks/logbook/4. tests done and results used or discarded.md`:30 (`Scots partnership has legal personality and English partnership does not`) -- | Wrote 23 repository notes on British archives, including **`Scots partnership has legal personality and English partnership does not` — and in this vault a filename is a claim.** Behind logbook 2, 2026-09-11 (iii), which
+- `HistorEE_codebooks/logbook/4. tests done and results used or discarded.md`:44 (`The Silk Road record is documents and the census codes chronicles`) -- | Wrote 16 notes on the dispersed Silk Road holdings, including **`The Silk Road record is documents and the census codes chronicles`** — a filename that is a claim about how the `ortoq_*` rows are sourced. Behind logbook 2, 20
+- `HistorEE_codebooks/logbook/4. tests done and results used or discarded.md`:46 (`The record of non-survivors survives where failure was administered`) -- 2026-09-12, synthesis | One note, `The record of non-survivors survives where failure was administered`. A method claim across corpora; cites no type id. Frame only, but it is the frame the logbo
+- `HistorEE_codebooks/logbook/4. tests done and results used or discarded.md`:35 (`avariz_fund`) -- ), which **parks the Ottoman corporate chest (*orta sandıkları*)** and places it against `avariz_fund`, `avariz_vakfi`, `avariz_vakfi_kirkcesme`, `cash_waqf`, `guild_box_brabant` and `guild_mutual_aid`, and against the `DR1` and `PY0` definitions. **
+- `HistorEE_codebooks/logbook/4. tests done and results used or discarded.md`:598 (`avariz_fund`) -- Read the eight readable items in collection `B9Z8XKHJ`. **`avariz_fund MC1` is corrected from `pooling` to `allocation`, and with it the row's original justification.** Logbook 5 (ii) has the source-quality side; this i
+- `HistorEE_codebooks/logbook/4. tests done and results used or discarded.md`:616 (`avariz_fund`) -- `MC1` no longer separates `avariz_fund` from `avariz_vakfi_kirkcesme`. Two differences remain, and they are differences of **assembly and governance, not of mechanism**: the sandık aggreg
+- `HistorEE_codebooks/logbook/4. tests done and results used or discarded.md`:642 (`avariz_fund`) -- Two rows added, `avariz_fund` and `confraternity_fund_it`. Checks below; then four things the batch did **to the characteristics themselves**, three of which are failures and no
+- `HistorEE_codebooks/logbook/4. tests done and results used or discarded.md`:668 (`avariz_fund`) -- `avariz_fund GV1 = collective`, high, articulated: *"Mahallelerde kurulan avarız vakıflarının yöneticileri mahalleli tarafından seçilir ve yine mahalleli tarafın
+- `HistorEE_codebooks/logbook/4. tests done and results used or discarded.md`:674 (`avariz_fund`) -- ividual-indemnity` at **low**, with a note conceding the fund outputs both. I have coded `avariz_fund PY0 = .NR`.
+- `HistorEE_codebooks/logbook/4. tests done and results used or discarded.md`:688 (`avariz_fund`) -- - `avariz_fund PY1 = .NR`. Its **principal** disbursement is the quarter's tax share — a scheduled collective obligation, not a member drawing on a pool — and matc
+- `HistorEE_codebooks/logbook/4. tests done and results used or discarded.md`:695 (`avariz_fund`) -- `avariz_fund LS3 = .NR`, and that understates the evidence. Collective liability is real: Kars describes residents *"birbirlerinin davranışlarından dolayı birbir
+- `HistorEE_codebooks/logbook/4. tests done and results used or discarded.md`:707 (`avariz_fund`) -- `avariz_fund VF1 = .NR` where Kırkçeşme has `official-adjudication` at **high**. Kars's court evidence is abundant — trusteeship, accounts at handover, an inter-
+- `HistorEE_codebooks/logbook/4. tests done and results used or discarded.md`:15 (`avariz_vakfi`) -- ed to this session. Prejudices any later blind coding on every entity characteristic, on `avariz_vakfi` and `bruderschaft_salzburg`, and on the `legal-personhood` and `capital-immobility` group signatures. Record at `claude/mutual-pole-coding-2026-09
+- `HistorEE_codebooks/logbook/4. tests done and results used or discarded.md`:19 (`avariz_vakfi`) -- ıvrım 2019 and read printed 39–40 including Tablo 1 and Tablo 2 in the Turkish** to test `avariz_vakfi`'s scoping against its source. Read the whole live `organizational_forms` `data.csv` at 803 rows — every `entity`-locator cell and note for the fiv
+- `HistorEE_codebooks/logbook/4. tests done and results used or discarded.md`:24 (`avariz_vakfi`) -- aternita`, `joint_stock`, `tontine_en_1693`, `tontine_fr_royal`, `widows_fund_scotland`, `avariz_vakfi_kirkcesme` — and against the definitions of `MC1`, `PR1` and `PY0`. **Spent on mechanism for both candidates**; on the named existing rows it spent
+- `HistorEE_codebooks/logbook/4. tests done and results used or discarded.md`:34 (`avariz_vakfi`) -- rad`, `mudaraba`, `ortoq_equity`, `ortoq_loan`, `waqf_ahli`, `waqf_khayri`, `cash_waqf`, `avariz_vakfi` and `avariz_vakfi_kirkcesme` — as holders of Ragusan or Ottoman sources, not by cell. No candidate parked. Frame only.
+- `HistorEE_codebooks/logbook/4. tests done and results used or discarded.md`:35 (`avariz_vakfi`) -- s the Ottoman corporate chest (*orta sandıkları*)** and places it against `avariz_fund`, `avariz_vakfi`, `avariz_vakfi_kirkcesme`, `cash_waqf`, `guild_box_brabant` and `guild_mutual_aid`, and against the `DR1` and `PY0` definitions. **Spent on mechan
+- `HistorEE_codebooks/logbook/4. tests done and results used or discarded.md`:36 (`avariz_vakfi`) -- entry cites `isqa`, `isqa_alloc`, `qirad`, `qirad_alloc`, `cash_waqf`, `waqf_khayri` and `avariz_vakfi`, and the definitions of `CI2`, `FP1`, `LR2`, `LR4`, `MG1`, `TS1` and `TS2`. **Spent on mechanism for the *heqdesh*; frame only on the partnership
+- `HistorEE_codebooks/logbook/4. tests done and results used or discarded.md`:43 (`avariz_vakfi`) -- hit fund and the *śreṇi* endowment**; they cite `cash_waqf`, `waqf_ahli`, `waqf_khayri`, `avariz_vakfi`, `gongsi`, `huiguan` and `huf`, and the `DR1`, `GV1`, `PY0` and `PY2` definitions. **Spent on mechanism for both candidates, and on the scope of `
+- `HistorEE_codebooks/logbook/4. tests done and results used or discarded.md`:106 (`avariz_vakfi`) -- . Counted over the whole column on the live file: `AP4` carries `1` on **three** forms — `avariz_vakfi`, `begijnhof`, `waqf_khayri` — and `.NA` on 21. The definition still says "two coded forms and one value between them". **Flagged, not repaired**:
+- `HistorEE_codebooks/logbook/4. tests done and results used or discarded.md`:201 (`avariz_vakfi`) -- hout moving anything**, and that the one form where the answer was genuinely contested — `avariz_vakfi` — **survives being a sub-pool form**, because all four of its substantive `entity` cells rest on undivided quarter funds and its other four are al
+- `HistorEE_codebooks/logbook/4. tests done and results used or discarded.md`:203 (`avariz_vakfi`) -- t for a sub-pool form is now the SOURCE'S OWN ENUMERATION, not the type row's scoping.** `avariz_vakfi` is why. Its type row scopes the arrangement down to the *bölük* and concludes the locator rule "returns each fund as a whole arrangement by its ow
+- `HistorEE_codebooks/logbook/4. tests done and results used or discarded.md`:212 (`avariz_vakfi`) -- oss instances or across time — **the ground on which `AP4=P` was reached and DECLINED on `avariz_vakfi` on 2026-09-04.** The cell repeats a move the census refused eight days ago.
+- `HistorEE_codebooks/logbook/4. tests done and results used or discarded.md`:260 (`avariz_vakfi`) -- a third direction, after `begijnhof` showed it from the negative on 2026-08-29 (iii) and `avariz_vakfi` from the positive on 2026-09-04.
+- `HistorEE_codebooks/logbook/4. tests done and results used or discarded.md`:609 (`avariz_vakfi`) -- 2. **Donor and beneficiary are disjoint** — this census's test for `allocation`, and why `avariz_vakfi_kirkcesme` carries it. Çizarça: endowments assist *"the residents of a certain district"*, and the founder's motive is status — *"a person who esta
+- `HistorEE_codebooks/logbook/4. tests done and results used or discarded.md`:616 (`avariz_vakfi`) -- `MC1` no longer separates `avariz_fund` from `avariz_vakfi_kirkcesme`. Two differences remain, and they are differences of **assembly and governance, not of mechanism**: the sandık aggregates successive end
+- `HistorEE_codebooks/logbook/4. tests done and results used or discarded.md`:620 (`avariz_vakfi`) -- **And the census gained a falsification.** `avariz_vakfi_kirkcesme`'s `key_source` has carried a split candidate — an avarız fund "capitalised … as an aid fund the inhabitants formed among themselves", wh
+- `HistorEE_codebooks/logbook/4. tests done and results used or discarded.md`:670 (`avariz_vakfi`) -- At `avariz_vakfi_kirkcesme` this cell is `.NR` — a value **corrected** on 2026-08-13 away from an `external-administered` that had been inferred rather than evidenc
+- `HistorEE_codebooks/logbook/4. tests done and results used or discarded.md`:705 (`avariz_vakfi`) -- ### (vii) A repair I did *not* make: `VF1` at `avariz_vakfi_kirkcesme`
+- `HistorEE_codebooks/logbook/4. tests done and results used or discarded.md`:830 (`avariz_vakfi`) -- Before: four forms — `sea_loan`, `bottomry`, `respondentia`, `avariz_vakfi_kirkcesme`. Of the three with `RB1`/`RB2` coded, all three read `capital-provider / labour-provider`: the peril moves to the lender, the market sta
+- `HistorEE_codebooks/logbook/4. tests done and results used or discarded.md`:985 (`avariz_vakfi`) -- The violation is **`avariz_vakfi_kirkcesme`**, and it is not a miscoding. The form has a fund — capitalised at 6,280 kurus, living on a 942 kurus annual *nema* — and produces real
+- `HistorEE_codebooks/logbook/4. tests done and results used or discarded.md`:989 (`avariz_vakfi`) -- se. `PY0`'s actual gate is the existence of a fund, and `MC1` only correlates with it.** `avariz_vakfi_kirkcesme` is the form on which the two come apart — a fund without mutualisation — which is the standing rule working as intended: a dependence as
+- `HistorEE_codebooks/logbook/4. tests done and results used or discarded.md`:1083 (`avariz_vakfi`) -- `avariz_vakfi_kirkcesme` outputs a collective good (upkeep and staff of the *ulu cami*, *medrese* and *imarethane*; the quarter's collective obligations) **and**
+- `HistorEE_codebooks/logbook/4. tests done and results used or discarded.md`:24 (`avariz_vakfi_kirkcesme`) -- aternita`, `joint_stock`, `tontine_en_1693`, `tontine_fr_royal`, `widows_fund_scotland`, `avariz_vakfi_kirkcesme` — and against the definitions of `MC1`, `PR1` and `PY0`. **Spent on mechanism for both candidates**; on the named existing rows it spent
+- `HistorEE_codebooks/logbook/4. tests done and results used or discarded.md`:34 (`avariz_vakfi_kirkcesme`) -- ortoq_equity`, `ortoq_loan`, `waqf_ahli`, `waqf_khayri`, `cash_waqf`, `avariz_vakfi` and `avariz_vakfi_kirkcesme` — as holders of Ragusan or Ottoman sources, not by cell. No candidate parked. Frame only.
+- `HistorEE_codebooks/logbook/4. tests done and results used or discarded.md`:35 (`avariz_vakfi_kirkcesme`) -- rporate chest (*orta sandıkları*)** and places it against `avariz_fund`, `avariz_vakfi`, `avariz_vakfi_kirkcesme`, `cash_waqf`, `guild_box_brabant` and `guild_mutual_aid`, and against the `DR1` and `PY0` definitions. **Spent on mechanism for the ches
+- `HistorEE_codebooks/logbook/4. tests done and results used or discarded.md`:609 (`avariz_vakfi_kirkcesme`) -- 2. **Donor and beneficiary are disjoint** — this census's test for `allocation`, and why `avariz_vakfi_kirkcesme` carries it. Çizarça: endowments assist *"the residents of a certain district"*, and the founder's motive is status — *"a person who esta
+- `HistorEE_codebooks/logbook/4. tests done and results used or discarded.md`:616 (`avariz_vakfi_kirkcesme`) -- `MC1` no longer separates `avariz_fund` from `avariz_vakfi_kirkcesme`. Two differences remain, and they are differences of **assembly and governance, not of mechanism**: the sandık aggregates successive end
+- `HistorEE_codebooks/logbook/4. tests done and results used or discarded.md`:620 (`avariz_vakfi_kirkcesme`) -- **And the census gained a falsification.** `avariz_vakfi_kirkcesme`'s `key_source` has carried a split candidate — an avarız fund "capitalised … as an aid fund the inhabitants formed among themselves", wh
+- `HistorEE_codebooks/logbook/4. tests done and results used or discarded.md`:670 (`avariz_vakfi_kirkcesme`) -- At `avariz_vakfi_kirkcesme` this cell is `.NR` — a value **corrected** on 2026-08-13 away from an `external-administered` that had been inferred rather than evidenc
+- `HistorEE_codebooks/logbook/4. tests done and results used or discarded.md`:705 (`avariz_vakfi_kirkcesme`) -- ### (vii) A repair I did *not* make: `VF1` at `avariz_vakfi_kirkcesme`
+- `HistorEE_codebooks/logbook/4. tests done and results used or discarded.md`:830 (`avariz_vakfi_kirkcesme`) -- Before: four forms — `sea_loan`, `bottomry`, `respondentia`, `avariz_vakfi_kirkcesme`. Of the three with `RB1`/`RB2` coded, all three read `capital-provider / labour-provider`: the peril moves to the lender, the market sta
+- `HistorEE_codebooks/logbook/4. tests done and results used or discarded.md`:985 (`avariz_vakfi_kirkcesme`) -- The violation is **`avariz_vakfi_kirkcesme`**, and it is not a miscoding. The form has a fund — capitalised at 6,280 kurus, living on a 942 kurus annual *nema* — and produces real
+- `HistorEE_codebooks/logbook/4. tests done and results used or discarded.md`:989 (`avariz_vakfi_kirkcesme`) -- se. `PY0`'s actual gate is the existence of a fund, and `MC1` only correlates with it.** `avariz_vakfi_kirkcesme` is the form on which the two come apart — a fund without mutualisation — which is the standing rule working as intended: a dependence as
+- `HistorEE_codebooks/logbook/4. tests done and results used or discarded.md`:1083 (`avariz_vakfi_kirkcesme`) -- `avariz_vakfi_kirkcesme` outputs a collective good (upkeep and staff of the *ulu cami*, *medrese* and *imarethane*; the quarter's collective obligations) **and**
+- `HistorEE_codebooks/logbook/4. tests done and results used or discarded.md`:15 (`bruderschaft_salzburg`) -- Prejudices any later blind coding on every entity characteristic, on `avariz_vakfi` and `bruderschaft_salzburg`, and on the `legal-personhood` and `capital-immobility` group signatures. Record at `claude/mutual-pole-coding-2026-09-04.md`.
+- `HistorEE_codebooks/logbook/4. tests done and results used or discarded.md`:19 (`bruderschaft_salzburg`) -- y `locator`, the `organizational_form_type.csv` rows for `joint_stock`, `confraternita`, `bruderschaft_salzburg`, `avariz_vakfi`, `deed_of_settlement_company`, both `compagnie_antwerpen`, `voc_1602`, `casa_san_giorgio` and both *maone* **in full**, `
+- `HistorEE_codebooks/logbook/5. quality and nature of sources.md`:639 (`avariz_fund`) -- **`avariz_fund` — Kars 2020 and Gürsoy 2019 are only *partly* independent.** Different registers and different jurisdictions, but one city: Kars works İstanbul Şer
+- `HistorEE_codebooks/logbook/5. quality and nature of sources.md`:643 (`avariz_fund`) -- ourced.** The entry below counts eight Turkish items with working text layers bearing on `avariz_fund` and lists `PZAJH2I7`, `QV6QJQSI` and `4A3NGT8T` among them. **Those three are not in collection `CGNZ38XG`**, which is the collection the brief nam
+- `HistorEE_codebooks/logbook/5. quality and nature of sources.md`:659 (`avariz_fund`) -- **`avariz_fund` was coded against `CGNZ38XG` only, which the brief named. The topical collection for this form is `B9Z8XKHJ`, "HistorEE — Ottoman communal funds an
+- `HistorEE_codebooks/logbook/5. quality and nature of sources.md`:671 (`avariz_fund`) -- 025, Yasa et al. 2026, Stefini 2024; Çizakça 1997 is a two-page excerpt. **Every cell on `avariz_fund` should be treated as provisional pending that pass**, and the type row now says so.
+- `HistorEE_codebooks/logbook/5. quality and nature of sources.md`:699 (`avariz_fund`) -- ep for the six uncoded pooling forms — `huiguan`, `gongsi`, `huf`, `confraternity_fund`, `avariz_fund`, `caravan_partnership`. The brief is `claude/six-pooling-forms-acquisition-brief.md`; what belongs here is the source-quality finding and the three
+- `HistorEE_codebooks/logbook/5. quality and nature of sources.md`:752 (`avariz_fund`) -- 8–1239 AH; the text is now searchable and that series is reachable. It bears directly on `avariz_fund`.
+- `HistorEE_codebooks/logbook/5. quality and nature of sources.md`:756 (`avariz_fund`) -- **What is readable is unevenly distributed, and one form carries the batch.** `avariz_fund` has eight Turkish-language items with working text layers (`GAZN2XVN` 62k chars, `NAQKKKN7` 75k, `D9QXKFHX` 43k, `GRRRG2CI` 22k, `VM4K33C4` 73k, pl
+- `HistorEE_codebooks/logbook/5. quality and nature of sources.md`:641 (`avariz_vakfi`) -- , debt and security — not the granting of relief. So `VF1` and `VF2` are `.NR` here, and `avariz_vakfi_kirkcesme`'s `VF1=official-adjudication` at *high* may be recording the same selection effect rather than a fact about how loss was established. Fl
+- `HistorEE_codebooks/logbook/5. quality and nature of sources.md`:665 (`avariz_vakfi`) -- ecurity at all**. The value stands on Kars; the confidence does not, and low now matches `avariz_vakfi_kirkcesme RB3`, whose own low was set on this exact ground.
+- `HistorEE_codebooks/logbook/5. quality and nature of sources.md`:758 (`avariz_vakfi`) -- Do not reimpose a language cap on the Turkish material.** The rule is already settled in `avariz_vakfi_kirkcesme`'s `key_source` and was nearly re-broken here: confidence records the strength of the evidence, and reviewability is a separate fact carr
+- `HistorEE_codebooks/logbook/5. quality and nature of sources.md`:851 (`avariz_vakfi`) -- `source_ref` *and* `notes` appeared to show `societas_maris` resting on Pryor (8 cells), `avariz_vakfi_kirkcesme` on Gazzini and Krešić, `guild_relief_england` on Wallis and `bodemerij_amsterdam` on Gadžo-Kasumović. **All of those were false positive
+- `HistorEE_codebooks/logbook/5. quality and nature of sources.md`:641 (`avariz_vakfi_kirkcesme`) -- , debt and security — not the granting of relief. So `VF1` and `VF2` are `.NR` here, and `avariz_vakfi_kirkcesme`'s `VF1=official-adjudication` at *high* may be recording the same selection effect rather than a fact about how loss was established. Fl
+- `HistorEE_codebooks/logbook/5. quality and nature of sources.md`:665 (`avariz_vakfi_kirkcesme`) -- ecurity at all**. The value stands on Kars; the confidence does not, and low now matches `avariz_vakfi_kirkcesme RB3`, whose own low was set on this exact ground.
+- `HistorEE_codebooks/logbook/5. quality and nature of sources.md`:758 (`avariz_vakfi_kirkcesme`) -- Do not reimpose a language cap on the Turkish material.** The rule is already settled in `avariz_vakfi_kirkcesme`'s `key_source` and was nearly re-broken here: confidence records the strength of the evidence, and reviewability is a separate fact carr
+- `HistorEE_codebooks/logbook/5. quality and nature of sources.md`:851 (`avariz_vakfi_kirkcesme`) -- `source_ref` *and* `notes` appeared to show `societas_maris` resting on Pryor (8 cells), `avariz_vakfi_kirkcesme` on Gazzini and Krešić, `guild_relief_england` on Wallis and `bodemerij_amsterdam` on Gadžo-Kasumović. **All of those were false positive
+- `HistorEE_codebooks/logbook/6. other.md`:24 (`The record of non-survivors survives where failure was administered`) -- no chamber impounding anything and their ledgers are gone. Vault note: `myfoamrepo/notes/The record of non-survivors survives where failure was administered.md`.
+- `HistorEE_codebooks/records/NOTES-joint-stock-scope-2026-09-05.md`:95 (`avariz_vakfi`) -- census is at **803**. Five forms have been added since and at least two have sub-pools: `avariz_vakfi`, whose own CHANGELOG entry records nine *bölük* each with its own trustee and cash under a mahalle scoping, and the two `compagnie_antwerpen` rows
+- `HistorEE_codebooks/records/NOTES-joint-stock-scope-2026-09-05.md`:95 (`bruderschaft_salzburg`) -- , whose *fuori del corpo* fund is recorded as a sub-pool in their `CI1` and `LP1` notes. `bruderschaft_salzburg` and `deed_of_settlement_company` need checking; the English row's notes argue the trust fund is the whole arrangement and not a sub-pool,
+- `HistorEE_codebooks/records/NOTES-joint-stock-scope-verification-2026-09-06.md`:28 (`avariz_vakfi`) -- | `avariz_vakfi` | **yes**, against its own type row | Kıvrım 2019, printed 39–40, Tablo 1 and Tablo 2, re-read in the Turkish | 8 / 4 | 0 |
+- `HistorEE_codebooks/records/NOTES-joint-stock-scope-verification-2026-09-06.md`:34 (`avariz_vakfi`) -- **`avariz_vakfi` is the one that was genuinely contested and MS asked for it to be tested rather than assumed.** Its type row scopes the arrangement down to the *b
+- `HistorEE_codebooks/records/NOTES-joint-stock-scope-verification-2026-09-06.md`:29 (`bruderschaft_salzburg`) -- | `bruderschaft_salzburg` | no | Klieber: one association, one *Vermögen*, one annual balance; affiliation does not pool capital | 8 / 3 | 0 |
+- `HistorEE_codebooks/records/NOTES-mutual-pole-2026-09-04.md`:109 (`avariz_fund`) -- | `avariz_vakfi` | `avariz_vakfi_kirkcesme`, `avariz_fund` | `same-institution` |
+- `HistorEE_codebooks/records/NOTES-mutual-pole-2026-09-04.md`:11 (`avariz_vakfi`) -- Three rows are proposed: **`avariz_vakfi`**, **`friendly_society_england`**, **`confraternita`**.
+- `HistorEE_codebooks/records/NOTES-mutual-pole-2026-09-04.md`:31 (`avariz_vakfi`) -- 1. **`avariz_vakfi` will separate from `waqf_khayri` on `FP1` and on little else.** If it separates on nothing but `FP1`, the row is a purpose variant of a coded form
+- `HistorEE_codebooks/records/NOTES-mutual-pole-2026-09-04.md`:32 (`avariz_vakfi`) -- 2. **`avariz_vakfi AP4` is the one cell that could break `AP4` open.** `AP4` currently holds two forms and a single value; it discriminates nothing. The mahalle endow
+- `HistorEE_codebooks/records/NOTES-mutual-pole-2026-09-04.md`:61 (`avariz_vakfi`) -- **`avariz_vakfi` — richly answerable.** Across the four Turkish items: *mütevelli* 36/45/40/17, *vakfiye* 2/3/5/–, *vâkıf* 2/4/–/19, *kadı* 8/13/9/7, *muhasebe* 1/
+- `HistorEE_codebooks/records/NOTES-mutual-pole-2026-09-04.md`:97 (`avariz_vakfi`) -- in the Ottoman Empire*** — whether the *mahalle* itself is a legal person. This decides `avariz_vakfi`'s coding unit before a cell is opened: is the endowment the entity, or is the quarter the entity and the endowment its property? DOI prefix **`10.
+- `HistorEE_codebooks/records/NOTES-mutual-pole-2026-09-04.md`:100 (`avariz_vakfi`) -- l controversy and the classic empirical series. Çizakça is already cited in logbook 4 on `avariz_vakfi_kirkcesme`, so the loss census and the entity census would rest on a shared source at exactly one point; declare it.
+- `HistorEE_codebooks/records/NOTES-mutual-pole-2026-09-04.md`:109 (`avariz_vakfi`) -- | `avariz_vakfi` | `avariz_vakfi_kirkcesme`, `avariz_fund` | `same-institution` |
+- `HistorEE_codebooks/records/NOTES-mutual-pole-2026-09-04.md`:113 (`avariz_vakfi`) -- risk is real and is not the same as the co-occurrence.** Küçük 2025 is the source behind `avariz_vakfi_kirkcesme`'s accounting cells and is also the best entity source for the new row. Where a cell in the new row and a cell in the old row rest on the
+- `HistorEE_codebooks/records/NOTES-mutual-pole-2026-09-04.md`:327 (`avariz_vakfi`) -- **`avariz_vakfi` + `confraternita`, coded blind. `friendly_society_england` deferred to a second batch.** MS's decision, and it is the decision the 2026-08-30 cred
+- `HistorEE_codebooks/records/NOTES-mutual-pole-2026-09-04.md`:100 (`avariz_vakfi_kirkcesme`) -- l controversy and the classic empirical series. Çizakça is already cited in logbook 4 on `avariz_vakfi_kirkcesme`, so the loss census and the entity census would rest on a shared source at exactly one point; declare it.
+- `HistorEE_codebooks/records/NOTES-mutual-pole-2026-09-04.md`:109 (`avariz_vakfi_kirkcesme`) -- | `avariz_vakfi` | `avariz_vakfi_kirkcesme`, `avariz_fund` | `same-institution` |
+- `HistorEE_codebooks/records/NOTES-mutual-pole-2026-09-04.md`:113 (`avariz_vakfi_kirkcesme`) -- risk is real and is not the same as the co-occurrence.** Küçük 2025 is the source behind `avariz_vakfi_kirkcesme`'s accounting cells and is also the best entity source for the new row. Where a cell in the new row and a cell in the old row rest on the
+- `HistorEE_codebooks/records/NOTES-mutual-pole-coding-2026-09-04.md`:31 (`avariz_fund`) -- - `avariz_vakfi` → `avariz_fund@loss_mitigation_forms`; `avariz_vakfi_kirkcesme@loss_mitigation_forms`, basis **`same-institution`**, as directed.
+- `HistorEE_codebooks/records/NOTES-mutual-pole-coding-2026-09-04.md`:31 (`avariz_vakfi`) -- - `avariz_vakfi` → `avariz_fund@loss_mitigation_forms`; `avariz_vakfi_kirkcesme@loss_mitigation_forms`, basis **`same-institution`**, as directed.
+- `HistorEE_codebooks/records/NOTES-mutual-pole-coding-2026-09-04.md`:39 (`avariz_vakfi`) -- Küçük 2025 is the sole source of `avariz_vakfi_kirkcesme`'s twenty-three cells in `loss_mitigation_forms` **and** the best entity source for `avariz_vakfi` here. The overlapping pages are printe
+- `HistorEE_codebooks/records/NOTES-mutual-pole-coding-2026-09-04.md`:44 (`avariz_vakfi`) -- 2. **`avariz_vakfi` shares a doctrinal substrate with `waqf_khayri`.** Agreement at `TS1`, `TS2`, `CI2`, `LR2`, `LR4`, `MG1` and `FP1` rests on the law of *vakıf*, no
+- `HistorEE_codebooks/records/NOTES-mutual-pole-coding-2026-09-04.md`:52 (`avariz_vakfi`) -- | `avariz_vakfi` | 21 | 7 | 4 |
+- `HistorEE_codebooks/records/NOTES-mutual-pole-coding-2026-09-04.md`:59 (`avariz_vakfi`) -- **`avariz_vakfi`.** `LP1` — no source puts the personhood question; the DIA definition Kars quotes at 164 is the genus. `AP1` — not answered, and the sentence that
+- `HistorEE_codebooks/records/NOTES-mutual-pole-coding-2026-09-04.md`:69 (`avariz_vakfi`) -- disclosure is in the cell note, and the test offered to a reviewer is the contrast with `avariz_vakfi`, where the same value was considered and declined** because the donors there are named individuals relieving a quarter they do not draw on.
+- `HistorEE_codebooks/records/NOTES-mutual-pole-coding-2026-09-04.md`:79 (`avariz_vakfi`) -- 1. **`avariz_vakfi LP2=1` is a stronger value than `waqf_khayri LP2=P`, and `LP3=1` is stronger than its `P`.** The ground is that Kuran describes waqf doctrine while
+- `HistorEE_codebooks/records/NOTES-mutual-pole-coding-2026-09-04.md`:80 (`avariz_vakfi`) -- 2. **`avariz_vakfi LP3=1` carries the `begijnhof` caveat.** Standing is always exercised through the *mütevelli*, and Kars 183 says he is "a creditor like any other".
+- `HistorEE_codebooks/records/NOTES-mutual-pole-coding-2026-09-04.md`:81 (`avariz_vakfi`) -- 3. **`avariz_vakfi MG2=collective` is the batch's main substantive result and is `medium` for a stated reason.** Many deeds name the trustee themselves (Kars 176; Gür
+- `HistorEE_codebooks/records/NOTES-mutual-pole-coding-2026-09-04.md`:82 (`avariz_vakfi`) -- 4. **The scoping of `avariz_vakfi` to the fiscal community unit is a decision, not a description.** Kıvrım 39 has Ammu mahalle divided into nine *bölük* each with its own trustee an
+- `HistorEE_codebooks/records/NOTES-mutual-pole-coding-2026-09-04.md`:125 (`avariz_vakfi`) -- ew substantive separation inside `legal-personhood`, which the checker does not print.** `avariz_vakfi` is the census's first form reading `LP2=1` **and** `LP3=1` — capacity to hold property and standing to sue, both full — and it does so with `LP1=.
+- `HistorEE_codebooks/records/NOTES-mutual-pole-coding-2026-09-04.md`:127 (`avariz_vakfi`) -- **Two new group signatures.** `[legal-personhood]` gains `{.NR, 1, 1}` (`avariz_vakfi`) and `{.NR, 1, .NR}` (`bruderschaft_salzburg`); `[capital-immobility]` gains `{AP2:.NR, CI2:1}` on both rows.
+- `HistorEE_codebooks/records/NOTES-mutual-pole-coding-2026-09-04.md`:31 (`avariz_vakfi_kirkcesme`) -- - `avariz_vakfi` → `avariz_fund@loss_mitigation_forms`; `avariz_vakfi_kirkcesme@loss_mitigation_forms`, basis **`same-institution`**, as directed.
+- `HistorEE_codebooks/records/NOTES-mutual-pole-coding-2026-09-04.md`:39 (`avariz_vakfi_kirkcesme`) -- Küçük 2025 is the sole source of `avariz_vakfi_kirkcesme`'s twenty-three cells in `loss_mitigation_forms` **and** the best entity source for `avariz_vakfi` here. The overlapping pages are printe
+- `HistorEE_codebooks/records/NOTES-mutual-pole-coding-2026-09-04.md`:19 (`bruderschaft_salzburg`) -- on.** `confraternita` is created as an **uncoded umbrella** type row. The coded row is **`bruderschaft_salzburg`** — the post-Tridentine Bruderschaft and Liebesbund of the city and archdiocese of Salzburg, 1600–1950, in Klieber's own term of art the
+- `HistorEE_codebooks/records/NOTES-mutual-pole-coding-2026-09-04.md`:32 (`bruderschaft_salzburg`) -- - `confraternita` (umbrella) → `bruderschaft_salzburg`; `confraternity_fund@loss_mitigation_forms`, basis **`same-institution`**, on the `confraternity_fund` / `confraternity_fund_it` preceden
+- `HistorEE_codebooks/records/NOTES-mutual-pole-coding-2026-09-04.md`:33 (`bruderschaft_salzburg`) -- - `bruderschaft_salzburg` → `confraternita`, basis **`same-institution`**.
+- `HistorEE_codebooks/records/NOTES-mutual-pole-coding-2026-09-04.md`:35 (`bruderschaft_salzburg`) -- n would be **false**: `confraternity_fund_it` is Gazzini's medieval Italian material and `bruderschaft_salzburg` is Klieber's early-modern Salzburg material — different institution, region and centuries. A false co-occurrence declaration is worse tha
+- `HistorEE_codebooks/records/NOTES-mutual-pole-coding-2026-09-04.md`:53 (`bruderschaft_salzburg`) -- | `bruderschaft_salzburg` | 16 | 13 | 3 |
+- `HistorEE_codebooks/records/NOTES-mutual-pole-coding-2026-09-04.md`:55 (`bruderschaft_salzburg`) -- `bruderschaft_salzburg`'s thirteen `.NR` cells are mostly one fact: Klieber's field is the organisation type, its *Totendienst*, its membership and its finances,
+- `HistorEE_codebooks/records/NOTES-mutual-pole-coding-2026-09-04.md`:61 (`bruderschaft_salzburg`) -- **`bruderschaft_salzburg`.** `LP1`, `LP3`, `AP1`, `AP2`, `AP3`, `TS3`, `CI3`, `CI4`, `LR1`, `LR2`, `LR6`, `FP2` — all source silence, each with the pages read reco
+- `HistorEE_codebooks/records/NOTES-mutual-pole-coding-2026-09-04.md`:69 (`bruderschaft_salzburg`) -- **Exactly one of those eleven is filled by this batch: `FP1=mutual-provision`, by `bruderschaft_salzburg`.** It rests on Klieber's own historical definition at printed 50 — an association formed "zur Bildung geistig-geistlicher Fonds … für ein
+- `HistorEE_codebooks/records/NOTES-mutual-pole-coding-2026-09-04.md`:83 (`bruderschaft_salzburg`) -- 5. **`bruderschaft_salzburg` should probably be split, and is not.** *Selbständig* against *betreut* is Klieber's own axis and it spans `MG2`. Two rows on one source
+- `HistorEE_codebooks/records/NOTES-mutual-pole-coding-2026-09-04.md`:127 (`bruderschaft_salzburg`) -- atures.** `[legal-personhood]` gains `{.NR, 1, 1}` (`avariz_vakfi`) and `{.NR, 1, .NR}` (`bruderschaft_salzburg`); `[capital-immobility]` gains `{AP2:.NR, CI2:1}` on both rows.
+- `HistorEE_codebooks/records/NOTES-shielding-witness-2026-09-05.md`:56 (`avariz_vakfi`) -- ing producing a third all-`.NR` `entity-shielding` result, on sources partly shared with `avariz_vakfi`. **Rejected on evidence, not on the sibling objection alone.**
+- `HistorEE_codebooks/records/NOTES-shielding-witness-2026-09-05.md`:227 (`avariz_vakfi`) -- - **A caution worth carrying**: `AP4=P` was reached on `avariz_vakfi` and declined on 09-04, because the census reserves `P` for structural half-presence within one arrangement and not for heterogeneity across instan
+- `HistorEE_codebooks/records/NOTES-shielding-witness-2026-09-05.md`:80 (`bruderschaft_salzburg`) -- nchanged from 2026-09-04 except that `FP1=mutual-provision` has left the set — filled by `bruderschaft_salzburg`, and now a one-instance value. **`LR5=na` remains shadowed by the `.NA` sentinel (logbook 1) and `LR1=none` remains suspect on its `labou
+- `HistorEE_codebooks/records/NOTES-shielding-witness-2026-09-05.md`:92 (`bruderschaft_salzburg`) -- | `FP1` | `mutual-provision` | `bruderschaft_salzburg` |
+- `HistorEE_codebooks/records/proposed-retire-joint-stock-cells-2026-09-06.csv`:3 (`avariz_vakfi`) -- rogeneity across time or instances, the ground on which AP4=P was reached and DECLINED on avariz_vakfi on 2026-09-04. Not recodeable: 0 is right for 1600-1800 only, and the row's period is not 1600-1800."
+- `HistorEE_codebooks/records/proposed-rows-mutual-pole-2026-09-04.csv`:17 (`avariz_fund`) -- at is the tax's liability, not the arrangement's, and importing it is the move refused at avariz_fund MB3 in the loss census."
+- `HistorEE_codebooks/records/proposed-rows-mutual-pole-2026-09-04.csv`:20 (`avariz_fund`) -- o the tax, which this row does not code. This reproduces the loss census's own finding at avariz_fund (logbook 4, 2026-08-19 (iv) and (v)); the agreement is not independent, and the reader should know that the two censuses read the same pages of the
+- `HistorEE_codebooks/records/proposed-rows-mutual-pole-2026-09-04.csv`:30 (`avariz_fund`) -- only because they passed through the court, the selection effect already recorded against avariz_fund VF1 in logbook 5, 2026-08-19 (ii). It does not weaken FP4, which asks precisely about legibility, but it should be stated."
+- `HistorEE_codebooks/records/proposed-rows-mutual-pole-2026-09-04.csv`:2 (`avariz_vakfi`) -- OF-0644,avariz_vakfi,LP1,.NR,.NR,.NR,"Kars 2020, 164; Küçük 2025, 149-152; Kıvrım 2019, 35-36; Gürsoy 2019, 105-113",tr,ai,full,none,unreviewed,"SCOPE: the Ottoman maha
+- `HistorEE_codebooks/records/proposed-rows-mutual-pole-2026-09-04.csv`:3 (`avariz_vakfi`) -- OF-0645,avariz_vakfi,LP2,1,medium,articulated,"Kars 2020, 174, 181-182; Kıvrım 2019, 39",tr,ai,full,none,unreviewed,"SCOPE: the Ottoman mahalle/koy avariz akcesi vakfi
+- `HistorEE_codebooks/records/proposed-rows-mutual-pole-2026-09-04.csv`:4 (`avariz_vakfi`) -- OF-0646,avariz_vakfi,LP3,1,medium,articulated,"Kars 2020, 174, 183-184; Kıvrım 2019, 38-39",tr,ai,full,none,unreviewed,"SCOPE: the Ottoman mahalle/koy avariz akcesi vak
+- `HistorEE_codebooks/records/proposed-rows-mutual-pole-2026-09-04.csv`:5 (`avariz_vakfi`) -- OF-0647,avariz_vakfi,AP1,.NR,.NR,.NR,"Kars 2020, 183; Kıvrım 2019, 39",tr,ai,full,none,unreviewed,"SCOPE: the Ottoman mahalle/koy avariz akcesi vakfi - the endowment co
+- `HistorEE_codebooks/records/proposed-rows-mutual-pole-2026-09-04.csv`:6 (`avariz_vakfi`) -- OF-0648,avariz_vakfi,AP2,.NR,.NR,.NR,"Kars 2020, 179; Küçük 2025, 151; Gürsoy 2019, 110",tr,ai,full,none,unreviewed,"SCOPE: the Ottoman mahalle/koy avariz akcesi vakfi
+- `HistorEE_codebooks/records/proposed-rows-mutual-pole-2026-09-04.csv`:7 (`avariz_vakfi`) -- OF-0649,avariz_vakfi,AP3,.NR,.NR,.NR,"Küçük 2025, 154; Kars 2020, 167-168",tr,ai,full,none,unreviewed,"SCOPE: the Ottoman mahalle/koy avariz akcesi vakfi - the endowmen
+- `HistorEE_codebooks/records/proposed-rows-mutual-pole-2026-09-04.csv`:8 (`avariz_vakfi`) -- OF-0650,avariz_vakfi,AP4,1,medium,articulated,"Kars 2020, 170-172, 175-178; Kıvrım 2019, 37",tr,ai,full,none,unreviewed,"SCOPE: the Ottoman mahalle/koy avariz akcesi va
+- `HistorEE_codebooks/records/proposed-rows-mutual-pole-2026-09-04.csv`:9 (`avariz_vakfi`) -- OF-0651,avariz_vakfi,TS1,1,high,articulated,"Küçük 2025, 155, 161; Kars 2020, 174; Gürsoy 2019, 105, 121",tr,ai,full,none,unreviewed,"SCOPE: the Ottoman mahalle/koy ava
+- `HistorEE_codebooks/records/proposed-rows-mutual-pole-2026-09-04.csv`:10 (`avariz_vakfi`) -- OF-0652,avariz_vakfi,TS2,open,high,.NR,"Kars 2020, 164, 167; Küçük 2025, 152",tr,ai,full,none,unreviewed,"SCOPE: the Ottoman mahalle/koy avariz akcesi vakfi - the endow
+- `HistorEE_codebooks/records/proposed-rows-mutual-pole-2026-09-04.csv`:11 (`avariz_vakfi`) -- OF-0653,avariz_vakfi,TS3,P,medium,.NR,"Gürsoy 2019, 112-113; Kıvrım 2019, 37",tr,ai,full,none,unreviewed,"SCOPE: the Ottoman mahalle/koy avariz akcesi vakfi - the endow
+- `HistorEE_codebooks/records/proposed-rows-mutual-pole-2026-09-04.csv`:12 (`avariz_vakfi`) -- OF-0654,avariz_vakfi,TS4,P,low,.NR,"Kıvrım 2019, 36; Kars 2020, 168, 175-176",tr,ai,full,none,unreviewed,"SCOPE: the Ottoman mahalle/koy avariz akcesi vakfi - the endow
+- `HistorEE_codebooks/records/proposed-rows-mutual-pole-2026-09-04.csv`:13 (`avariz_vakfi`) -- OF-0655,avariz_vakfi,CI1,common,medium,.NR,"Gürsoy 2019, 105; Küçük 2025, 154-155",tr,ai,full,none,unreviewed,"SCOPE: the Ottoman mahalle/koy avariz akcesi vakfi - the
+- `HistorEE_codebooks/records/proposed-rows-mutual-pole-2026-09-04.csv`:14 (`avariz_vakfi`) -- OF-0656,avariz_vakfi,CI2,1,high,articulated,"Kars 2020, 179; Küçük 2025, 151; Gürsoy 2019, 110",tr,ai,full,none,unreviewed,"SCOPE: the Ottoman mahalle/koy avariz akcesi
+- `HistorEE_codebooks/records/proposed-rows-mutual-pole-2026-09-04.csv`:15 (`avariz_vakfi`) -- OF-0657,avariz_vakfi,CI3,.NR,.NR,.NR,"Kars 2020, 178-179; Küçük 2025, 152-156; Kıvrım 2019, 37-39",tr,ai,full,none,unreviewed,"SCOPE: the Ottoman mahalle/koy avariz akc
+- `HistorEE_codebooks/records/proposed-rows-mutual-pole-2026-09-04.csv`:16 (`avariz_vakfi`) -- OF-0658,avariz_vakfi,CI4,.NR,.NR,.NR,"Kars 2020, 178-179; Gürsoy 2019, 105",tr,ai,full,none,unreviewed,"SCOPE: the Ottoman mahalle/koy avariz akcesi vakfi - the endowme
+- `HistorEE_codebooks/records/proposed-rows-mutual-pole-2026-09-04.csv`:17 (`avariz_vakfi`) -- OF-0659,avariz_vakfi,LR1,.NR,.NR,.NR,"Kars 2020, 167; Kıvrım 2019, 36",tr,ai,full,none,unreviewed,"SCOPE: the Ottoman mahalle/koy avariz akcesi vakfi - the endowment co
+- `HistorEE_codebooks/records/proposed-rows-mutual-pole-2026-09-04.csv`:18 (`avariz_vakfi`) -- OF-0660,avariz_vakfi,LR2,veiled,medium,.NR,"Küçük 2025, 154; Kars 2020, 176, 183-184; Gürsoy 2019, 110",tr,ai,full,none,unreviewed,"SCOPE: the Ottoman mahalle/koy avari
+- `HistorEE_codebooks/records/proposed-rows-mutual-pole-2026-09-04.csv`:19 (`avariz_vakfi`) -- OF-0661,avariz_vakfi,LR3,0,medium,.NR,"Küçük 2025, 154; Kars 2020, 175-176",tr,ai,full,none,unreviewed,"SCOPE: the Ottoman mahalle/koy avariz akcesi vakfi - the endowme
+- `HistorEE_codebooks/records/proposed-rows-mutual-pole-2026-09-04.csv`:20 (`avariz_vakfi`) -- OF-0662,avariz_vakfi,LR4,0,medium,.NR,"Kars 2020, 167; Küçük 2025, 152; Kıvrım 2019, 37",tr,ai,full,none,unreviewed,"SCOPE: the Ottoman mahalle/koy avariz akcesi vakfi
+- `HistorEE_codebooks/records/proposed-rows-mutual-pole-2026-09-04.csv`:21 (`avariz_vakfi`) -- OF-0663,avariz_vakfi,LR5,.NA,.NA,.NA,.NA,.NA,ai,.NA,none,unreviewed,"SCOPE: the Ottoman mahalle/koy avariz akcesi vakfi - the endowment constituted for one fiscal commu
+- `HistorEE_codebooks/records/proposed-rows-mutual-pole-2026-09-04.csv`:22 (`avariz_vakfi`) -- OF-0664,avariz_vakfi,LR6,.NA,.NA,.NA,.NA,.NA,ai,.NA,none,unreviewed,"SCOPE: the Ottoman mahalle/koy avariz akcesi vakfi - the endowment constituted for one fiscal commu
+- `HistorEE_codebooks/records/proposed-rows-mutual-pole-2026-09-04.csv`:23 (`avariz_vakfi`) -- OF-0665,avariz_vakfi,MG1,beneficiary,high,articulated,"Kars 2020, 167-168, 176-177; Küçük 2025, 152",tr,ai,full,none,unreviewed,"SCOPE: the Ottoman mahalle/koy avariz a
+- `HistorEE_codebooks/records/proposed-rows-mutual-pole-2026-09-04.csv`:24 (`avariz_vakfi`) -- OF-0666,avariz_vakfi,MG2,collective,medium,articulated,"Kıvrım 2019, 38, 40-41; Kars 2020, 173-174",tr,ai,full,none,unreviewed,"SCOPE: the Ottoman mahalle/koy avariz ak
+- `HistorEE_codebooks/records/proposed-rows-mutual-pole-2026-09-04.csv`:25 (`avariz_vakfi`) -- OF-0667,avariz_vakfi,MG3,.NA,.NA,.NA,.NA,.NA,ai,.NA,none,unreviewed,"SCOPE: the Ottoman mahalle/koy avariz akcesi vakfi - the endowment constituted for one fiscal commu
+- `HistorEE_codebooks/records/proposed-rows-mutual-pole-2026-09-04.csv`:26 (`avariz_vakfi`) -- OF-0668,avariz_vakfi,MG4,religious,medium,.NR,"Kars 2020, 175; Küçük 2025, 149-151",tr,ai,full,none,unreviewed,"SCOPE: the Ottoman mahalle/koy avariz akcesi vakfi - the
+- `HistorEE_codebooks/records/proposed-rows-mutual-pole-2026-09-04.csv`:27 (`avariz_vakfi`) -- OF-0669,avariz_vakfi,FP1,pious-charitable,medium,.NR,"Kars 2020, 164, 185; Kıvrım 2019, 37; Küçük 2025, 152",tr,ai,full,none,unreviewed,"SCOPE: the Ottoman mahalle/koy
+- `HistorEE_codebooks/records/proposed-rows-mutual-pole-2026-09-04.csv`:28 (`avariz_vakfi`) -- OF-0670,avariz_vakfi,FP2,.NR,.NR,.NR,"Kars 2020, 184-185; Kıvrım 2019, 36-37",tr,ai,full,none,unreviewed,"SCOPE: the Ottoman mahalle/koy avariz akcesi vakfi - the endow
+- `HistorEE_codebooks/records/proposed-rows-mutual-pole-2026-09-04.csv`:29 (`avariz_vakfi`) -- OF-0671,avariz_vakfi,FP3,P,low,.NR,"Kıvrım 2019, 37",tr,ai,full,none,unreviewed,"SCOPE: the Ottoman mahalle/koy avariz akcesi vakfi - the endowment constituted for one
+- `HistorEE_codebooks/records/proposed-rows-mutual-pole-2026-09-04.csv`:30 (`avariz_vakfi`) -- OF-0672,avariz_vakfi,FP4,1,high,articulated,"Kars 2020, 173; Kıvrım 2019, 38-39, 40-41; Küçük 2025, 155; Gürsoy 2019, 97, 110",tr,ai,full,none,unreviewed,"SCOPE: the Ot
+- `HistorEE_codebooks/records/proposed-rows-mutual-pole-2026-09-04.csv`:31 (`avariz_vakfi`) -- OF-0673,avariz_vakfi,CF1,0,medium,.NR,"Küçük 2025, 150-151; Gürsoy 2019, 110; Kars 2020, 179-181",tr,ai,full,none,unreviewed,"SCOPE: the Ottoman mahalle/koy avariz akce
+- `HistorEE_codebooks/records/proposed-rows-mutual-pole-2026-09-04.csv`:32 (`avariz_vakfi`) -- OF-0674,avariz_vakfi,CF2,.NA,.NA,.NA,.NA,.NA,ai,.NA,none,unreviewed,"SCOPE: the Ottoman mahalle/koy avariz akcesi vakfi - the endowment constituted for one fiscal commu
+- `HistorEE_codebooks/records/proposed-rows-mutual-pole-2026-09-04.csv`:33 (`avariz_vakfi`) -- OF-0675,avariz_vakfi,CF3,multilateral,medium,.NR,"Gürsoy 2019, 105; Kars 2020, 170-172; Kıvrım 2019, 37, 39",tr,ai,full,none,unreviewed,"SCOPE: the Ottoman mahalle/koy
+- `HistorEE_codebooks/records/proposed-rows-mutual-pole-2026-09-04.csv`:46 (`avariz_vakfi`) -- perpetually undiminished principal spending only its income is also what CI2=1 records on avariz_vakfi, reached in an unrelated tradition. That is a parallel drafting solution and nothing in this batch licenses a claim of descent or of independent ar
+- `HistorEE_codebooks/records/proposed-rows-mutual-pole-2026-09-04.csv`:59 (`avariz_vakfi`) -- Klieber's own definition and his own title; the same value was CONSIDERED AND DECLINED on avariz_vakfi, where the sources do not support it, and that contrast is offered as the test of whether the gap or the source did the work here."
+- `HistorEE_codebooks/records/proposed-rows-mutual-pole-2026-09-04.csv`:27 (`bruderschaft_salzburg`) -- tance set before writing this cell. It is declined anyway, and the same value IS coded on bruderschaft_salzburg where the source supports it - which is the contrast a reviewer should use to judge whether the gap or the sources were driving."
+- `HistorEE_codebooks/records/proposed-rows-mutual-pole-2026-09-04.csv`:34 (`bruderschaft_salzburg`) -- OF-0676,bruderschaft_salzburg,LP1,.NR,.NR,.NR,"Klieber 2001, 34-70, esp. 50, 68",de,ai,full,none,unreviewed,"SCOPE: the post-Tridentine Salzburg Bruderschaft/Liebesbund
+- `HistorEE_codebooks/records/proposed-rows-mutual-pole-2026-09-04.csv`:35 (`bruderschaft_salzburg`) -- OF-0677,bruderschaft_salzburg,LP2,1,high,articulated,"Klieber 2001, 42, 55, 57, 58",de,ai,full,none,unreviewed,"SCOPE: the post-Tridentine Salzburg Bruderschaft/Liebesb
+- `HistorEE_codebooks/records/proposed-rows-mutual-pole-2026-09-04.csv`:36 (`bruderschaft_salzburg`) -- OF-0678,bruderschaft_salzburg,LP3,.NR,.NR,.NR,"Klieber 2001, 55, 57, 68",de,ai,full,none,unreviewed,"SCOPE: the post-Tridentine Salzburg Bruderschaft/Liebesbund as Klie
+- `HistorEE_codebooks/records/proposed-rows-mutual-pole-2026-09-04.csv`:37 (`bruderschaft_salzburg`) -- OF-0679,bruderschaft_salzburg,AP1,.NR,.NR,.NR,"Klieber 2001, 42, 56-59",de,ai,full,none,unreviewed,"SCOPE: the post-Tridentine Salzburg Bruderschaft/Liebesbund as Klieb
+- `HistorEE_codebooks/records/proposed-rows-mutual-pole-2026-09-04.csv`:38 (`bruderschaft_salzburg`) -- OF-0680,bruderschaft_salzburg,AP2,.NR,.NR,.NR,"Klieber 2001, 58-59",de,ai,full,none,unreviewed,"SCOPE: the post-Tridentine Salzburg Bruderschaft/Liebesbund as Klieber d
+- `HistorEE_codebooks/records/proposed-rows-mutual-pole-2026-09-04.csv`:39 (`bruderschaft_salzburg`) -- OF-0681,bruderschaft_salzburg,AP3,.NR,.NR,.NR,"Klieber 2001, 34-70",de,ai,full,none,unreviewed,"SCOPE: the post-Tridentine Salzburg Bruderschaft/Liebesbund as Klieber d
+- `HistorEE_codebooks/records/proposed-rows-mutual-pole-2026-09-04.csv`:40 (`bruderschaft_salzburg`) -- OF-0682,bruderschaft_salzburg,AP4,.NA,.NA,.NA,.NA,.NA,ai,.NA,none,unreviewed,"SCOPE: the post-Tridentine Salzburg Bruderschaft/Liebesbund as Klieber defines it (his ter
+- `HistorEE_codebooks/records/proposed-rows-mutual-pole-2026-09-04.csv`:41 (`bruderschaft_salzburg`) -- OF-0683,bruderschaft_salzburg,TS1,1,high,analyst-imposed,"Klieber 2001, 39, 46, 64, 67",de,ai,full,none,unreviewed,"SCOPE: the post-Tridentine Salzburg Bruderschaft/Lie
+- `HistorEE_codebooks/records/proposed-rows-mutual-pole-2026-09-04.csv`:42 (`bruderschaft_salzburg`) -- OF-0684,bruderschaft_salzburg,TS2,open,high,analyst-imposed,"Klieber 2001, 35, 50",de,ai,full,none,unreviewed,"SCOPE: the post-Tridentine Salzburg Bruderschaft/Liebesbu
+- `HistorEE_codebooks/records/proposed-rows-mutual-pole-2026-09-04.csv`:43 (`bruderschaft_salzburg`) -- OF-0685,bruderschaft_salzburg,TS3,.NR,.NR,.NR,"Klieber 2001, 38, 48, 68",de,ai,full,none,unreviewed,"SCOPE: the post-Tridentine Salzburg Bruderschaft/Liebesbund as Klie
+- `HistorEE_codebooks/records/proposed-rows-mutual-pole-2026-09-04.csv`:44 (`bruderschaft_salzburg`) -- OF-0686,bruderschaft_salzburg,TS4,0,medium,analyst-imposed,"Klieber 2001, 50, 52, 55",de,ai,full,none,unreviewed,"SCOPE: the post-Tridentine Salzburg Bruderschaft/Liebe
+- `HistorEE_codebooks/records/proposed-rows-mutual-pole-2026-09-04.csv`:45 (`bruderschaft_salzburg`) -- OF-0687,bruderschaft_salzburg,CI1,common,medium,analyst-imposed,"Klieber 2001, 42, 56-57, 59",de,ai,full,none,unreviewed,"SCOPE: the post-Tridentine Salzburg Bruderscha
+- `HistorEE_codebooks/records/proposed-rows-mutual-pole-2026-09-04.csv`:46 (`bruderschaft_salzburg`) -- OF-0688,bruderschaft_salzburg,CI2,1,medium,analyst-imposed,"Klieber 2001, 48, 56-57",de,ai,full,none,unreviewed,"SCOPE: the post-Tridentine Salzburg Bruderschaft/Liebes
+- `HistorEE_codebooks/records/proposed-rows-mutual-pole-2026-09-04.csv`:47 (`bruderschaft_salzburg`) -- OF-0689,bruderschaft_salzburg,CI3,.NR,.NR,.NR,"Klieber 2001, 44, 47-49",de,ai,full,none,unreviewed,"SCOPE: the post-Tridentine Salzburg Bruderschaft/Liebesbund as Klieb
+- `HistorEE_codebooks/records/proposed-rows-mutual-pole-2026-09-04.csv`:48 (`bruderschaft_salzburg`) -- OF-0690,bruderschaft_salzburg,CI4,.NR,.NR,.NR,"Klieber 2001, 44, 47-49",de,ai,full,none,unreviewed,"SCOPE: the post-Tridentine Salzburg Bruderschaft/Liebesbund as Klieb
+- `HistorEE_codebooks/records/proposed-rows-mutual-pole-2026-09-04.csv`:49 (`bruderschaft_salzburg`) -- OF-0691,bruderschaft_salzburg,LR1,.NR,.NR,.NR,"Klieber 2001, 34-70",de,ai,full,none,unreviewed,"SCOPE: the post-Tridentine Salzburg Bruderschaft/Liebesbund as Klieber d
+- `HistorEE_codebooks/records/proposed-rows-mutual-pole-2026-09-04.csv`:50 (`bruderschaft_salzburg`) -- OF-0692,bruderschaft_salzburg,LR2,.NR,.NR,.NR,"Klieber 2001, 52, 56, 67",de,ai,full,none,unreviewed,"SCOPE: the post-Tridentine Salzburg Bruderschaft/Liebesbund as Klie
+- `HistorEE_codebooks/records/proposed-rows-mutual-pole-2026-09-04.csv`:51 (`bruderschaft_salzburg`) -- OF-0693,bruderschaft_salzburg,LR3,0,medium,analyst-imposed,"Klieber 2001, 45, 48",de,ai,full,none,unreviewed,"SCOPE: the post-Tridentine Salzburg Bruderschaft/Liebesbun
+- `HistorEE_codebooks/records/proposed-rows-mutual-pole-2026-09-04.csv`:52 (`bruderschaft_salzburg`) -- OF-0694,bruderschaft_salzburg,LR4,1,high,articulated,"Klieber 2001, 42-43, 45",de,ai,full,none,unreviewed,"SCOPE: the post-Tridentine Salzburg Bruderschaft/Liebesbund a
+- `HistorEE_codebooks/records/proposed-rows-mutual-pole-2026-09-04.csv`:53 (`bruderschaft_salzburg`) -- OF-0695,bruderschaft_salzburg,LR5,diversifying,medium,analyst-imposed,"Klieber 2001, 45",de,ai,full,none,unreviewed,"SCOPE: the post-Tridentine Salzburg Bruderschaft/Li
+- `HistorEE_codebooks/records/proposed-rows-mutual-pole-2026-09-04.csv`:54 (`bruderschaft_salzburg`) -- OF-0696,bruderschaft_salzburg,LR6,.NR,.NR,.NR,"Klieber 2001, 52, 56, 67",de,ai,full,none,unreviewed,"SCOPE: the post-Tridentine Salzburg Bruderschaft/Liebesbund as Klie
+- `HistorEE_codebooks/records/proposed-rows-mutual-pole-2026-09-04.csv`:55 (`bruderschaft_salzburg`) -- OF-0697,bruderschaft_salzburg,MG1,membership,high,articulated,"Klieber 2001, 35, 44, 49, 50",de,ai,full,none,unreviewed,"SCOPE: the post-Tridentine Salzburg Bruderschaf
+- `HistorEE_codebooks/records/proposed-rows-mutual-pole-2026-09-04.csv`:56 (`bruderschaft_salzburg`) -- OF-0698,bruderschaft_salzburg,MG2,.NR,.NR,.NR,"Klieber 2001, 52-53, 66-67",de,ai,full,none,unreviewed,"SCOPE: the post-Tridentine Salzburg Bruderschaft/Liebesbund as Kl
+- `HistorEE_codebooks/records/proposed-rows-mutual-pole-2026-09-04.csv`:57 (`bruderschaft_salzburg`) -- OF-0699,bruderschaft_salzburg,MG3,0,high,articulated,"Klieber 2001, 47-48",de,ai,full,none,unreviewed,"SCOPE: the post-Tridentine Salzburg Bruderschaft/Liebesbund as Kl
+- `HistorEE_codebooks/records/proposed-rows-mutual-pole-2026-09-04.csv`:58 (`bruderschaft_salzburg`) -- OF-0700,bruderschaft_salzburg,MG4,religious,high,articulated,"Klieber 2001, 46, 48, 50, 66",de,ai,full,none,unreviewed,"SCOPE: the post-Tridentine Salzburg Bruderschaft
+- `HistorEE_codebooks/records/proposed-rows-mutual-pole-2026-09-04.csv`:59 (`bruderschaft_salzburg`) -- OF-0701,bruderschaft_salzburg,FP1,mutual-provision,high,articulated,"Klieber 2001, 42-43, 45, 50",de,ai,full,none,unreviewed,"SCOPE: the post-Tridentine Salzburg Bruder
+- `HistorEE_codebooks/records/proposed-rows-mutual-pole-2026-09-04.csv`:60 (`bruderschaft_salzburg`) -- OF-0702,bruderschaft_salzburg,FP2,.NR,.NR,.NR,"Klieber 2001, 61",de,ai,full,none,unreviewed,"SCOPE: the post-Tridentine Salzburg Bruderschaft/Liebesbund as Klieber defi
+- `HistorEE_codebooks/records/proposed-rows-mutual-pole-2026-09-04.csv`:61 (`bruderschaft_salzburg`) -- OF-0703,bruderschaft_salzburg,FP3,P,medium,analyst-imposed,"Klieber 2001, 35, 47, 61",de,ai,full,none,unreviewed,"SCOPE: the post-Tridentine Salzburg Bruderschaft/Liebe
+- `HistorEE_codebooks/records/proposed-rows-mutual-pole-2026-09-04.csv`:62 (`bruderschaft_salzburg`) -- OF-0704,bruderschaft_salzburg,FP4,P,medium,analyst-imposed,"Klieber 2001, 42, 50, 66, 68",de,ai,full,none,unreviewed,"SCOPE: the post-Tridentine Salzburg Bruderschaft/L
+- `HistorEE_codebooks/records/proposed-rows-mutual-pole-2026-09-04.csv`:63 (`bruderschaft_salzburg`) -- OF-0705,bruderschaft_salzburg,CF1,0,medium,analyst-imposed,"Klieber 2001, 43-44, 57, 65",de,ai,full,none,unreviewed,"SCOPE: the post-Tridentine Salzburg Bruderschaft/Li
+- `HistorEE_codebooks/records/proposed-rows-mutual-pole-2026-09-04.csv`:64 (`bruderschaft_salzburg`) -- OF-0706,bruderschaft_salzburg,CF2,.NA,.NA,.NA,.NA,.NA,ai,.NA,none,unreviewed,"SCOPE: the post-Tridentine Salzburg Bruderschaft/Liebesbund as Klieber defines it (his ter
+- `HistorEE_codebooks/records/proposed-rows-mutual-pole-2026-09-04.csv`:65 (`bruderschaft_salzburg`) -- OF-0707,bruderschaft_salzburg,CF3,multilateral,high,analyst-imposed,"Klieber 2001, 40-41, 64",de,ai,full,none,unreviewed,"SCOPE: the post-Tridentine Salzburg Bruderscha
+- `HistorEE_codebooks/records/proposed-type-rows-mutual-pole-2026-09-04.csv`:2 (`avariz_fund`) -- NOT the avârız itself: that error of fact was caught and corrected on the loss-census row avariz_fund on 2026-08-19 and is not repeated here. THE UNIT IS THE FISCAL COMMUNITY, NOT AUTOMATICALLY THE MAHALLE, and the reason is in the evidence. Kırkçeşm
+- `HistorEE_codebooks/records/proposed-type-rows-mutual-pole-2026-09-04.csv`:2 (`avariz_vakfi`) -- avariz_vakfi,Avarız akçesi vakfı (mahalle/köy extraordinary-levy endowment),Ottoman,17c-19c; coded 1618-1867,"NEW ROW, 2026-09-04, coded from four Turkish-langu
+- `HistorEE_codebooks/records/proposed-type-rows-mutual-pole-2026-09-04.csv`:2 (`avariz_vakfi_kirkcesme`) -- THE ROW WAS WRITTEN AND NOT AFTER. (i) THE SHARPEST ONE. Küçük 2025 is the source behind avariz_vakfi_kirkcesme's accounting cells in loss_mitigation_forms AND is this row's best entity source. Wherever a cell here and a cell there rest on the same
+- `HistorEE_codebooks/records/proposed-type-rows-mutual-pole-2026-09-04.csv`:3 (`bruderschaft_salzburg`) -- e, membership, entry, authorisation, succession and purpose. THE CODED CHILD IS THEREFORE bruderschaft_salzburg AND NOT AN ITALIAN ROW. WHAT THIS ROW IS FOR: to hold the split, on the confraternity_fund and guild_mutual_aid model, so that an Italian
+- `HistorEE_codebooks/records/proposed-type-rows-mutual-pole-2026-09-04.csv`:4 (`bruderschaft_salzburg`) -- bruderschaft_salzburg,Bruderschaft / Liebesbund (post-Tridentine Salzburg 'Fraternität'),Latin Christendom / German-speaking (Salzburg),1600-1950,"NEW ROW, 2026
+- `HistorEE_codebooks/vocabularies/loss_mitigation_type.csv`:53 (`avariz_vakfi`) -- ntly valuable and free of competing claims). Coded as a loss-mitigation form only through avariz_vakfi_kirkcesme, which is one. ÇİZAKÇA 1995 (JESHO 38:3, 313-354, 10.1163/1568520952600407) read in full via OCR, and it is the English-language anchor f
+- `HistorEE_codebooks/vocabularies/loss_mitigation_type.csv`:53 (`avariz_vakfi_kirkcesme`) -- ntly valuable and free of competing claims). Coded as a loss-mitigation form only through avariz_vakfi_kirkcesme, which is one. ÇİZAKÇA 1995 (JESHO 38:3, 313-354, 10.1163/1568520952600407) read in full via OCR, and it is the English-language anchor f
+- `HistorEE_codebooks/vocabularies/loss_mitigation_type.csv`:9 (`bruderschaft_salzburg`) -- el umbrella confraternita, uncoded for the same reason this row is, with one coded child, bruderschaft_salzburg (post-Tridentine Salzburg and its Liebesbund, 1600-1950, Klieber 2001). NOTE THE ASYMMETRY, WHICH IS DELIBERATE: confraternity_fund_it doe
+- `HistorEE_codebooks/vocabularies/organizational_form_characteristic.csv`:2 (`avariz_vakfi`) -- preferential withdrawals from a fund separate WITHIN the general fund of the company; and avariz_vakfi, AGAINST ITS OWN TYPE ROW'S SCOPING - Kivrim 2019, 39, Tablo 1 numbers Ammu as ONE of nine mahalle funds and subdivides it into nine boluk/hane wit
+- `HistorEE_codebooks/vocabularies/organizational_form_characteristic.csv`:3 (`avariz_vakfi`) -- preferential withdrawals from a fund separate WITHIN the general fund of the company; and avariz_vakfi, AGAINST ITS OWN TYPE ROW'S SCOPING - Kivrim 2019, 39, Tablo 1 numbers Ammu as ONE of nine mahalle funds and subdivides it into nine boluk/hane wit
+- `HistorEE_codebooks/vocabularies/organizational_form_characteristic.csv`:4 (`avariz_vakfi`) -- preferential withdrawals from a fund separate WITHIN the general fund of the company; and avariz_vakfi, AGAINST ITS OWN TYPE ROW'S SCOPING - Kivrim 2019, 39, Tablo 1 numbers Ammu as ONE of nine mahalle funds and subdivides it into nine boluk/hane wit
+- `HistorEE_codebooks/vocabularies/organizational_form_characteristic.csv`:5 (`avariz_vakfi`) -- preferential withdrawals from a fund separate WITHIN the general fund of the company; and avariz_vakfi, AGAINST ITS OWN TYPE ROW'S SCOPING - Kivrim 2019, 39, Tablo 1 numbers Ammu as ONE of nine mahalle funds and subdivides it into nine boluk/hane wit
+- `HistorEE_codebooks/vocabularies/organizational_form_characteristic.csv`:6 (`avariz_vakfi`) -- preferential withdrawals from a fund separate WITHIN the general fund of the company; and avariz_vakfi, AGAINST ITS OWN TYPE ROW'S SCOPING - Kivrim 2019, 39, Tablo 1 numbers Ammu as ONE of nine mahalle funds and subdivides it into nine boluk/hane wit
+- `HistorEE_codebooks/vocabularies/organizational_form_characteristic.csv`:8 (`avariz_vakfi`) -- RECTED 2026-09-08. This read 'two coded forms' from 2026-08-30 until today. The three are avariz_vakfi, begijnhof and waqf_khayri, all coding 1, with .NA on the other 21 - counted over the whole column, not sampled. THE COUNT WAS STALE ON THE DAY IT
+- `HistorEE_codebooks/vocabularies/organizational_form_characteristic.csv`:26 (`avariz_vakfi`) -- preferential withdrawals from a fund separate WITHIN the general fund of the company; and avariz_vakfi, AGAINST ITS OWN TYPE ROW'S SCOPING - Kivrim 2019, 39, Tablo 1 numbers Ammu as ONE of nine mahalle funds and subdivides it into nine boluk/hane wit
+- `HistorEE_codebooks/vocabularies/organizational_form_characteristic.csv`:28 (`avariz_vakfi`) -- preferential withdrawals from a fund separate WITHIN the general fund of the company; and avariz_vakfi, AGAINST ITS OWN TYPE ROW'S SCOPING - Kivrim 2019, 39, Tablo 1 numbers Ammu as ONE of nine mahalle funds and subdivides it into nine boluk/hane wit
+- `HistorEE_codebooks/vocabularies/organizational_form_characteristic.csv`:30 (`avariz_vakfi`) -- preferential withdrawals from a fund separate WITHIN the general fund of the company; and avariz_vakfi, AGAINST ITS OWN TYPE ROW'S SCOPING - Kivrim 2019, 39, Tablo 1 numbers Ammu as ONE of nine mahalle funds and subdivides it into nine boluk/hane wit
+- `HistorEE_codebooks/vocabularies/organizational_form_characteristic.csv`:2 (`bruderschaft_salzburg`) -- meration makes the mahalle the arrangement and the boluk a partition of it. Not sub-pool: bruderschaft_salzburg, one association with one Vermoegen reported as a single annual balance; and deed_of_settlement_company, whose trust settles LEGAL TITLE o
+- `HistorEE_codebooks/vocabularies/organizational_form_characteristic.csv`:3 (`bruderschaft_salzburg`) -- meration makes the mahalle the arrangement and the boluk a partition of it. Not sub-pool: bruderschaft_salzburg, one association with one Vermoegen reported as a single annual balance; and deed_of_settlement_company, whose trust settles LEGAL TITLE o
+- `HistorEE_codebooks/vocabularies/organizational_form_characteristic.csv`:4 (`bruderschaft_salzburg`) -- meration makes the mahalle the arrangement and the boluk a partition of it. Not sub-pool: bruderschaft_salzburg, one association with one Vermoegen reported as a single annual balance; and deed_of_settlement_company, whose trust settles LEGAL TITLE o
+- `HistorEE_codebooks/vocabularies/organizational_form_characteristic.csv`:5 (`bruderschaft_salzburg`) -- meration makes the mahalle the arrangement and the boluk a partition of it. Not sub-pool: bruderschaft_salzburg, one association with one Vermoegen reported as a single annual balance; and deed_of_settlement_company, whose trust settles LEGAL TITLE o
+- `HistorEE_codebooks/vocabularies/organizational_form_characteristic.csv`:6 (`bruderschaft_salzburg`) -- meration makes the mahalle the arrangement and the boluk a partition of it. Not sub-pool: bruderschaft_salzburg, one association with one Vermoegen reported as a single annual balance; and deed_of_settlement_company, whose trust settles LEGAL TITLE o
+- `HistorEE_codebooks/vocabularies/organizational_form_characteristic.csv`:26 (`bruderschaft_salzburg`) -- meration makes the mahalle the arrangement and the boluk a partition of it. Not sub-pool: bruderschaft_salzburg, one association with one Vermoegen reported as a single annual balance; and deed_of_settlement_company, whose trust settles LEGAL TITLE o
+- `HistorEE_codebooks/vocabularies/organizational_form_characteristic.csv`:28 (`bruderschaft_salzburg`) -- meration makes the mahalle the arrangement and the boluk a partition of it. Not sub-pool: bruderschaft_salzburg, one association with one Vermoegen reported as a single annual balance; and deed_of_settlement_company, whose trust settles LEGAL TITLE o
+- `HistorEE_codebooks/vocabularies/organizational_form_characteristic.csv`:30 (`bruderschaft_salzburg`) -- meration makes the mahalle the arrangement and the boluk a partition of it. Not sub-pool: bruderschaft_salzburg, one association with one Vermoegen reported as a single annual balance; and deed_of_settlement_company, whose trust settles LEGAL TITLE o
+- `HistorEE_codebooks/vocabularies/organizational_form_type.csv`:14 (`avariz_vakfi`) -- y across instances or across time - the ground on which AP4=P was reached and DECLINED on avariz_vakfi on 2026-09-04. BOTH CELLS WERE THEREFORE REMOVED, NOT RECODED, ON MS'S AUTHORITY, 2026-09-06: OF-0032 and OF-0033 are deleted and this row now carr
+- `HistorEE_codebooks/vocabularies/organizational_form_type.csv`:54 (`bruderschaft_salzburg`) -- e, membership, entry, authorisation, succession and purpose. THE CODED CHILD IS THEREFORE bruderschaft_salzburg AND NOT AN ITALIAN ROW. WHAT THIS ROW IS FOR: to hold the split, on the confraternity_fund and guild_mutual_aid model, so that an Italian
+- `myfoamrepo/mocs/MOC - Ottoman archives.md`:14 (`avariz_fund`) -- ed for the archives behind rows the census already carries — `waqf_khayri`, `waqf_ahli`, `avariz_fund`, `avariz_vakfi`, `avariz_vakfi_kirkcesme`, `cash_waqf` (parked), `qirad` and `mudaraba`.
+- `myfoamrepo/mocs/MOC - Ottoman archives.md`:71 (`avariz_fund`) -- | `avariz_fund`, `avariz_vakfi` | [withheld] | İstanbul Mahkemesi 3, 10, 12, 18, 20, 22; Evkâf Muhasebeciliği | **3 for at least four registers** / 2 | Ottoman Tur
+- `myfoamrepo/mocs/MOC - Ottoman archives.md`:72 (`avariz_fund`) -- | `avariz_fund`, `avariz_vakfi` | [withheld] | Ayntab; Bursa | 2 (İSAM) | Ottoman Turkish; siyakat |
+- `myfoamrepo/mocs/MOC - Ottoman archives.md`:83 (`avariz_fund`) -- **1. The funding map reaches a coded row.** The Istanbul half of `avariz_fund`'s evidence may be the sample a publication programme chose. See [withheld].
+- `myfoamrepo/mocs/MOC - Ottoman archives.md`:89 (`avariz_fund`) -- e three a source used.** The census's `avariz_vakfi_kirkcesme` rests on an account book, `avariz_fund` on court registers.
+- `myfoamrepo/mocs/MOC - Ottoman archives.md`:103 (`avariz_fund`) -- e Kars's six registers read from the edition or from the originals?** It decides whether `avariz_fund`'s Istanbul scope is "Istanbul" or "the printed registers".
+- `myfoamrepo/mocs/MOC - Ottoman archives.md`:14 (`avariz_vakfi`) -- ives behind rows the census already carries — `waqf_khayri`, `waqf_ahli`, `avariz_fund`, `avariz_vakfi`, `avariz_vakfi_kirkcesme`, `cash_waqf` (parked), `qirad` and `mudaraba`.
+- `myfoamrepo/mocs/MOC - Ottoman archives.md`:71 (`avariz_vakfi`) -- | `avariz_fund`, `avariz_vakfi` | [withheld] | İstanbul Mahkemesi 3, 10, 12, 18, 20, 22; Evkâf Muhasebeciliği | **3 for at least four registers** / 2 | Ottoman Turkish, court han
+- `myfoamrepo/mocs/MOC - Ottoman archives.md`:72 (`avariz_vakfi`) -- | `avariz_fund`, `avariz_vakfi` | [withheld] | Ayntab; Bursa | 2 (İSAM) | Ottoman Turkish; siyakat |
+- `myfoamrepo/mocs/MOC - Ottoman archives.md`:73 (`avariz_vakfi`) -- | `avariz_vakfi_kirkcesme` | [withheld] | Kırkçeşme *avarız akçesi vakıf defteri*, 1834–1867 ⚠️ shelfmark | 1–2 ⚠️ | siyakat |
+- `myfoamrepo/mocs/MOC - Ottoman archives.md`:89 (`avariz_vakfi`) -- en two waqf rows may be a difference in which of the three a source used.** The census's `avariz_vakfi_kirkcesme` rests on an account book, `avariz_fund` on court registers.
+- `myfoamrepo/mocs/MOC - Ottoman archives.md`:14 (`avariz_vakfi_kirkcesme`) -- the census already carries — `waqf_khayri`, `waqf_ahli`, `avariz_fund`, `avariz_vakfi`, `avariz_vakfi_kirkcesme`, `cash_waqf` (parked), `qirad` and `mudaraba`.
+- `myfoamrepo/mocs/MOC - Ottoman archives.md`:73 (`avariz_vakfi_kirkcesme`) -- | `avariz_vakfi_kirkcesme` | [withheld] | Kırkçeşme *avarız akçesi vakıf defteri*, 1834–1867 ⚠️ shelfmark | 1–2 ⚠️ | siyakat |
+- `myfoamrepo/mocs/MOC - Ottoman archives.md`:89 (`avariz_vakfi_kirkcesme`) -- en two waqf rows may be a difference in which of the three a source used.** The census's `avariz_vakfi_kirkcesme` rests on an account book, `avariz_fund` on court registers.
+- `myfoamrepo/notes/Count degrees of freedom not cells.md`:69 (`avariz_vakfi`) -- ries **three** substantive cells across the whole census: `waqf_khayri`, `begijnhof` and `avariz_vakfi`, **all coding `1`**, with `.NA` on the other twenty-one forms. Verified against `data.csv` at 833 rows, 2026-09-09. Four consecutive coding batche
+- `myfoamrepo/notes/Drelichman and Voth 2014 on the debts and defaults of Philip II.md`:13 (`Archivo General de Simancas`) -- fiscal accounts for 1566–96 and codes 438 short-term loan contracts (*asientos*) from the Archivo General de Simancas. It is the evidentiary base for six claims in this vault; the claims are elsewhere, the apparatus is here.
+- `myfoamrepo/notes/Drelichman and Voth 2014 on the debts and defaults of Philip II.md`:41 (`Archivo General de Simancas`) -- Archivo General de Simancas, Contadurías Generales, legajos 84–92, are the *asiento* contracts from which the 438-contract database is built. The authors report
+- `myfoamrepo/notes/The contingent asiento is a missing form in loss_mitigation_forms.md`:28 (`Archivo General de Simancas`) -- er with the *Cliometrica* article, carry the contractual detail. The underlying series is Archivo General de Simancas, Contadurías Generales, legajos 84–92, if verification is wanted later.
+
+## Limits
+
+Removal stops leakage; it does not create independence. Same coder and same
+model means this remains test-retest, not inter-rater — logbook 4 2026-08-13 (iv).
+A different model (recorded in coder_model / coder_effort) is a second rater with
+a shared upstream, not an independent one — logbook 6 2026-09-26. Named effort
+levels are not comparable across models.
+The operator must name every relevant --withhold-sessions slug; the script cannot
+guess which sessions formed expectations. Content that legitimately belongs -- other
+forms' row notes, key_source fields -- is NOT scrubbed, and should not be: the blind
+covers the forms under test, not the whole matrix. FOR A RE-CODING
+(--withhold-types) the forms under test are the exception and are scrubbed
+everywhere they are stated: their data.csv rows, their vocabulary type rows
+(whose key_source states the very reasoning under test), every codebook.md, and
+the component views that tabulate them. Before 2026-09-07 the type rows and the
+views were left in place, which made a re-coding bundle state its own answer.

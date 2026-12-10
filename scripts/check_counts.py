@@ -45,7 +45,9 @@ tracked record makes checkable, and checks nothing else.
   C9  quoted hashes           every sha256 quoted in backticks in records/*.md,
                               logbook/*.md or CHANGELOG.md is the hash of a
                               tracked file, or of a manifest entry excepted
-                              under C8 (a source PDF or a declared class).
+                              under C8 (a source PDF or a declared class). A
+                              bundle manifest's "Skills shipped" line quotes a
+                              digest over a skill folder and is not checked.
 
 "Tracked" means in Git's index, read from .git/index without running Git, so
 that a pre-commit run checks what is staged and a local run agrees with CI. A
@@ -411,7 +413,11 @@ def tracked_hashes(worktree=False):
     idx = None if worktree else index_entries()
     if idx is None:
         for f in ROOT.rglob("*"):
-            if f.is_file() and ".git" not in f.parts and not any(part.startswith("proposed") for part in f.parts):
+            # proposed*/ is ignored as a directory (.gitignore); a file in records/ named
+            # proposed-rows-… is tracked and counts (fixed 2026-12-10: the test read the
+            # file name too, so --worktree missed every records/proposed-* file).
+            rel = f.relative_to(ROOT).parts
+            if f.is_file() and ".git" not in rel and not any(part.startswith("proposed") for part in rel[:-1]):
                 out.setdefault(hashlib.sha256(f.read_bytes()).hexdigest(), []).append(f)
         return out, "working tree"
     unstaged = []
@@ -503,8 +509,17 @@ def check_quoted(hashes):
     for f in files:
         for m in re.finditer(r"sha256[^`\n]{0,40}`([0-9a-f]{64})`", f.read_text(encoding="utf-8")):
             n += 1
-            if m.group(1) not in hashes and m.group(1) not in pdfs:
-                fail("C9", f"{f.relative_to(ROOT)}: quoted sha256 {m.group(1)[:12]}… matches no tracked file")
+            if m.group(1) in hashes or m.group(1) in pdfs:
+                continue
+            # A bundle manifest's "Skills shipped" line quotes a digest over a whole skill
+            # folder (make_blind_bundle.skills_shipped), not the hash of a file, and the
+            # skill it names may since have changed. No tracked file can match it; it is
+            # checked against the bundle, not here. Added 2026-12-10, when the first
+            # manifest with such lines came into records/ (NOTES-bundle-rescue-2026-12-10.md).
+            line = f.read_text(encoding="utf-8")[:m.end()].rsplit("\n", 1)[-1]
+            if re.match(r"- `[^`]*\.agents/skills/[^`/]+` version \S+ -- sha256 `", line):
+                continue
+            fail("C9", f"{f.relative_to(ROOT)}: quoted sha256 {m.group(1)[:12]}… matches no tracked file")
     return n
 
 

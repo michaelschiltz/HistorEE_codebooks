@@ -1,0 +1,21 @@
+doctrine/CHARACTER-CODING.md test 1: replaced "returned `coupled` for the *muḍāraba*, the *commenda* and the *ʿisqa* alike."
+schema/organizational_forms.datapackage.json: source_lang description (x2, data and recodings): removed the source for which ca was added
+schema/loss_mitigation_forms.datapackage.json: source_lang description (x2, data and recodings): removed the source for which ca was added
+vocab AP1.definition: replaced "; Barcelona, Recognoverunt proceres c. 69)"
+vocab AP1.definition: replaced " comanda P -> .NR,"
+vocab CI1.definition: ruling file name withheld (x1)
+vocab CI5.definition: ruling file name withheld (x1)
+vocab MG2.definition: ruling file name withheld (x1)
+vocab CF2.definition: ruling file name withheld (x1)
+vocab/organizational_form_characteristic.csv: no exemplar column; 33 rows kept
+vocab VF1.definition: ruling file name withheld (x1)
+vocab VF1.definition: replaced "(Consolat cap. 279; the amin"
+vocab VF1.definition: replaced "First instance: comanda_alloc (Consolat cap. 279). Candidate second instances, not yet cod…"
+vocab VF1.definition: replaced "Three instances, three traditions sharing a Near Eastern and Mediterranean legal substrate…"
+vocab VF1.definition: replaced "commenda_alloc is a fourth instance"
+vocab VF1.definition: replaced "The four commenda-family rows now agree on claimant-oath."
+vocab RB3.definition: ruling file name withheld (x1)
+vocab RB3.definition: replaced "; the Catalan general obligation of goods secures the commendatary's duty to render accoun…"
+vocab/loss_mitigation_characteristic.csv: exemplar column dropped; 10 rows kept
+scope/types-in-scope.csv: name and tradition as in the census; the parenthetical evidence lists in period withheld; key_source, cooccurs_with and boundary columns not supplied
+cells-in-scope.csv: 43 cells; recoding ids OF-R0265..OF-R0297, LM-R0098..LM-R0107

@@ -1,0 +1,44 @@
+census,record_id,type_id,char_id,recoding_id_blind,blind_test
+organizational_forms,OF-0836,comanda,LP1,OF-R0265,yes
+organizational_forms,OF-0837,comanda,LP2,OF-R0266,yes
+organizational_forms,OF-0838,comanda,LP3,OF-R0267,yes
+organizational_forms,OF-0839,comanda,AP1,OF-R0268,yes
+organizational_forms,OF-0840,comanda,AP2,OF-R0269,yes
+organizational_forms,OF-0841,comanda,AP3,OF-R0270,yes
+organizational_forms,OF-0842,comanda,AP4,OF-R0271,yes
+organizational_forms,OF-0843,comanda,TS1,OF-R0272,yes
+organizational_forms,OF-0844,comanda,TS2,OF-R0273,yes
+organizational_forms,OF-0845,comanda,TS3,OF-R0274,yes
+organizational_forms,OF-0846,comanda,TS4,OF-R0275,yes
+organizational_forms,OF-0847,comanda,CI1,OF-R0276,yes
+organizational_forms,OF-0848,comanda,CI2,OF-R0277,yes
+organizational_forms,OF-0849,comanda,CI3,OF-R0278,yes
+organizational_forms,OF-0850,comanda,CI4,OF-R0279,yes
+organizational_forms,OF-0851,comanda,LR1,OF-R0280,yes
+organizational_forms,OF-0852,comanda,LR2,OF-R0281,yes
+organizational_forms,OF-0853,comanda,LR3,OF-R0282,yes
+organizational_forms,OF-0854,comanda,LR4,OF-R0283,yes
+organizational_forms,OF-0855,comanda,LR5,OF-R0284,yes
+organizational_forms,OF-0856,comanda,LR6,OF-R0285,yes
+organizational_forms,OF-0857,comanda,MG1,OF-R0286,yes
+organizational_forms,OF-0858,comanda,MG2,OF-R0287,yes
+organizational_forms,OF-0859,comanda,MG3,OF-R0288,yes
+organizational_forms,OF-0860,comanda,MG4,OF-R0289,yes
+organizational_forms,OF-0861,comanda,FP1,OF-R0290,yes
+organizational_forms,OF-0862,comanda,FP2,OF-R0291,yes
+organizational_forms,OF-0863,comanda,FP3,OF-R0292,yes
+organizational_forms,OF-0864,comanda,FP4,OF-R0293,yes
+organizational_forms,OF-0865,comanda,CF1,OF-R0294,yes
+organizational_forms,OF-0866,comanda,CF2,OF-R0295,no: boundary (the census separates comanda from comanda_ad_societatem on the loss rule)
+organizational_forms,OF-0867,comanda,CF3,OF-R0296,yes
+organizational_forms,OF-0900,comanda,CI5,OF-R0297,yes
+loss_mitigation_forms,LM-0741,comanda_alloc,MC1,LM-R0098,no: the type name states it
+loss_mitigation_forms,LM-0742,comanda_alloc,MB3,LM-R0099,yes
+loss_mitigation_forms,LM-0743,comanda_alloc,RB1,LM-R0100,no: boundary (loss rule)
+loss_mitigation_forms,LM-0744,comanda_alloc,RB2,LM-R0101,no: boundary (loss rule); code it all the same
+loss_mitigation_forms,LM-0745,comanda_alloc,RB3,LM-R0102,yes
+loss_mitigation_forms,LM-0746,comanda_alloc,RB4,LM-R0103,no: boundary (loss rule)
+loss_mitigation_forms,LM-0747,comanda_alloc,PR1,LM-R0104,yes
+loss_mitigation_forms,LM-0748,comanda_alloc,PY0,LM-R0105,yes
+loss_mitigation_forms,LM-0749,comanda_alloc,VF1,LM-R0106,yes
+loss_mitigation_forms,LM-0750,comanda_alloc,VF2,LM-R0107,yes

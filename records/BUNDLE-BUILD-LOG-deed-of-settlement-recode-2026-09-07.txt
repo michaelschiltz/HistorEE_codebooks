@@ -1,0 +1,38 @@
+copied HistorEE_codebooks at faa6e378
+  stripped column 'exemplar' from loss_mitigation_characteristic.csv
+  removed from 1. database architecture.md: ## 2026-09-07 — ai — three defects flagged and not repaired: the `AP2`/`CI2` increment comes apart cleanly, `MG2` cannot express managerial hierarchy, and `AP3`/`LR1` assume a determinacy their period did not have
+  removed from 1. database architecture.md: ## 2026-09-06 (ii) — ai — `record_id` gaps are permitted and contiguity is not a rule; the census opens its first two, and the reason is that the schema already said so
+  removed from 1. database architecture.md: ## 2026-09-06 — ai — the sub-pool audit is re-run at 803 rows, three of the five new forms are sub-pool forms, no cell moves, and eight definitions stop asserting a prohibition that was discharged five days ago
+  removed from 2. data inclusion and exclusion.md: ## 2026-09-07 — ai — the narrowed English chartered corporation is coded at full 32, the row `joint_stock`'s own `key_source` recommended; and the period question is answered against both options as it was put
+  removed from 2. data inclusion and exclusion.md: ## 2026-09-06 (ii) — ai — `joint_stock`'s two cells are removed, not recoded; the row joins the census's ten uncoded umbrellas and the `legal-personality` column is left to its own children
+  removed from 2. data inclusion and exclusion.md: ## 2026-09-06 — ai — `joint_stock` is declared an umbrella and its two cells do not survive; narrowing and retirement rejected on evidence; the English chartered corporation named as the row that should exist instead
+  removed from 2. data inclusion and exclusion.md: ## 2026-09-05 (ii) — ai — `deed_of_settlement_company` in, the Antwerp form in as two phase rows, and both scopes settled against the source rather than against the slug
+  removed from 3. software packages and algorithms employed.md: ## 2026-09-07 — ai — `make_blind_bundle.py` could not blind a RE-CODING: it left the type row and every view standing, and it could not see what survived; three additions, and the audit found a real leak on its first run
+  removed from 3. software packages and algorithms employed.md: ## 2026-09-05 — ai — `build_views.py` emitted unpadded Markdown tables while `build_codebook.py` padded them; the views are now padded by the same function
+  removed from 4. tests done and results used or discarded.md: ## 2026-09-07 (ii) — ai — the reconnaissance budget for the `deed_of_settlement_company` re-coding, declared before it was spent and reconciled after: it ended one rung under, and the one rung that was spent found two defects that would have made the bundle state its own answer
+  removed from 4. tests done and results used or discarded.md: ## 2026-09-07 — ai — the operator's ten withheld predictions are reconciled against the coding: six confirmed, three falsified, one part-falsified; and the matrix gains one signature, no new value, and three empty components
+  removed from 4. tests done and results used or discarded.md: ## 2026-09-06 — ai — the sub-pool prohibition is discharged and moves no cell; `joint_stock` is settled as an uncoded umbrella and its two cells fail; `LR1` is shown to be missing a regime and the repair is refused
+  removed from 4. tests done and results used or discarded.md: ## 2026-09-05 (ii) — ai — `TS1` takes `P` for the first time, `AP2` is shown to be asking two questions, and the checker hides two of the batch's own separations
+  removed 8 standing-table row(s) for withheld session(s) from 4. tests done and results used or discarded.md (a row states what its session spent, and which cells it prejudices)
+  removed from 5. quality and nature of sources.md: ## 2026-09-07 (iv) — ai — two of the four acquisitions arrived and were read; neither moves a cell on this row, one repairs a Zotero record that would have produced a false citation, and one puts a second witness against a neighbouring row's `AP1`
+  removed from 5. quality and nature of sources.md: ## 2026-09-07 (iii) — ai — Harris's silence on `AP1` re-tested in the period's own idiom and it holds; the HKS independence is chronological rather than doctrinal; and a literature search finds the creditor-ranking question unasked of the chartered corporation
+  removed from 5. quality and nature of sources.md: ## 2026-09-07 (ii) — ai — the batch's top-ranked acquisition is unobtainable, and it was over-ranked anyway; the replacement covers only half the period, and this logbook had already said why
+  removed from 5. quality and nature of sources.md: ## 2026-09-07 — ai — Harris 2000 coded: offset re-derived at twenty-two points, HKS independence measured at zero, and an independent witness who does not testify on the disputed point
+  removed from 5. quality and nature of sources.md: ## 2026-09-06 (ii) — ai — Harris 2000 acquired and verified: it is the 2004 CUP eBook of the 2000 first edition, not the 2011 reprint, and it does NOT close the `LR1` gap I said it would
+  removed from 5. quality and nature of sources.md: ## 2026-09-06 — ai — "Harris 2020" named three held works, the article is the one `joint_stock` cites, and the reading puts a second witness directly against three coded `voc` cells
+  removed from 5. quality and nature of sources.md: ## 2026-09-05 (ii) — ai — two offsets verified independently of the brief, one DOI resolved and one confirmed absent, a volume/issue year discrepancy, and an independence failure at the level of the author
+  removed 64 row(s) for chartered_corporation_england, deed_of_settlement_company from organizational_forms/data.csv
+  removed clearing_records/codebook.md (row counts would betray the removal)
+  removed loss_mitigation_forms/codebook.md (row counts would betray the removal)
+  removed organizational_forms/codebook.md (row counts would betray the removal)
+  removed 2 vocabulary row(s) for chartered_corporation_england, deed_of_settlement_company from vocabularies/organizational_form_type.csv (key_source states the reasoning under test)
+  regenerated 9 view(s) for organizational_forms from the scrubbed data.csv
+  removed CHANGELOG.md (it records the reasoning under test)
+copied myfoamrepo at 4257039d
+  removed note: Harris 2020 on the late plurality of limited liability
+  removed note: The corporation is not the omega - the naties are an undisplaced niche
+  dereferenced withheld titles in 13 file(s)
+  regenerated graph/ from the scrubbed note set; removed 1 stale artefact(s) the exporter does not rewrite (graph.svg) -- they embed the titles of the removed notes
+
+bundle: /sessions/rcw-01ru9ri4icf7rkytuvuq1bsn/mnt/GitHub/_blind-deed-of-settlement-recode-2026-09-07
+manifest: /sessions/rcw-01ru9ri4icf7rkytuvuq1bsn/mnt/GitHub/_blind-deed-of-settlement-recode-2026-09-07.manifest.md
