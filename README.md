@@ -17,12 +17,13 @@ HistorEE_codebooks/
 │   ├── datapackage.json       machine-readable schema (Frictionless Table Schema)
 │   └── codebook.md            human-readable codebook — GENERATED, do not hand-edit
 ├── datasets/_template/        scaffold for a new dataset — copy it, don't edit in place
-├── datasets/LICENSE           MIT — code-style licence text present in the data folder
 ├── datasets/LICENSE-DATA.md   pointer reaffirming the CC-BY-4.0 default and override policy
 ├── vocabularies/              controlled vocabularies (one CSV per coded field)
 ├── logbook/                   narrative decision log (the even-keel convention)
 ├── records/                   batch record: briefs, priors, blind-coding prompts, rows as proposed — tracked, preserved verbatim
 ├── Claude outputs/            pilot designs from assistant sessions, cited from the logbooks
+├── onboarding/                dated, self-guided walk-throughs for newcomers, as Marp decks (excluded from blind bundles)
+├── references/works.csv       resolves every work a source_ref names to a Zotero item
 ├── views/                     reader-facing scoped matrices — GENERATED, one per declared component
 ├── scripts/build_codebook.py  regenerates every codebook.md from its datapackage.json
 ├── scripts/build_views.py     regenerates every matrix in views/
@@ -36,6 +37,7 @@ HistorEE_codebooks/
 ├── .github/CODEOWNERS         enforces review on schema/data/vocabulary changes to protected main
 ├── .githooks/                 pre-commit: generated files current · pre-push: research-ledger (git config core.hooksPath .githooks)
 ├── .vscode/settings.json      opens codebook.md and views/ read-only in VS Code
+├── .marprc.yml                Marp CLI settings for the onboarding decks (local pictures, the historee theme)
 ├── CONTRIBUTING.md            the coding manual — read before touching data
 ├── CHARACTER-CODING.md        when a new characteristic is warranted, and when it is a mistake
 ├── AGENTS.md                  rules governing any agent working in this repository, and the list of skills

@@ -3,9 +3,7 @@
 #   npx @marp-team/marp-cli onboarding/ee2027-historee-2026-12-05.md --pdf
 # allowLocalFiles: PDF, PPTX and image exports otherwise leave out every picture
 # stored in the repository (onboarding/marp/img/), with no error; only pictures
-# loaded from a web address survive. HTML exports are not affected by this setting,
-# but they link the pictures by relative path: to move one elsewhere, run
-#   python3 scripts/inline_deck_images.py DECK.md EXPORT.html
+# loaded from a web address survive. HTML exports are not affected by this setting.
 allowLocalFiles: true
 themeSet:
   - onboarding/marp/historee.css
