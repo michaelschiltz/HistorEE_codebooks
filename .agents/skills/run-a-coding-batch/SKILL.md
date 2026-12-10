@@ -2,7 +2,7 @@
 name: "run-a-coding-batch"
 description: "Run a HistorEE_codebooks coding batch end to end: set up the blind bundle and the separate coding chat, then apply an approved proposal to the live repo — schema, vocabulary, data, generated files, logbooks, CHANGELOG and commit messages. Use when planning a batch, building a blind bundle, or when the maintainer says to write a proposal into the live tree."
 metadata:
-  version: "2026-12-08.1"
+  version: "2026-12-10.1"
   canonical: "HistorEE_codebooks/.agents/skills/run-a-coding-batch"
 ---
 
@@ -50,6 +50,8 @@ The operator chat reads `references/operator.md` in full before any reconnaissan
 **So: write `records/PRIORS-<slug>-<date>.md` and have the maintainer COMMIT it before the coding chat opens a source.** A commit that precedes another commit is evidence; a file that merely exists is not. It costs one commit per batch, and it is the only thing that makes the blind checkable by someone who was not here. A batch whose priors were not committed first should say so in its own notes.
 
 **The coding chat confirms the priors commit itself, by its hash, before it opens a source; a report is not evidence** (ruled 2026-12-04, CONTRIBUTING §3). On 2026-12-04 the shirka-shutafut priors import failed unnoticed (`python` is not on the maintainer's Mac) and the coder opened its sources on «Everything was pushed» with nothing committed (`records/CORRECTIONS-shirka-shutafut-priors-ordering-2026-12-04.md`). Before opening `sources/`, the coder needs either the `git log` line of the priors commit pasted by the maintainer, with the priors' sha256 printed from `records/` matching the hash the coder printed when writing them, or, where it can read the live tree, the file in `.git/index` with the matching blob hash. Without one of the two it waits.
+
+**The prompt on record must be the prompt given, and its hash proves it** (ruled 2026-12-10, CONTRIBUTING §3). With its priors, the coding chat prints the sha256 of the prompt exactly as it received it: the file at the bundle's root, or the text the maintainer pasted, saved as a file first. At application the copy that goes into `records/PROMPT-…` must carry that hash. If the operator's copy differs, the bundle's copy goes in under a successor name (`-bundle-copy-`) and a `CORRECTIONS-` file says which one was given. On 2026-12-10 the tracked `PROMPT-chartered-corporation-coding-v2-2026-09-06.txt` (90 lines) turned out not to be what the coder had read; the 145-line copy at the bundle's root was, and it was settled only because the coder's notes happened to repeat four sentences found in it alone (`records/CORRECTIONS-chartered-corporation-prompt-v2-2026-12-10.md`).
 
 ## Where the paperwork lives
 
@@ -105,7 +107,7 @@ Then answer these six, plainly, unprompted:
 
 ## The application pipeline
 
-The application chat reads `references/application.md` in full before it writes anything into the live tree: the pipeline in order, rewriting a CSV without reformatting it, version bumps, and the checks, with what each one does and does not test.
+The application chat reads `references/application.md` in full before it writes anything into the live tree: the pipeline in order, rewriting a CSV without reformatting it, version bumps, and the checks, with what each one does and does not test. The pipeline ends with two steps that are easy to leave for later and must not be: **closing the bundle** (step 11) and, for a batch that coded documents with public images, **putting the documents into Zotero as source items** (step 12).
 
 ## Mine to do, and yours
 
@@ -144,7 +146,7 @@ The application chat reads `references/application.md` in full before it writes 
 
 **Reconcile the operator's withheld predictions against the coding, and put the table in `logbook/4`.** The brief's withheld section exists to be tested; a batch that never scores it has thrown away its main product. Say which predictions were confirmed, which falsified, and **in which direction**. On 2026-09-07 the operator predicted `AP3=0` and the coding returned `.NR`: a failure toward a *stronger* claim than the brief expected, and that distinction is only visible from inside the source. **Score the misses too.** A prediction that the coder would notice a stale form count in a definition went unremarked, and the end-of-batch sweep caught what the coder had quoted without testing.
 
-**Clean up your own side-effects.** `build_views.py --format tex` writes a `.tex` and nothing else; it compiles **no** PDF, on either dataset. A PDF has no `--check` and cannot be verified stale, so a committed one belongs in the tree as a **dated snapshot** (`--risk-pooling-2026-08-19.pdf`) rather than as a file claiming to track the data. Check what you leave behind before handing the tree over, and never leave an untracked artefact where a `git add -A` will sweep it up. **A bundle you wrote into cannot be restored**, because its `data.csv` is the scrubbed copy and the live file has moved on. Say it is spent, copy its record into `records/` first, and only then archive or delete it.
+**Clean up your own side-effects.** `build_views.py --format tex` writes a `.tex` and nothing else; it compiles **no** PDF, on either dataset. A PDF has no `--check` and cannot be verified stale, so a committed one belongs in the tree as a **dated snapshot** (`--risk-pooling-2026-08-19.pdf`) rather than as a file claiming to track the data. Check what you leave behind before handing the tree over, and never leave an untracked artefact where a `git add -A` will sweep it up. **A bundle you wrote into cannot be restored**, because its `data.csv` is the scrubbed copy and the live file has moved on. Say it is spent, copy its record into `records/` first, and only then archive or delete it. **Closing the bundle is a step of the pipeline, not a later tidy** (`references/application.md`, step 11): every file the bundle holds that the repository does not is brought in or set aside with a reason before the bundle goes. On 2026-12-10, 21 spent bundles in `~/GitHub` were found to hold the only copies of twelve bundle manifests, two prompts and a whole coding record (`records/NOTES-bundle-rescue-2026-12-10.md`).
 
 **Judge the batch by what the matrix learned, not by cells filled.** Name the value that gained an instance, the pair that stopped being a function, the facet that learned nothing. **Report new *signatures* and new *value-instances* separately.** A row can add twenty-three substantive cells, occupy a component signature no form held before, and contribute no new state anywhere. A component that gained nothing is a result and belongs in the CHANGELOG. **An uncoded row with a reasoned refusal is a result too**: `confraternita`, `joint_stock`.
 

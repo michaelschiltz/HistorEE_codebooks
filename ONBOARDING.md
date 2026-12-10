@@ -118,6 +118,7 @@ This line governs what the deposit may cite.
 
 - **`records/` is tracked and preserved verbatim.** Selection briefs (`NOTES-…`), the priors written before a source was opened (`PRIORS-…`), the prompts handed to blind chats (`PROMPT-…`), proposed rows, bundle excisions, rulings. Nothing in it is ever reformatted, re-wrapped or tidied — it is evidence, and the style checkers exclude it.
 - **`proposed*/` is gitignored.** Work in flight and superseded drafts: open patches, commit-message drafts, logbook drafts.
+- **A batch closes with its bundle.** Before a blind bundle is deleted, whatever it holds that the repository does not (the builder's manifest and logs, the prompt as actually given, the coder's outputs) comes into `records/` or is set aside with a reason; the prompt on record must carry the hash the coder printed with its priors. Documents with public images are also filed in Zotero as source items, with the texts the coder read (CONTRIBUTING §3, rulings of 2026-12-10).
 
 A logbook entry or cell note may cite `records/` as evidence; it may cite `proposed-of/` only as a pointer to open work, resolved when the work is. **Never cite a file that is not in the repository** — an audit on 2026-09-08 found 47 such citations, nine already broken.
 
