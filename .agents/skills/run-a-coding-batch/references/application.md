@@ -34,7 +34,7 @@ Ask once, up front (with your environment's question tool where it has one, othe
     - attachments as **linked files** under `ZoteroFiles/` (the storage quota is full): the images as one PDF per document, and the texts **exactly as the coder read them** in one HTML file;
     - tags `HistorEE-source-editions`, `primary-original-image` and the batch tag.
 
-    **Do not download images whose holder forbids copying** (on 2026-12-10, BL OR 10126(1).6 via the National Library of Israel): make the item, say why in Extra, and link the viewer. **A holdback's documents go in only after its replication**, so that no session browsing Zotero meets them first. Record the run in the Project, as `claude/geniza-zotero-import-2026-12-10.md` does.
+    **Do not download images whose holder forbids copying** (on 2026-12-10, BL OR 10126(1).6 via the National Library of Israel): make the item, say why in Extra, and link the viewer. **A holdback's documents go in only after its replication**, so that no session browsing Zotero meets them first. Record the run in the Project, as `claude/geniza-zotero-import-2026-12-10.md` does. **Then refresh the Zotero connector's semantic index** (incremental) as the last step of the filing (ruled 2026-12-12): the connector re-indexes on its own only when it starts, so items filed in a long-running session are otherwise missing from semantic search until the next restart.
 
 ### Rewriting a CSV without reformatting the whole file
 
