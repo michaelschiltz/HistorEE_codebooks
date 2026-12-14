@@ -67,8 +67,10 @@ fail=0
 # --- 2. the count audit, when the batch record is touched ------------------------------
 if echo "$staged" | grep -qE '^(records/|scripts/check_counts\.py$)'; then
   if ! out=$("$PY" scripts/check_counts.py 2>&1); then
-    echo "$out" | grep -E '^(FAIL|warning)' | head -20 >&2
-    echo "pre-commit: scripts/check_counts.py fails on what is staged (full output: run it)." >&2
+    echo "$out" | grep -E '^FAIL' | head -20 >&2
+    echo "$out" | grep -E '^warning' | sed 's/^/  not blocking: /' | head -5 >&2
+    echo "pre-commit: scripts/check_counts.py fails on what is staged (the FAIL lines above; warnings never block)." >&2
+    echo "  C6: a new CORPUS/INSTANCES/INSTANCE-CHARS file must be named in check_counts.py (PASSES, SUCCESSORS or STANDALONE)." >&2
     fail=1
   fi
 fi

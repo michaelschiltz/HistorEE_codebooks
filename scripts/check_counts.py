@@ -202,6 +202,10 @@ STANDALONE = {
         "OG1 own capital and OG2 terrain; records/SELECTION-own-goods-2026-12-14.md); its variables are not data.csv "
         "characteristics and it feeds the HistorEE_models record test, so it has no instance-chars file. OG-69 and "
         "OG-77 are one act (records/RULINGS-own-goods-adjudication-2026-12-14.md, ruling 3)",
+    "INSTANCES-lanfranco-census-T1-2026-12-14.csv": "deed-level record of the blind Lanfranco census, tomo I "
+        "(acts 1-916 and 22 check items; loss variables LN1, FORM, PC, PCT, PCP and own-goods OG1, OG2; "
+        "records/NOTES-lanfranco-census-coding-2026-12-14.md); its variables are not data.csv characteristics, "
+        "so it has no instance-chars file. Tomo II follows in its own record",
 }
 
 # C3: an instance may carry no coded row only if it is assigned to `neither` and
