@@ -206,6 +206,16 @@ STANDALONE = {
         "(acts 1-916 and 22 check items; loss variables LN1, FORM, PC, PCT, PCP and own-goods OG1, OG2; "
         "records/NOTES-lanfranco-census-coding-2026-12-14.md); its variables are not data.csv characteristics, "
         "so it has no instance-chars file. Tomo II follows in its own record",
+    "INSTANCES-lanfranco-census-T2-2026-12-14.csv": "deed-level record of the blind Lanfranco census, tomo II "
+        "(acts 917-1799 and the check items among them; same variables as the T1 record; "
+        "records/NOTES-lanfranco-census-coding-T2-2026-12-14.md); no instance-chars file, as for T1",
+}
+
+# Registered records whose session is still running: named above so that the commit that
+# brings one in needs no edit here, and exempt from the existence check (C6) until then.
+# Once the file is in records/ it is checked like any other; remove its line here when it is.
+PENDING = {
+    "INSTANCES-lanfranco-census-T2-2026-12-14.csv",
 }
 
 # C3: an instance may carry no coded row only if it is assigned to `neither` and
@@ -357,8 +367,9 @@ def check_registration():
                 and f.name not in named:
             fail("C6", f"records/{f.name} is not registered in check_counts.py (current, superseded or standalone)")
     for n in sorted(named):
-        if not (REC / n).exists():
+        if not (REC / n).exists() and n not in PENDING:
             fail("C6", f"check_counts.py names records/{n}, which does not exist")
+    return sorted(n for n in PENDING if not (REC / n).exists())
 
 
 def check_scope():
@@ -536,7 +547,9 @@ def main():
         ni, nc, nr = check_pass(p)
         print(f"{p['name']}: {ni} instances, {nc} coded rows; {nr} `{NO_ROW_FORM}` instances read in full with no row")
     check_successors()
-    check_registration()
+    pending = check_registration()
+    if pending:
+        print(f"pending: {len(pending)} registered record(s) not yet in records/ ({', '.join(pending)})")
     print(f"blind scope: {check_scope()} cells")
     hashes, mode = tracked_hashes(worktree="--worktree" in sys.argv[1:])
     print(f"tracked files read from: {mode}")
