@@ -198,6 +198,10 @@ STANDALONE = {
         "(state_frozen -> state_adjudicated); the frozen INSTANCE-CHARS file of the pass is untouched and stays its record",
     "INSTANCES-shirka-shutafut-2026-12-04.csv": "unit-level record of the shirka-shutafut first coding (70 printed pages of al-Sarakhsi, Mabsut 11; 60 halakhot of Maimonides); units bear on several forms at once and carry form_addressed/bears_on_row as the pass README fixed them, not form_assigned, so C3 does not apply; cells coded at form level in the proposed rows",
     "INSTANCE-CHARS-shirka-shutafut-2026-12-04.csv": "unit-level readings of the same pass, one row per unit, characteristic, form and quotation (type_id in notes); not unique on (unit, characteristic) by the pass README's design and in part by the coding chat's error (several quotations per unit and form); C4 not applicable until check_counts keys on type_id",
+    "INSTANCES-own-goods-2026-12-14.csv": "deed-level record of the blind own-goods coding (91 acts drawn from five passes, "
+        "OG1 own capital and OG2 terrain; records/SELECTION-own-goods-2026-12-14.md); its variables are not data.csv "
+        "characteristics and it feeds the HistorEE_models record test, so it has no instance-chars file. OG-69 and "
+        "OG-77 are one act (records/RULINGS-own-goods-adjudication-2026-12-14.md, ruling 3)",
 }
 
 # C3: an instance may carry no coded row only if it is assigned to `neither` and
