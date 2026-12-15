@@ -209,12 +209,18 @@ STANDALONE = {
     "INSTANCES-lanfranco-census-T2-2026-12-14.csv": "deed-level record of the blind Lanfranco census, tomo II "
         "(acts 917-1799 and the check items among them; same variables as the T1 record; "
         "records/NOTES-lanfranco-census-coding-T2-2026-12-14.md); no instance-chars file, as for T1",
+    "INSTANCES-lanfranco-census-T2S-2026-12-15.csv": "deed-level record of the blind Lanfranco census supplement "
+        "(the 96 acts the 2026-12-14 frame left out, records/CORRECTIONS-lanfranco-census-frame-2026-12-15.md; "
+        "same variables as T1 and T2; records/NOTES-lanfranco-census-coding-supplement-2026-12-15.md); "
+        "no instance-chars file, as for T1",
 }
 
 # Registered records whose session is still running: named above so that the commit that
 # brings one in needs no edit here, and exempt from the existence check (C6) until then.
 # Once the file is in records/ it is checked like any other; remove its line here when it is.
-PENDING = set()
+PENDING = {
+    "INSTANCES-lanfranco-census-T2S-2026-12-15.csv",
+}
 
 # C3: an instance may carry no coded row only if it is assigned to `neither` and
 # its instance row is complete -- every field a value, .NR or n/a, none blank --
