@@ -428,6 +428,22 @@ def blob_sha1(data):
     return hashlib.sha1(b"blob %d\0" % len(data) + data).hexdigest()
 
 
+def line_ending_forms(data):
+    """sha256 of a file as it lies, and of its LF and CRLF forms.
+
+    .gitattributes stores text with LF (`* text=auto eol=lf`), so a CSV a coder wrote with
+    CRLF (Python's csv default) is committed as LF, and a fresh checkout holds LF bytes.
+    A record that quotes the hash of the file as written then matched only on the machine
+    that committed it, and C9 failed in CI (fixed 2026-12-15, after the Lanfranco census:
+    records/CORRECTIONS-lanfranco-census-line-endings-2026-12-15.md). Both forms are
+    hashed; for a file with no lone CR or LF the round trip between them is exact."""
+    lf = data.replace(b"\r\n", b"\n")
+    forms = {data, lf}
+    if b"\r" not in lf:
+        forms.add(lf.replace(b"\n", b"\r\n"))
+    return {hashlib.sha256(x).hexdigest() for x in forms}
+
+
 def tracked_hashes(worktree=False):
     """sha256 -> paths, over the tracked files (module docstring, "Tracked")."""
     out = {}
@@ -439,7 +455,8 @@ def tracked_hashes(worktree=False):
             # file name too, so --worktree missed every records/proposed-* file).
             rel = f.relative_to(ROOT).parts
             if f.is_file() and ".git" not in rel and not any(part.startswith("proposed") for part in rel[:-1]):
-                out.setdefault(hashlib.sha256(f.read_bytes()).hexdigest(), []).append(f)
+                for h in line_ending_forms(f.read_bytes()):
+                    out.setdefault(h, []).append(f)
         return out, "working tree"
     unstaged = []
     for path, sha in idx.items():
@@ -450,7 +467,8 @@ def tracked_hashes(worktree=False):
         # Git hashes eol=lf text with CRLF normalised (.gitattributes), so compare both.
         if sha not in (blob_sha1(data), blob_sha1(data.replace(b"\r\n", b"\n"))):
             unstaged.append(path)
-        out.setdefault(hashlib.sha256(data).hexdigest(), []).append(f)
+        for h in line_ending_forms(data):
+            out.setdefault(h, []).append(f)
     if unstaged:
         warnings.append(f"{len(unstaged)} tracked file(s) differ from the index and were hashed as on disk "
                         f"(stage them, or the check reads a state you are not committing): "
