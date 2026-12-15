@@ -214,9 +214,7 @@ STANDALONE = {
 # Registered records whose session is still running: named above so that the commit that
 # brings one in needs no edit here, and exempt from the existence check (C6) until then.
 # Once the file is in records/ it is checked like any other; remove its line here when it is.
-PENDING = {
-    "INSTANCES-lanfranco-census-T2-2026-12-14.csv",
-}
+PENDING = set()
 
 # C3: an instance may carry no coded row only if it is assigned to `neither` and
 # its instance row is complete -- every field a value, .NR or n/a, none blank --
