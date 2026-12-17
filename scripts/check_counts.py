@@ -99,7 +99,7 @@ PASSES = [
         "name": "comanda-primary",
         "corpus": "act-census-2026-11-03.csv",
         "corpus_key": "doc_no",
-        "instances": "instances-2026-11-03.csv",
+        "instances": "instances-2026-12-18.csv",
         "instance_key": "doc_no",
         "chars": "instance-chars-2026-11-03.csv",
         # C10: census rows in the sample, by the census's own column.
@@ -179,6 +179,7 @@ SUCCESSORS = [
     ("INSTANCES-venetian-pass-2026-11-05.csv", "INSTANCES-venetian-pass-2026-11-05-ii.csv", "instance_id"),
     ("act-census-2026-10-27.csv", "act-census-2026-11-03.csv", "doc_no"),
     ("instances-2026-10-27.csv", "instances-2026-11-03.csv", "instance_id"),
+    ("instances-2026-11-03.csv", "instances-2026-12-18.csv", "instance_id"),  # date census, 2026-12-18
 ]
 
 # Membership changes a successor may make, each with the record that makes it.
