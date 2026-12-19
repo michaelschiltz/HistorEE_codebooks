@@ -4,6 +4,10 @@ All notable, dataset-level changes are recorded here. This is the human-readable
 
 ## [Unreleased]
 
+### Added
+
+- `records/SOURCES-comanda-primary-2026-10-27/madurell-garcia-sanz-1973_docs-1-255_acts.txt`: the text of the 255 documents of Madurell Marimon & Garcia Sanz, *Comandas comerciales barcelonesas de la Baja Edad Media* (1973), editorial matter removed, committed under the rule for source text taken from modern editions (`records/README.md`). This applies ruling 3 of 2026-12-10, which found the edition's protection expired (Spanish LPI arts. 129–130, 25 years). Below a new rights header the file is, byte for byte, the source file the comanda-primary coder was given on 2026-10-27 (sha256 `c8740e02…`, as in `records/SCRIPTS-comanda-primary-2026-10-27/bundle.sha256`); deleting the header up to its marker line restores it. The edition's page texts and regests (`docs.json`, `hdr*.json`, `p*.txt`, `idx*.txt`) stay out. No data change.
+
 ## [0.3.0] — 2026-12-19
 
 The first repository release since v0.2.0 (2026-07-23). It also carries the dated dataset sections below that postdate that release.
