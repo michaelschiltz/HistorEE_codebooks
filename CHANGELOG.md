@@ -4,6 +4,10 @@ All notable, dataset-level changes are recorded here. This is the human-readable
 
 ## [Unreleased]
 
+## [0.3.0] — 2026-12-19
+
+The first repository release since v0.2.0 (2026-07-23). It also carries the dated dataset sections below that postdate that release.
+
 ### Added
 
 - `run-a-coding-batch` 2026-12-12.1 (`references/application.md` step 12, `references/env-claude-ai.md`): a Zotero filing ends with an incremental refresh of the connector's semantic index, which otherwise re-indexes only when the connector starts; ruled by MS on 2026-12-12. No data change.
@@ -85,6 +89,7 @@ All notable, dataset-level changes are recorded here. This is the human-readable
 - Commit subjects of 2026-10-11, recorded here because the history is not rewritten: in this repository the claimant-oath batch (`LM-R0059`, `LM-R0060`, `LM-0761`) went in under "Commenda family note: three oath instances coded" and the MG66 §C batch (`OF-R0196`) under "Barcelona creditor rule note; general hypothec confirmed", both the vault's subjects. The content of each commit is as the CHANGELOG blocks (iii) and (iv) describe.
 - The `guild_box_brabant` entry (`loss_mitigation_forms` 0.2.2) says "after five forms whose `MC1` could not be set because they pool assets while moving no peril". That overstates a pattern the 2026-08-12 audit took apart (logbook 4): `MC1` was then `.NR` on four forms, for three unlike reasons. Recorded here because the history is not rewritten. Today it is `.NR` on six, four of them for no peril at issue, three of those `same-persons` (logbook 4, 2026-10-21).
 - Zenodo concept DOI in `README.md` and `CITATION.cff` corrected from 10.5281/zenodo.1462909 (the 2018 `even-keel` codebooks record, carried over from the predecessor repository) to 10.5281/zenodo.21341360.
+- The vault's DOI in `ONBOARDING.md` and in the EE2027 deck (`onboarding/ee2027-historee-2026-12-05.md`) is now its Zenodo concept DOI, `10.5281/zenodo.21615889`. The DOI cited until now, `10.5281/zenodo.21615890`, is the version DOI of the vault's v0.1.0 (2026-07-27), checked on Zenodo on 2026-12-19. No data change.
 
 ### Flagged, not changed
 
