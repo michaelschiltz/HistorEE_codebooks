@@ -6,6 +6,7 @@ All notable, dataset-level changes are recorded here. This is the human-readable
 
 ### Added
 
+- `records/COLLATION-kaijogin-shiba-2026-12-21.md`: Shiba Kentarō's *nagegane* serials of 1933 and 1937, the first study of the Shimai and Suetsugu deeds, collated against `INSTANCES-kaijogin-2026-12-08.csv`. Shiba's Shimai texts are Kawashima's prints; four documents not in the instance file (Shimai 1617, a Shimai note of 1628, the 『博多三傑伝』 deed of 1627 with a house as security, a 『草廬雑談』 deed of 1627); a joint-funding reading of 「我等銀子同前」; Shimai Sōshitsu's testament of 1610, art. 4, in Japanese. Six proposals for MS; logbook 5, 2026-12-21 (the surviving bonds lean towards loans not repaid). No data change.
 - `records/SOURCES-comanda-primary-2026-10-27/madurell-garcia-sanz-1973_docs-1-255_acts.txt`: the text of the 255 documents of Madurell Marimon & Garcia Sanz, *Comandas comerciales barcelonesas de la Baja Edad Media* (1973), editorial matter removed, committed under the rule for source text taken from modern editions (`records/README.md`). This applies ruling 3 of 2026-12-10, which found the edition's protection expired (Spanish LPI arts. 129–130, 25 years). Below a new rights header the file is, byte for byte, the source file the comanda-primary coder was given on 2026-10-27 (sha256 `c8740e02…`, as in `records/SCRIPTS-comanda-primary-2026-10-27/bundle.sha256`); deleting the header up to its marker line restores it. The edition's page texts and regests (`docs.json`, `hdr*.json`, `p*.txt`, `idx*.txt`) stay out. No data change.
 
 ## [0.3.0] — 2026-12-19
