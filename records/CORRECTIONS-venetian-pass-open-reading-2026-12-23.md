@@ -1,0 +1,6 @@
+# Corrections — `COLLATION-venetian-pass-open-reading-2026-12-23.md`
+
+Written on 2026-12-23 by the same chat (`claude-opus-5-6`), session `rival-accounts-2026-12-23`, after the record was committed (`9381e83`). The record itself is not edited. **No data change.**
+
+- **Section 3, "The first change", omits a credit.** The sequence is González de Lara's: the bilateral *commenda* "initially substituted" the sea loan, and the unilateral form had prevailed by the 1220s ("Litigation Plus Regulation", in Koppell 2011, 111–112, 117). She explains the traveller's third as a check on undue risk. The open reading adds the dates (under way by April 1182; about 1200–1204), the counts, and nos. 533 and 862. It did not find the sequence.
+- **An addition on receipts without an oath.** Nos. 476 and 499, and 1953 no. 70, are all by the notary Marinus Lambardus, and none mentions an oath (all three *image*). No receipt of his found in the two editions does. No. 499 settles the *commenda* of no. 489, and González de Lara calls the missing oath there "puzzling" (2000, 264). A missing oath may be this notary's habit, so it does not show that 476 and no. 70 settle sea loans. The question is put to her in a letter drafted for January 2027.
