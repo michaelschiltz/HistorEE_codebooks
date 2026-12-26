@@ -2,7 +2,7 @@
 
 *A manual for researchers joining the project*
 
-Maintainer: Michael Schiltz · State described: 7 October 2026 · Repositories: `michaelschiltz/HistorEE_codebooks` (branch `main`) and `michaelschiltz/myfoamrepo` (branch `master`)
+Maintainer: Michael Schiltz · State described: 7 October 2026 · Repositories: `michaelschiltz/HistorEE_codebooks` (branch `main`) and `michaelschiltz/HistorEE_vault` (branch `master`)
 
 <!-- House rule for this file: it is copied into every blind bundle. Never add a coded value, a form's result or a batch finding unless it already appears in AGENTS.md or CONTRIBUTING.md. Prose is soft-wrapped; tables are padded (check_tables.py --fix). -->
 
@@ -14,13 +14,13 @@ Maintainer: Michael Schiltz · State described: 7 October 2026 · Repositories: 
 
 ## 1. The picture in one paragraph
 
-HistorEE keeps its **evidence** and its **claims** in two separate Git repositories, governed by one discipline. `HistorEE_codebooks` holds the evidence: two feature-coded censuses of historical institutional forms (cooperative organisational forms; loss-mitigation forms), their schemas, their controlled vocabularies, and a narrative record of every coding decision. `myfoamrepo` holds the claims: several hundred atomic Markdown notes (current counts in the vault's generated `graph/stats.md`), each arguing one thing, cross-linked by `[[wikilinks]]` and organised through hub notes. A **coding session** is the procedure by which the vault's sources and arguments are turned into rows in the codebooks — and, in its blind variant, the procedure by which the vault is deliberately *hidden* from the coder so that a coding can falsify an expectation rather than merely restate it. Understanding that double relation — the vault as the coder's evidence on the one hand, as the coder's contaminant on the other — is the single most important thing in this manual.
+HistorEE keeps its **evidence** and its **claims** in two separate Git repositories, governed by one discipline. `HistorEE_codebooks` holds the evidence: two feature-coded censuses of historical institutional forms (cooperative organisational forms; loss-mitigation forms), their schemas, their controlled vocabularies, and a narrative record of every coding decision. `HistorEE_vault` holds the claims: several hundred atomic Markdown notes (current counts in the vault's generated `graph/stats.md`), each arguing one thing, cross-linked by `[[wikilinks]]` and organised through hub notes. A **coding session** is the procedure by which the vault's sources and arguments are turned into rows in the codebooks — and, in its blind variant, the procedure by which the vault is deliberately *hidden* from the coder so that a coding can falsify an expectation rather than merely restate it. Understanding that double relation — the vault as the coder's evidence on the one hand, as the coder's contaminant on the other — is the single most important thing in this manual.
 
 ---
 
 ## 2. The two repositories at a glance
 
-|                         | `HistorEE_codebooks`                                                                                             | `myfoamrepo` (the Foam vault)                                  |
+|                         | `HistorEE_codebooks`                                                                                             | `HistorEE_vault` (the Foam vault)                                  |
 |-------------------------|------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------|
 | Holds                   | Data, schemas, vocabularies, decision logs                                                                       | Arguments, distinctions, objections, source and archive notes  |
 | Unit                    | One row = one characteristic of one form (`type_id` × `char_id`)                                                 | One note = one claim                                           |
@@ -146,7 +146,7 @@ Several of these can pass on the wrong question. `check_dependence.py` pointed a
 
 ---
 
-## 4. `myfoamrepo` — the claims
+## 4. `HistorEE_vault` — the claims
 
 ### 4.1 The note model
 

@@ -20,7 +20,7 @@ removed is written OUTSIDE the bundle, for the maintainer.
 
 Usage:
   python3 scripts/make_blind_bundle.py --out ~/blind-2026-08-20 \
-      --codebooks . --vault ../myfoamrepo \
+      --codebooks . --vault ../HistorEE_vault \
       --withhold-dates 2026-08-16,2026-08-17,2026-08-18 \
       --withhold-sessions maritime-blind-recoding,bodemerij-amsterdam-blind-coding \
       --coder-environment claude.ai
@@ -442,7 +442,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", required=True)
     ap.add_argument("--codebooks", default=".")
-    ap.add_argument("--vault", default="../myfoamrepo")
+    ap.add_argument("--vault", default="../HistorEE_vault")
     ap.add_argument("--withhold-dates", default="")
     ap.add_argument("--withhold-sessions", default="")
     ap.add_argument("--withhold-types", default="",

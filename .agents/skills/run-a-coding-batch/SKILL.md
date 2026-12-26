@@ -8,7 +8,7 @@ metadata:
 
 # Running a coding batch, end to end
 
-This skill is the envelope around a coding pass. **For turning sources into rows, use the `code-a-form` skill.** This one covers what happens before it (the blind, the separate chat) and after it (applying an approved proposal to the live tree). The repository is `HistorEE_codebooks` and the vault is `myfoamrepo` (the maintainer's clones are `~/GitHub/HistorEE_codebooks` and `~/GitHub/myfoamrepo`). `AGENTS.md`, `CONTRIBUTING.md` and `CHARACTER-CODING.md` in the repo carry the doctrine and take precedence over anything here.
+This skill is the envelope around a coding pass. **For turning sources into rows, use the `code-a-form` skill.** This one covers what happens before it (the blind, the separate chat) and after it (applying an approved proposal to the live tree). The repository is `HistorEE_codebooks` and the vault is `HistorEE_vault` (the maintainer's clones are `~/GitHub/HistorEE_codebooks` and `~/GitHub/HistorEE_vault`). `AGENTS.md`, `CONTRIBUTING.md` and `CHARACTER-CODING.md` in the repo carry the doctrine and take precedence over anything here.
 
 ## The shape: two chats, never one
 
@@ -152,4 +152,4 @@ The application chat reads `references/application.md` in full before it writes 
 
 ## Finally
 
-End every recoding session with a report note in the Foam vault (`myfoamrepo/notes/`), so the session is not forgotten. In every environment that note is the session record: status, files changed, checks, what was coded, headline results, and what is still open for the maintainer. Where your environment also has a shared store the maintainer's next session reads (in claude.ai, the Project: `references/env-claude-ai.md`), write the same record there. **When a later pass supersedes a record, correct the old one in place and give it a forward pointer**, because two records that disagree are worse than one that is merely out of date.
+End every recoding session with a report note in the Foam vault (`HistorEE_vault/notes/`), so the session is not forgotten. In every environment that note is the session record: status, files changed, checks, what was coded, headline results, and what is still open for the maintainer. Where your environment also has a shared store the maintainer's next session reads (in claude.ai, the Project: `references/env-claude-ai.md`), write the same record there. **When a later pass supersedes a record, correct the old one in place and give it a forward pointer**, because two records that disagree are worse than one that is merely out of date.

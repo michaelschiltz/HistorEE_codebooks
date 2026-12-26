@@ -32,7 +32,7 @@ Work through it alone first (60–75 minutes), then bring your answers to the se
 
 - **Pause on every "Try it" slide**<br>Work the question on paper before you move on. The slide after it holds the answer.
 - **Keep the notes open**<br>Each slide's notes name the section of the manual it comes from, and what the seminar will ask you.
-- **Have both repositories open**<br>Clone HistorEE_codebooks and myfoamrepo, and look up each file a slide names. That is half the learning.
+- **Have both repositories open**<br>Clone HistorEE_codebooks and HistorEE_vault, and look up each file a slide names. That is half the learning.
 
 #### You need pen and paper and 60–75 minutes. If a term stops you, the glossary is slide 27.
 
@@ -49,7 +49,7 @@ Work through it alone first (60–75 minutes), then bring your answers to the se
 ## Evidence in one repository, claims in the other
 
 - **HistorEE_codebooks · the evidence**<br>Two feature-coded censuses of historical institutional forms, with their schemas, controlled vocabularies and a record of every coding decision.
-- **myfoamrepo · the claims**<br>Several hundred atomic Markdown notes, each arguing one thing, linked by wikilinks and organised through hub notes (MOCs).
+- **HistorEE_vault · the claims**<br>Several hundred atomic Markdown notes, each arguing one thing, linked by wikilinks and organised through hub notes (MOCs).
 
 #### A coding session turns the vault's sources and arguments into rows. In its blind variant, it hides the vault from the coder, so the coding can contradict an expectation instead of restating it.
 
@@ -63,7 +63,7 @@ Work through it alone first (60–75 minutes), then bring your answers to the se
 
 ## The two repositories at a glance
 
-|                         | HistorEE_codebooks                      | myfoamrepo (the vault)                       |
+|                         | HistorEE_codebooks                      | HistorEE_vault (the vault)                       |
 |-------------------------|-----------------------------------------|----------------------------------------------|
 | Unit                    | One row: one characteristic of one form | One note: one claim                          |
 | Format                  | UTF-8 CSV and a Frictionless schema     | Markdown, YAML frontmatter, wikilinks        |

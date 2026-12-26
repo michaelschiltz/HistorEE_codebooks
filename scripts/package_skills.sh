@@ -14,7 +14,7 @@
 # Usage, from the codebooks root:
 #   scripts/package_skills.sh                 # writes to _skills-dist/
 #   scripts/package_skills.sh OUTDIR          # writes to OUTDIR
-#   scripts/package_skills.sh OUTDIR VAULT    # vault clone elsewhere than ../myfoamrepo
+#   scripts/package_skills.sh OUTDIR VAULT    # vault clone elsewhere than ../HistorEE_vault
 #
 # Reads nothing outside the two repos, runs no git, and overwrites only the
 # archives it writes. _skills-dist/ is gitignored.
@@ -22,7 +22,7 @@ set -euo pipefail
 
 root="$(cd "$(dirname "$0")/.." && pwd)"
 out="${1:-$root/_skills-dist}"
-vault="${2:-$root/../myfoamrepo}"
+vault="${2:-$root/../HistorEE_vault}"
 mkdir -p "$out"
 out="$(cd "$out" && pwd)"
 

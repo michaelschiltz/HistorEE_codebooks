@@ -10,7 +10,7 @@ Procedures longer than a rule live as **skills**, one folder each under `.agents
 |------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------|
 | code a form from sources, propose rows, or do anything inside a blind bundle       | `.agents/skills/code-a-form/SKILL.md`                                                          |
 | plan a batch, build a blind bundle, or apply an approved proposal to the live tree | `.agents/skills/run-a-coding-batch/SKILL.md`                                                   |
-| turn an online collection or finding aid into a vault reference note               | `.agents/skills/bookmark-collection-to-foam/SKILL.md` in `myfoamrepo` (it writes to the vault) |
+| turn an online collection or finding aid into a vault reference note               | `.agents/skills/bookmark-collection-to-foam/SKILL.md` in `HistorEE_vault` (it writes to the vault) |
 
 - **One procedure for every coder.** A skill names operations, not tools, because `coder_model` and `recodings.csv` treat a second model as a second rater, and that comparison means something only if every coder followed the same text. Never fork a skill per model or per tool.
 - **Environment notes carry the tool calls.** `references/env-<environment>.md` inside a skill maps its operations onto one environment's tools (`env-claude-ai.md`, `env-claude-code.md` so far). A note may say *how* a step is done, never *what* the step is; anything else belongs in the skill. Write a note for a new environment when someone first works in it, not before.
