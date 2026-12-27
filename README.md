@@ -35,7 +35,7 @@ HistorEE_codebooks/
 ├── .claude/skills/            symlinks into .agents/skills/, so that Claude Code finds the same files
 ├── .github/workflows/validate.yml  CI: vocabularies, dependence columns, schema, codebooks, views
 ├── .github/CODEOWNERS         enforces review on schema/data/vocabulary changes to protected main
-├── .githooks/                 pre-commit: generated files current · pre-push: research-ledger (git config core.hooksPath .githooks)
+├── .githooks/                 pre-commit: records/ append-only, count audit, Markdown style, generated files current · pre-push: research-ledger (git config core.hooksPath .githooks)
 ├── .vscode/settings.json      opens codebook.md and views/ read-only in VS Code
 ├── .marprc.yml                Marp CLI settings for the onboarding decks (local pictures, the historee theme)
 ├── CONTRIBUTING.md            the coding manual — read before touching data

@@ -1,5 +1,5 @@
 #!/bin/sh
-# pre-commit: three guards, each run only when the commit touches what it guards.
+# pre-commit: four guards, each run only when the commit touches what it guards.
 #
 #   1. records/ is append-only (records/README.md). A commit that modifies, deletes or
 #      renames a tracked file in records/ is refused. Added 2026-12-04, after two
@@ -13,7 +13,11 @@
 #      staged, so a manifest whose entries cannot be verified is caught before it enters
 #      history, not by CI after the push. The script reads Git's index: what is checked is
 #      what is staged.
-#   3. A generated file must match its generator (below).
+#   3. Markdown house style: a staged prose file has no hard-wrapped paragraph and no ragged
+#      table. Added 2026-12-27, after a rename lengthened one cell in each of three tables
+#      and CI refused the push. Only the staged files are checked, as they stand in the
+#      working tree. Needs markdown-it-py; without it the guard is skipped with a message.
+#   4. A generated file must match its generator (below).
 #
 # datasets/*/codebook.md and the undated views/*.md|tex are generated (README, "Three layers";
 # CONTRIBUTING §5). A hand edit to one of them, or a data or schema change committed without
@@ -75,7 +79,28 @@ if echo "$staged" | grep -qE '^(records/|scripts/check_counts\.py$)'; then
   fi
 fi
 
-# --- 3. generated files ----------------------------------------------------------------
+# --- 3. Markdown house style, on the staged prose files ---------------------------------
+# The exclusions are the scripts' own (EXCLUDE), restated because check_softwrap.py does not
+# apply them to a file named explicitly; generated files are guard 4's.
+staged_md() {
+  git diff --cached --name-only -z --diff-filter=ACMR -- '*.md' ':(exclude)records/*' \
+    ':(exclude)LICENSE-DATA.md' ':(exclude)datasets/*/codebook.md' ':(exclude)views/*.md'
+}
+if [ -n "$(staged_md | tr '\0' '\n')" ]; then
+  if "$PY" -c 'import markdown_it' 2>/dev/null; then
+    for check in check_softwrap check_tables; do
+      if ! out=$(staged_md | xargs -0 "$PY" "scripts/$check.py" 2>&1); then
+        echo "$out" >&2
+        echo "pre-commit: scripts/$check.py fails on a staged file. Run it with --fix, look at the diff, and stage the result." >&2
+        fail=1
+      fi
+    done
+  else
+    echo "pre-commit: markdown-it-py not found for $PY; Markdown style check skipped (CI will still run it). To enable: $PY -m pip install markdown-it-py" >&2
+  fi
+fi
+
+# --- 4. generated files ----------------------------------------------------------------
 echo "$staged" | grep -qE '^(datasets/|vocabularies/|views/|scripts/build_|scripts/agreement\.py$|logbook/4-appendix-agreement\.csv$)' || exit $fail
 
 "$PY" scripts/build_codebook.py --check >/dev/null || fail=1
