@@ -20,7 +20,7 @@ HistorEE keeps its **evidence** and its **claims** in two separate Git repositor
 
 ## 2. The two repositories at a glance
 
-|                         | `HistorEE_codebooks`                                                                                             | `HistorEE_vault` (the Foam vault)                                  |
+|                         | `HistorEE_codebooks`                                                                                             | `HistorEE_vault` (the Foam vault)                              |
 |-------------------------|------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------|
 | Holds                   | Data, schemas, vocabularies, decision logs                                                                       | Arguments, distinctions, objections, source and archive notes  |
 | Unit                    | One row = one characteristic of one form (`type_id` × `char_id`)                                                 | One note = one claim                                           |

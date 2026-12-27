@@ -6,10 +6,10 @@ Coding datasets for *Clearing and Settling the Realm* / HistorEE. `CONTRIBUTING.
 
 Procedures longer than a rule live as **skills**, one folder each under `.agents/skills/<name>/`, in the open Agent Skills format (a `SKILL.md` with `name` and `description` frontmatter). Agents that discover skills load them from there; Claude Code finds them through the `.claude/skills/` symlinks. **An agent that does not discover skills must read the named file in full before the task it covers.** This file, `CONTRIBUTING.md` and `CHARACTER-CODING.md` take precedence over any skill.
 
-| Before you …                                                                       | Read in full                                                                                   |
-|------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------|
-| code a form from sources, propose rows, or do anything inside a blind bundle       | `.agents/skills/code-a-form/SKILL.md`                                                          |
-| plan a batch, build a blind bundle, or apply an approved proposal to the live tree | `.agents/skills/run-a-coding-batch/SKILL.md`                                                   |
+| Before you …                                                                       | Read in full                                                                                       |
+|------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------|
+| code a form from sources, propose rows, or do anything inside a blind bundle       | `.agents/skills/code-a-form/SKILL.md`                                                              |
+| plan a batch, build a blind bundle, or apply an approved proposal to the live tree | `.agents/skills/run-a-coding-batch/SKILL.md`                                                       |
 | turn an online collection or finding aid into a vault reference note               | `.agents/skills/bookmark-collection-to-foam/SKILL.md` in `HistorEE_vault` (it writes to the vault) |
 
 - **One procedure for every coder.** A skill names operations, not tools, because `coder_model` and `recodings.csv` treat a second model as a second rater, and that comparison means something only if every coder followed the same text. Never fork a skill per model or per tool.

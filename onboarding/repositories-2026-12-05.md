@@ -63,7 +63,7 @@ Work through it alone first (60–75 minutes), then bring your answers to the se
 
 ## The two repositories at a glance
 
-|                         | HistorEE_codebooks                      | HistorEE_vault (the vault)                       |
+|                         | HistorEE_codebooks                      | HistorEE_vault (the vault)                   |
 |-------------------------|-----------------------------------------|----------------------------------------------|
 | Unit                    | One row: one characteristic of one form | One note: one claim                          |
 | Format                  | UTF-8 CSV and a Frictionless schema     | Markdown, YAML frontmatter, wikilinks        |
