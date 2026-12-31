@@ -359,7 +359,7 @@ Three packaged procedures encode the protocols and are worth reading as document
 
 ### 9.1 Publicity and confidentiality
 
-Both repositories are public and every push is publication. Withheld predictions, priors and prompts committed to `records/` are therefore public too — deliberately, since that is what makes the blind checkable — but it follows that **a coder who is to work blind must not browse the public GitHub repository or the claude.ai project files** any more than the live tree. Unpublished material from collaborators, restricted archival transcriptions and anything under a non-commercial licence must not be committed without resolving the licence first; a dataset folder may carry its own overriding `LICENSE`, and a vault note may narrow its terms with a `license:` field. Never write a personal cloud-storage path into `source_ref`: it resolves for nobody else.
+Both repositories are public and every push is publication. Withheld predictions, priors and prompts committed to `records/` are therefore public too — deliberately, since that is what makes the blind checkable — but it follows that **a coder who is to work blind must not browse the public GitHub repositories or the claude.ai project files** any more than the live tree. That includes a third repository, `HistorEE_models`, which holds the project's simulation models: its files state expectations about the coded forms, so a blind coder does not open it at all. Unpublished material from collaborators, restricted archival transcriptions and anything under a non-commercial licence must not be committed without resolving the licence first; a dataset folder may carry its own overriding `LICENSE`, and a vault note may narrow its terms with a `license:` field. Never write a personal cloud-storage path into `source_ref`: it resolves for nobody else.
 
 ### 9.2 Where things live
 
@@ -390,7 +390,7 @@ The codebooks' DOI is cited in footnotes of Part 1 and Part 2 of the ERC Synergy
 3. Read both characteristic vocabularies in full, definitions included.
 4. Open three views in `views/` and one completed batch end to end: its `records/NOTES-…` files, its logbook 4 entry and its CHANGELOG block. The 2026-10-07 comanda batch is recent and open; the 2026-09-05 `shielding-witness` batch is the clearest blind one.
 5. Read the vault note *Blind re-coding workflow - operator, coder, application* and logbook 4's standing table of spent-blind slugs.
-6. **Before step 5, decide with the maintainer whether you will be asked to code blind on any material soon.** If so, skip what that material would spend and ask which slugs to avoid. Reading the vault is irreversible.
+6. **Before step 5, decide with the maintainer whether you will be asked to code blind on any material soon.** If so, skip what that material would spend and ask which slugs to avoid. Reading the vault is irreversible, and so is reading `HistorEE_models` (§9.1).
 7. Work through one of the self-guided walk-throughs in `onboarding/`, unless step 6 rules it out: each states its batch's findings and so spends the blind on the forms it names, which its first lines list. `make_blind_bundle.py` never copies the folder.
 8. Code one form from one source in a scratch copy, as a proposal, and have it reviewed.
 

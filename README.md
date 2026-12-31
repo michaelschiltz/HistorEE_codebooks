@@ -6,6 +6,8 @@ Versioned, timestamped, attributed data and codebooks for the project HistorEE.
 
 This repository is the data-and-documentation backbone of HistorEE. It is the natural successor to the single-author logbook method used in [`even-keel`](https://github.com/michaelschiltz/even-keel), yet extended into a team-grade apparatus for a multi-year, multi-member project.
 
+Two sibling repositories belong to the same project: [`HistorEE_vault`](https://github.com/michaelschiltz/HistorEE_vault) holds the arguments, and [`HistorEE_models`](https://github.com/michaelschiltz/HistorEE_models) the simulation models. **A blind coder opens neither, and anyone who may soon be asked to code blind settles it with the maintainer first** (`ONBOARDING.md`, §9.1 and §10, step 6).
+
 The design goal is *provenance that survives scrutiny*: every datum traceable to a source, every coding decision attributed to a person and a date, and every published state frozen and citable.
 
 ## How this repository is organised
