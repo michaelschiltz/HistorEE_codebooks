@@ -39,8 +39,8 @@ jobs:
         # the beginning. The check runs over the generated files too, deliberately:
         # it asserts that md_table's idea of alignment and this script's agree.
         # It never rewrites a generated file; a ragged table there is a generator
-        # bug. Only whitespace between the pipes is touched, and every rewrite is
-        # verified by re-parsing and comparing cell content before it is written.
+        # bug. Only spacing is touched, and a rewrite is written only if the whole
+        # file renders exactly as before.
         run: python scripts/check_tables.py
 
       - name: Validate controlled vocabularies

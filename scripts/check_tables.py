@@ -11,10 +11,17 @@ no check, and 25 of 37 of them had drifted ragged by 2026-09-08.
     python scripts/check_tables.py [PATH ...]        # report, exit 1 on any
     python scripts/check_tables.py --fix [PATH ...]  # align in place
 
-Only whitespace between the pipes is ever changed. The rewrite is verified by
-re-parsing both versions with the same Markdown parser the soft-wrap checker
-uses and asserting that every cell's content is identical; a file whose cells
-would change is left alone and reported as an error, never written.
+Only whitespace between the pipes, and the dashes of the delimiter row, are ever
+changed. A table keeps the indent of its header row, so a table inside a list
+item stays there. The rewrite is verified by rendering the whole file before and
+after with the same Markdown parser the soft-wrap checker uses and asserting
+that the two are identical; a table whose rewrite would change the rendering is
+left alone and reported as an error, never written. (Until 2027-01-02 the guard
+compared cell contents only, and --fix pushed indented tables out of their list
+item without noticing; logbook 3.)
+
+Lines that look like a table inside code or an HTML block are not a table to the
+parser and are left alone.
 
 RECORDS ARE ALIGNED ONCE, BEFORE THEIR FIRST COMMIT, AND NEVER AFTER.
 `records/` is excluded from discovery and from explicit paths alike, because a
@@ -108,9 +115,13 @@ def is_delimiter(line: str) -> bool:
 
 def find_tables(lines: list[str]) -> list[tuple[int, int]]:
     """Return (start, end) line indices of each table block, end exclusive."""
+    verbatim = set()
+    for t in _MD.parse("\n".join(lines)):
+        if t.type in ("fence", "code_block", "html_block") and t.map:
+            verbatim.update(range(*t.map))
     out, i = [], 0
     while i < len(lines):
-        if (lines[i].lstrip().startswith("|") and i + 1 < len(lines)
+        if (i not in verbatim and lines[i].lstrip().startswith("|") and i + 1 < len(lines)
                 and is_delimiter(lines[i + 1])):
             j = i
             while j < len(lines) and lines[j].lstrip().startswith("|"):
@@ -126,12 +137,15 @@ def aligns_of(delim: str) -> list[str]:
     out = []
     for c in split_row(delim):
         left, right = c.startswith(":"), c.endswith(":")
-        out.append("c" if left and right else "r" if right else "l")
+        # "L" is an explicit left (:---), kept because it renders differently.
+        out.append("c" if left and right else "r" if right else "L" if left else "l")
     return out
 
 
 def render(block: list[str]) -> list[str]:
     header, delim, body = block[0], block[1], block[2:]
+    # The indent places a table inside a list item; dropping it moves the table out.
+    indent = header[:len(header) - len(header.lstrip())]
     aligns = aligns_of(delim)
     rows = [split_row(header)] + [split_row(r) for r in body]
     ncol = len(aligns)
@@ -147,17 +161,15 @@ def render(block: list[str]) -> list[str]:
             return "-" * (w + 1) + ":"
         if a == "c":
             return ":" + "-" * w + ":"
+        if a == "L":
+            return ":" + "-" * (w + 1)
         return "-" * (w + 2)
 
     out = ["| " + " | ".join(pad(c, w, a) for c, w, a in zip(rows[0], widths, aligns)) + " |",
            "|" + "|".join(sep(w, a) for w, a in zip(widths, aligns)) + "|"]
     for r in rows[1:]:
         out.append("| " + " | ".join(pad(c, w, a) for c, w, a in zip(r, widths, aligns)) + " |")
-    return out
-
-
-def cells_of(text: str) -> list[str]:
-    return [t.content for t in _MD.parse(text) if t.type == "inline"]
+    return [indent + line for line in out]
 
 
 def process(path: Path, fix: bool, generated: bool) -> tuple[int, int]:
@@ -165,6 +177,7 @@ def process(path: Path, fix: bool, generated: bool) -> tuple[int, int]:
     original = path.read_text(encoding="utf-8")
     lines = original.split("\n")
     ragged = refused = 0
+    rendered = None
     for start, end in reversed(find_tables(lines)):
         block = lines[start:end]
         ncol = len(aligns_of(block[1]))
@@ -179,10 +192,13 @@ def process(path: Path, fix: bool, generated: bool) -> tuple[int, int]:
         new = render(block)
         if new == block:
             continue
-        # Content guard: the rewrite may move whitespace and nothing else.
-        if cells_of("\n".join(block)) != cells_of("\n".join(new)):
-            print(f"{path}:{start + 1}: REFUSED — rewrite would change cell "
-                  f"content; left untouched", file=sys.stderr)
+        # Guard: the whole file must render as before. Comparing the table's
+        # cells alone cannot see a table that has left its list item.
+        if rendered is None:
+            rendered = _MD.render(original)
+        if _MD.render("\n".join(lines[:start] + new + lines[end:])) != rendered:
+            print(f"{path}:{start + 1}: REFUSED — rewrite would change how the "
+                  f"file renders; left untouched", file=sys.stderr)
             refused += 1
             continue
         ragged += 1
@@ -319,7 +335,7 @@ def main() -> int:
 
     if refused:
         print(f"\n{refused} table(s) refused: a malformed row, or a rewrite "
-              f"that would have changed cell content. Fix those by hand.",
+              f"that would have changed the rendering. Fix those by hand.",
               file=sys.stderr)
         return 1
     if args.fix:
